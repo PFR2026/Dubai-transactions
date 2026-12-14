@@ -1,0 +1,2441 @@
+{
+"cat": "sold",
+"usage": "residential",
+"start": "1990-01-01",
+"end": "2010-12-31",
+"rows": 20230,
+"requests": 801,
+"seconds": 140,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2009-04-14|2009-04-14|&t=1",
+"total": 938,
+"split": "location",
+"children_sum": 938
+},
+{
+"w": "dubai|2009-04-23|2009-04-23|&t=1",
+"total": 672,
+"split": "location",
+"children_sum": 672
+},
+{
+"w": "dubai|2009-04-21|2009-04-21|&t=1",
+"total": 671,
+"split": "location",
+"children_sum": 671
+},
+{
+"w": "dubai|2009-06-08|2009-06-08|&t=1",
+"total": 515,
+"split": "location",
+"children_sum": 515
+},
+{
+"w": "dubai|2009-06-03|2009-06-03|&t=1",
+"total": 581,
+"split": "location",
+"children_sum": 581
+},
+{
+"w": "dubai|2009-04-20|2009-04-20|&t=1",
+"total": 521,
+"split": "location",
+"children_sum": 521
+},
+{
+"w": "dubai|2009-06-04|2009-06-04|&t=1",
+"total": 581,
+"split": "location",
+"children_sum": 581
+},
+{
+"w": "dubai|2009-05-26|2009-05-26|&t=1",
+"total": 562,
+"split": "location",
+"children_sum": 562
+},
+{
+"w": "dubai|2009-05-27|2009-05-27|&t=1",
+"total": 573,
+"split": "location",
+"children_sum": 573
+},
+{
+"w": "dubai|2009-06-01|2009-06-01|&t=1",
+"total": 600,
+"split": "location",
+"children_sum": 600
+},
+{
+"w": "dubai|2009-05-17|2009-05-17|&t=1",
+"total": 651,
+"split": "location",
+"children_sum": 651
+},
+{
+"w": "dubai|2009-05-28|2009-05-28|&t=1",
+"total": 706,
+"split": "location",
+"children_sum": 706
+},
+{
+"w": "dubai|2009-05-20|2009-05-20|&t=1",
+"total": 757,
+"split": "location",
+"children_sum": 757
+},
+{
+"w": "dubai|2009-06-14|2009-06-14|&t=1",
+"total": 639,
+"split": "location",
+"children_sum": 639
+},
+{
+"w": "dubai|2009-06-15|2009-06-15|&t=1",
+"total": 784,
+"split": "location",
+"children_sum": 784
+},
+{
+"w": "dubai|2009-06-10|2009-06-10|&t=1",
+"total": 815,
+"split": "location",
+"children_sum": 815
+},
+{
+"w": "dubai|2009-08-09|2009-08-09|&t=1",
+"total": 941,
+"split": "location",
+"children_sum": 941
+},
+{
+"w": "dubai|2009-07-08|2009-07-08|&t=1",
+"total": 619,
+"split": "location",
+"children_sum": 619
+},
+{
+"w": "dubai|2009-07-16|2009-07-16|&t=1",
+"total": 964,
+"split": "location",
+"children_sum": 964
+},
+{
+"w": "dubai|2009-08-05|2009-08-05|&t=1",
+"total": 895,
+"split": "location",
+"children_sum": 895
+},
+{
+"w": "dubai|2009-08-12|2009-08-12|&t=1",
+"total": 560,
+"split": "location",
+"children_sum": 560
+},
+{
+"w": "dubai|2009-08-10|2009-08-10|&t=1",
+"total": 851,
+"split": "location",
+"children_sum": 851
+},
+{
+"w": "dubai|2009-09-14|2009-09-14|&t=1",
+"total": 656,
+"split": "location",
+"children_sum": 656
+},
+{
+"w": "dubai|2009-10-23|2009-10-23|&t=1",
+"total": 589,
+"split": "location",
+"children_sum": 589
+},
+{
+"w": "dubai|2010-02-11|2010-02-11|&t=1",
+"total": 639,
+"split": "location",
+"children_sum": 639
+},
+{
+"w": "dubai|2010-03-10|2010-03-10|&t=1",
+"total": 518,
+"split": "location",
+"children_sum": 518
+},
+{
+"w": "dubai|2010-03-02|2010-03-02|&t=1",
+"total": 2022,
+"split": "location",
+"children_sum": 2022
+},
+{
+"w": "dubai|2010-06-29|2010-06-29|&t=1",
+"total": 530,
+"split": "location",
+"children_sum": 530
+},
+{
+"w": "dubai|2010-03-07|2010-03-07|&t=1",
+"total": 722,
+"split": "location",
+"children_sum": 722
+},
+{
+"w": "international-city|2009-04-14|2009-04-14|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2009-04-14|2009-04-14|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "motor-city|2009-04-14|2009-04-14|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "liwan|2009-04-14|2009-04-14|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-04-14|2009-04-14|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-04-14|2009-04-14|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "business-bay|2009-04-14|2009-04-14|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-04-14|2009-04-14|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-04-14|2009-04-14|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "arjan|2009-04-14|2009-04-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-04-14|2009-04-14|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-04-14|2009-04-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "world-trade-center|2009-04-14|2009-04-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2009-04-14|2009-04-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-04-23|2009-04-23|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "liwan|2009-04-23|2009-04-23|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-04-23|2009-04-23|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "international-city|2009-04-23|2009-04-23|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-04-23|2009-04-23|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jebel-ali|2009-04-23|2009-04-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2009-04-23|2009-04-23|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "greens|2009-04-23|2009-04-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-04-21|2009-04-21|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "the-views|2009-04-23|2009-04-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-04-21|2009-04-21|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2009-04-21|2009-04-21|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "international-city|2009-04-21|2009-04-21|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2009-04-21|2009-04-21|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-04-21|2009-04-21|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-04-21|2009-04-21|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "greens|2009-04-21|2009-04-21|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "culture-village|2009-04-21|2009-04-21|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-04-21|2009-04-21|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-04-21|2009-04-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-views|2009-04-21|2009-04-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2009-06-08|2009-06-08|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-06-08|2009-06-08|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-06-08|2009-06-08|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-06-08|2009-06-08|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "arjan|2009-06-08|2009-06-08|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-06-08|2009-06-08|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-06-08|2009-06-08|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2009-06-08|2009-06-08|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2009-06-08|2009-06-08|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "greens|2009-06-08|2009-06-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-views|2009-06-08|2009-06-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-06-08|2009-06-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-06-03|2009-06-03|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-06-03|2009-06-03|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-06-03|2009-06-03|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "arjan|2009-06-03|2009-06-03|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-06-03|2009-06-03|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-06-03|2009-06-03|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "business-bay|2009-06-03|2009-06-03|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-06-03|2009-06-03|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-06-03|2009-06-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-04-20|2009-04-20|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "culture-village|2009-04-20|2009-04-20|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-04-20|2009-04-20|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "international-city|2009-04-20|2009-04-20|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "maritime-city|2009-04-20|2009-04-20|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "arabian-ranches-3|2009-04-20|2009-04-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "greens|2009-04-20|2009-04-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-04-20|2009-04-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-04-20|2009-04-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-04-20|2009-04-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2009-04-20|2009-04-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "international-city|2009-06-04|2009-06-04|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-06-04|2009-06-04|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-06-04|2009-06-04|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-06-04|2009-06-04|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-06-04|2009-06-04|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "greens|2009-06-04|2009-06-04|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "arjan|2009-06-04|2009-06-04|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-06-04|2009-06-04|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "the-views|2009-06-04|2009-06-04|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-06-04|2009-06-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2009-06-04|2009-06-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan|2009-05-26|2009-05-26|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-05-26|2009-05-26|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "international-city|2009-05-26|2009-05-26|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-05-26|2009-05-26|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-05-26|2009-05-26|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-05-26|2009-05-26|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "business-bay|2009-05-26|2009-05-26|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-05-26|2009-05-26|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "greens|2009-05-26|2009-05-26|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "motor-city|2009-05-26|2009-05-26|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-05-26|2009-05-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-views|2009-05-26|2009-05-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-05-27|2009-05-27|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-05-27|2009-05-27|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2009-05-27|2009-05-27|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "international-city|2009-05-27|2009-05-27|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2009-05-27|2009-05-27|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "liwan|2009-05-27|2009-05-27|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "arjan|2009-05-27|2009-05-27|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2009-05-27|2009-05-27|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "greens|2009-05-27|2009-05-27|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2009-05-27|2009-05-27|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-05-27|2009-05-27|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-05-27|2009-05-27|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2009-05-27|2009-05-27|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-05-27|2009-05-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-05-27|2009-05-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-05-27|2009-05-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "international-city|2009-06-01|2009-06-01|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "greens|2009-06-01|2009-06-01|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-06-01|2009-06-01|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-06-01|2009-06-01|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "bur-dubai|2009-06-01|2009-06-01|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-06-01|2009-06-01|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-06-01|2009-06-01|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-06-01|2009-06-01|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-06-01|2009-06-01|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-06-01|2009-06-01|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2009-05-17|2009-05-17|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "international-city|2009-05-17|2009-05-17|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "liwan|2009-05-17|2009-05-17|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "motor-city|2009-05-17|2009-05-17|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-05-17|2009-05-17|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-05-17|2009-05-17|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2009-05-17|2009-05-17|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2009-05-17|2009-05-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-05-28|2009-05-28|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "international-city|2009-05-28|2009-05-28|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-05-28|2009-05-28|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-05-28|2009-05-28|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-05-28|2009-05-28|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-05-28|2009-05-28|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "greens|2009-05-28|2009-05-28|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2009-05-28|2009-05-28|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2009-05-28|2009-05-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-05-20|2009-05-20|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-05-20|2009-05-20|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2009-05-20|2009-05-20|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "international-city|2009-05-20|2009-05-20|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-05-20|2009-05-20|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2009-05-20|2009-05-20|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "liwan|2009-05-20|2009-05-20|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-05-20|2009-05-20|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "business-bay|2009-05-20|2009-05-20|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2009-05-20|2009-05-20|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "motor-city|2009-05-20|2009-05-20|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-05-20|2009-05-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-05-20|2009-05-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2009-05-20|2009-05-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-05-20|2009-05-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "culture-village|2009-05-20|2009-05-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "greens|2009-05-20|2009-05-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2009-06-14|2009-06-14|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2009-06-14|2009-06-14|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "arjan|2009-06-14|2009-06-14|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-06-14|2009-06-14|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-06-14|2009-06-14|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "bur-dubai|2009-06-14|2009-06-14|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-06-14|2009-06-14|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "the-views|2009-06-14|2009-06-14|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "greens|2009-06-14|2009-06-14|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "international-city|2009-06-14|2009-06-14|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "culture-village|2009-06-14|2009-06-14|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-06-14|2009-06-14|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-06-14|2009-06-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-06-14|2009-06-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-06-15|2009-06-15|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-06-15|2009-06-15|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-06-15|2009-06-15|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "motor-city|2009-06-15|2009-06-15|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2009-06-15|2009-06-15|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-06-15|2009-06-15|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "international-city|2009-06-15|2009-06-15|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "business-bay|2009-06-15|2009-06-15|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2009-06-15|2009-06-15|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "culture-village|2009-06-15|2009-06-15|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-06-15|2009-06-15|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-06-15|2009-06-15|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "greens|2009-06-15|2009-06-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "majan|2009-06-15|2009-06-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2009-06-15|2009-06-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bur-dubai|2009-06-15|2009-06-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "international-city|2009-06-10|2009-06-10|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2009-06-10|2009-06-10|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-06-10|2009-06-10|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "arjan|2009-06-10|2009-06-10|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-06-10|2009-06-10|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-06-10|2009-06-10|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "motor-city|2009-06-10|2009-06-10|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "the-views|2009-06-10|2009-06-10|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-06-10|2009-06-10|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "greens|2009-06-10|2009-06-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-06-10|2009-06-10|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-06-10|2009-06-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bur-dubai|2009-06-10|2009-06-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-08-09|2009-08-09|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "international-city|2009-08-09|2009-08-09|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-08-09|2009-08-09|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-08-09|2009-08-09|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "world-trade-center|2009-08-09|2009-08-09|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "business-bay|2009-08-09|2009-08-09|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "motor-city|2009-08-09|2009-08-09|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "greens|2009-08-09|2009-08-09|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2009-08-09|2009-08-09|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-08-09|2009-08-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2009-08-09|2009-08-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-08-09|2009-08-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-08-09|2009-08-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-08-09|2009-08-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-07-08|2009-07-08|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-07-08|2009-07-08|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-07-08|2009-07-08|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "international-city|2009-07-08|2009-07-08|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "arjan|2009-07-08|2009-07-08|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-barsha|2009-07-08|2009-07-08|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-07-08|2009-07-08|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-07-08|2009-07-08|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "bur-dubai|2009-07-08|2009-07-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jebel-ali|2009-07-08|2009-07-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-07-08|2009-07-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-07-08|2009-07-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2009-07-08|2009-07-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2009-07-08|2009-07-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-world-islands|2009-07-08|2009-07-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-07-16|2009-07-16|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-07-16|2009-07-16|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-07-16|2009-07-16|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-07-16|2009-07-16|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "international-city|2009-07-16|2009-07-16|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-07-16|2009-07-16|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "bur-dubai|2009-07-16|2009-07-16|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2009-07-16|2009-07-16|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-07-16|2009-07-16|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2009-07-16|2009-07-16|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-barsha|2009-07-16|2009-07-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-07-16|2009-07-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "greens|2009-07-16|2009-07-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan|2009-07-16|2009-07-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-07-16|2009-07-16|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2009-07-16|2009-07-16|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-08-05|2009-08-05|&t=1",
+"total": 48,
+"pages": 1
+},
+{
+"w": "arjan|2009-08-05|2009-08-05|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2009-08-05|2009-08-05|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-08-05|2009-08-05|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-08-05|2009-08-05|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-08-05|2009-08-05|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2009-08-05|2009-08-05|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "business-bay|2009-08-05|2009-08-05|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-08-05|2009-08-05|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "international-city|2009-08-05|2009-08-05|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-08-05|2009-08-05|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "motor-city|2009-08-05|2009-08-05|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-08-05|2009-08-05|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2009-08-05|2009-08-05|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "the-views|2009-08-05|2009-08-05|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-08-05|2009-08-05|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-08-12|2009-08-12|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "jebel-ali|2009-08-12|2009-08-12|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-08-12|2009-08-12|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-08-12|2009-08-12|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "international-city|2009-08-12|2009-08-12|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-08-12|2009-08-12|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-08-12|2009-08-12|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2009-08-12|2009-08-12|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "greens|2009-08-12|2009-08-12|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "motor-city|2009-08-12|2009-08-12|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-08-12|2009-08-12|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2009-08-12|2009-08-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-08-10|2009-08-10|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2009-08-10|2009-08-10|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-08-10|2009-08-10|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-08-10|2009-08-10|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2009-08-10|2009-08-10|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "business-bay|2009-08-10|2009-08-10|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "international-city|2009-08-10|2009-08-10|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "culture-village|2009-08-10|2009-08-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2009-08-10|2009-08-10|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "motor-city|2009-08-10|2009-08-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2009-09-14|2009-09-14|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2009-09-14|2009-09-14|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2009-09-14|2009-09-14|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2009-09-14|2009-09-14|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "international-city|2009-09-14|2009-09-14|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "motor-city|2009-09-14|2009-09-14|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "arjan|2009-09-14|2009-09-14|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2009-09-14|2009-09-14|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2009-09-14|2009-09-14|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "the-views|2009-09-14|2009-09-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "greens|2009-09-14|2009-09-14|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2009-09-14|2009-09-14|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2009-09-14|2009-09-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-09-14|2009-09-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2009-09-14|2009-09-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2010-02-11|2010-02-11|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "international-city|2010-02-11|2010-02-11|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2010-02-11|2010-02-11|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-marina|2010-02-11|2010-02-11|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2010-02-11|2010-02-11|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2010-02-11|2010-02-11|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "business-bay|2010-02-11|2010-02-11|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "greens|2010-02-11|2010-02-11|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2010-02-11|2010-02-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2010-02-11|2010-02-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2010-02-11|2010-02-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2010-02-11|2010-02-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2010-03-10|2010-03-10|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2010-03-10|2010-03-10|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2010-03-10|2010-03-10|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2010-03-10|2010-03-10|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2010-03-10|2010-03-10|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2010-03-10|2010-03-10|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "international-city|2010-03-10|2010-03-10|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "motor-city|2010-03-10|2010-03-10|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2010-03-10|2010-03-10|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2010-03-10|2010-03-10|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2010-03-10|2010-03-10|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-lifestyle-city|2010-03-10|2010-03-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "majan|2010-03-10|2010-03-10|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2010-03-10|2010-03-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2010-03-10|2010-03-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "greens|2010-03-10|2010-03-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-park|2010-03-10|2010-03-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "international-city|2010-03-02|2010-03-02|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2010-03-02|2010-03-02|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "motor-city|2010-03-02|2010-03-02|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2010-03-02|2010-03-02|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2010-03-02|2010-03-02|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2010-03-02|2010-03-02|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2010-03-02|2010-03-02|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2010-03-02|2010-03-02|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2010-03-02|2010-03-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "deira|2010-03-02|2010-03-02|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2010-03-02|2010-03-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2010-03-02|2010-03-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-views|2010-06-29|2010-06-29|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "dubai-marina|2010-06-29|2010-06-29|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2010-06-29|2010-06-29|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "business-bay|2010-06-29|2010-06-29|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2010-06-29|2010-06-29|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2010-06-29|2010-06-29|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "greens|2010-06-29|2010-06-29|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "international-city|2010-06-29|2010-06-29|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2010-06-29|2010-06-29|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2010-06-29|2010-06-29|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2010-06-29|2010-06-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2010-06-29|2010-06-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2010-06-29|2010-06-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2010-03-07|2010-03-07|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2010-03-07|2010-03-07|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2010-03-07|2010-03-07|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "the-views|2010-03-07|2010-03-07|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2010-03-07|2010-03-07|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "motor-city|2010-03-07|2010-03-07|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2010-03-07|2010-03-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2010-03-07|2010-03-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2010-03-07|2010-03-07|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2010-03-07|2010-03-07|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2010-03-07|2010-03-07|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2009-04-14|2009-04-14|&t=1",
+"total": 334,
+"pages": 7
+},
+{
+"w": "jumeirah-village-circle|2009-04-14|2009-04-14|&t=1",
+"total": 306,
+"pages": 7
+},
+{
+"w": "dubai-marina|2009-04-14|2009-04-14|&t=1",
+"total": 114,
+"pages": 3
+},
+{
+"w": "palm-jumeirah|2009-04-23|2009-04-23|&t=1",
+"total": 91,
+"pages": 2
+},
+{
+"w": "dubai-marina|2009-04-23|2009-04-23|&t=1",
+"total": 218,
+"pages": 5
+},
+{
+"w": "jumeirah-village-triangle|2009-04-23|2009-04-23|&t=1",
+"total": 88,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2009-04-23|2009-04-23|&t=1",
+"total": 225,
+"pages": 5
+},
+{
+"w": "jumeirah-village-circle|2009-04-21|2009-04-21|&t=1",
+"total": 252,
+"pages": 6
+},
+{
+"w": "remraam|2009-04-21|2009-04-21|&t=1",
+"total": 189,
+"pages": 4
+},
+{
+"w": "dubai-marina|2009-04-21|2009-04-21|&t=1",
+"total": 98,
+"pages": 2
+},
+{
+"w": "jumeirah-lake-towers|2009-06-08|2009-06-08|&t=1",
+"total": 133,
+"pages": 3
+},
+{
+"w": "business-bay|2009-06-08|2009-06-08|&t=1",
+"total": 69,
+"pages": 2
+},
+{
+"w": "motor-city|2009-06-08|2009-06-08|&t=1",
+"total": 63,
+"pages": 2
+},
+{
+"w": "international-city|2009-06-08|2009-06-08|&t=1",
+"total": 59,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2009-06-03|2009-06-03|&t=1",
+"total": 254,
+"pages": 6
+},
+{
+"w": "international-city|2009-06-03|2009-06-03|&t=1",
+"total": 105,
+"pages": 3
+},
+{
+"w": "dubai-marina|2009-06-03|2009-06-03|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "jumeirah-village-triangle|2009-04-20|2009-04-20|&t=1",
+"total": 206,
+"pages": 5
+},
+{
+"w": "jumeirah-village-circle|2009-04-20|2009-04-20|&t=1",
+"total": 95,
+"pages": 2
+},
+{
+"w": "remraam|2009-04-20|2009-04-20|&t=1",
+"total": 52,
+"pages": 2
+},
+{
+"w": "palm-jumeirah|2009-04-20|2009-04-20|&t=1",
+"total": 83,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2009-06-04|2009-06-04|&t=1",
+"total": 124,
+"pages": 3
+},
+{
+"w": "jumeirah-lake-towers|2009-06-04|2009-06-04|&t=1",
+"total": 229,
+"pages": 5
+},
+{
+"w": "discovery-gardens|2009-06-04|2009-06-04|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2009-05-26|2009-05-26|&t=1",
+"total": 259,
+"pages": 6
+},
+{
+"w": "dubai-sports-city|2009-05-26|2009-05-26|&t=1",
+"total": 105,
+"pages": 3
+},
+{
+"w": "jumeirah-village-circle|2009-05-27|2009-05-27|&t=1",
+"total": 221,
+"pages": 5
+},
+{
+"w": "discovery-gardens|2009-05-27|2009-05-27|&t=1",
+"total": 63,
+"pages": 2
+},
+{
+"w": "dubai-production-city-impz|2009-05-27|2009-05-27|&t=1",
+"total": 69,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2009-06-01|2009-06-01|&t=1",
+"total": 170,
+"pages": 4
+},
+{
+"w": "business-bay|2009-06-01|2009-06-01|&t=1",
+"total": 157,
+"pages": 4
+},
+{
+"w": "discovery-gardens|2009-06-01|2009-06-01|&t=1",
+"total": 95,
+"pages": 2
+},
+{
+"w": "palm-jumeirah|2009-05-17|2009-05-17|&t=1",
+"total": 443,
+"pages": 9
+},
+{
+"w": "discovery-gardens|2009-05-17|2009-05-17|&t=1",
+"total": 54,
+"pages": 2
+},
+{
+"w": "dubai-marina|2009-05-17|2009-05-17|&t=1",
+"total": 66,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2009-05-28|2009-05-28|&t=1",
+"total": 70,
+"pages": 2
+},
+{
+"w": "dubai-production-city-impz|2009-05-28|2009-05-28|&t=1",
+"total": 401,
+"pages": 9
+},
+{
+"w": "dubai-marina|2009-05-28|2009-05-28|&t=1",
+"total": 62,
+"pages": 2
+},
+{
+"w": "downtown-dubai|2009-05-28|2009-05-28|&t=1",
+"total": 54,
+"pages": 2
+},
+{
+"w": "palm-jumeirah|2009-05-28|2009-05-28|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "remraam|2009-05-20|2009-05-20|&t=1",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai-production-city-impz|2009-05-20|2009-05-20|&t=1",
+"total": 62,
+"pages": 2
+},
+{
+"w": "maritime-city|2009-05-20|2009-05-20|&t=1",
+"total": 137,
+"pages": 3
+},
+{
+"w": "discovery-gardens|2009-06-14|2009-06-14|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "jumeirah-village-triangle|2009-06-14|2009-06-14|&t=1",
+"total": 290,
+"pages": 6
+},
+{
+"w": "dubai-sports-city|2009-06-14|2009-06-14|&t=1",
+"total": 70,
+"pages": 2
+},
+{
+"w": "remraam|2009-06-15|2009-06-15|&t=1",
+"total": 291,
+"pages": 6
+},
+{
+"w": "arjan|2009-06-15|2009-06-15|&t=1",
+"total": 92,
+"pages": 2
+},
+{
+"w": "jumeirah-lake-towers|2009-06-15|2009-06-15|&t=1",
+"total": 113,
+"pages": 3
+},
+{
+"w": "jumeirah-village-circle|2009-06-15|2009-06-15|&t=1",
+"total": 54,
+"pages": 2
+},
+{
+"w": "dubai-production-city-impz|2009-06-10|2009-06-10|&t=1",
+"total": 236,
+"pages": 5
+},
+{
+"w": "dubai-sports-city|2009-06-10|2009-06-10|&t=1",
+"total": 105,
+"pages": 3
+},
+{
+"w": "remraam|2009-06-10|2009-06-10|&t=1",
+"total": 77,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2009-06-10|2009-06-10|&t=1",
+"total": 214,
+"pages": 5
+},
+{
+"w": "jumeirah-village-circle|2009-08-09|2009-08-09|&t=1",
+"total": 464,
+"pages": 10
+},
+{
+"w": "dubai-marina|2009-08-09|2009-08-09|&t=1",
+"total": 193,
+"pages": 4
+},
+{
+"w": "dubai-sports-city|2009-08-09|2009-08-09|&t=1",
+"total": 165,
+"pages": 4
+},
+{
+"w": "dubai-marina|2009-07-08|2009-07-08|&t=1",
+"total": 422,
+"pages": 9
+},
+{
+"w": "jumeirah-village-circle|2009-07-08|2009-07-08|&t=1",
+"total": 79,
+"pages": 2
+},
+{
+"w": "dubai-waterfront|2009-07-16|2009-07-16|&t=1",
+"total": 414,
+"pages": 9
+},
+{
+"w": "dubai-sports-city|2009-07-16|2009-07-16|&t=1",
+"total": 139,
+"pages": 3
+},
+{
+"w": "dubai-land-residence-complex|2009-07-16|2009-07-16|&t=1",
+"total": 128,
+"pages": 3
+},
+{
+"w": "business-bay|2009-07-16|2009-07-16|&t=1",
+"total": 111,
+"pages": 3
+},
+{
+"w": "dubai-production-city-impz|2009-08-05|2009-08-05|&t=1",
+"total": 310,
+"pages": 7
+},
+{
+"w": "jumeirah-village-circle|2009-08-05|2009-08-05|&t=1",
+"total": 180,
+"pages": 4
+},
+{
+"w": "dubai-land-residence-complex|2009-08-05|2009-08-05|&t=1",
+"total": 77,
+"pages": 2
+},
+{
+"w": "dubai-sports-city|2009-08-12|2009-08-12|&t=1",
+"total": 116,
+"pages": 3
+},
+{
+"w": "dubai-land-residence-complex|2009-08-12|2009-08-12|&t=1",
+"total": 59,
+"pages": 2
+},
+{
+"w": "palm-jumeirah|2009-08-12|2009-08-12|&t=1",
+"total": 150,
+"pages": 3
+},
+{
+"w": "jumeirah-village-circle|2009-08-12|2009-08-12|&t=1",
+"total": 93,
+"pages": 2
+},
+{
+"w": "city-of-arabia|2009-08-10|2009-08-10|&t=1",
+"total": 213,
+"pages": 5
+},
+{
+"w": "dubai-marina|2009-08-10|2009-08-10|&t=1",
+"total": 178,
+"pages": 4
+},
+{
+"w": "dubai-sports-city|2009-08-10|2009-08-10|&t=1",
+"total": 184,
+"pages": 4
+},
+{
+"w": "jumeirah-village-circle|2009-08-10|2009-08-10|&t=1",
+"total": 148,
+"pages": 3
+},
+{
+"w": "city-of-arabia|2009-09-14|2009-09-14|&t=1",
+"total": 202,
+"pages": 5
+},
+{
+"w": "dubai-land-residence-complex|2009-09-14|2009-09-14|&t=1",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1|td",
+"total": 589,
+"pages": 10
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1|td",
+"total": 553,
+"pages": 10
+},
+{
+"w": "dubai-marina|2010-03-10|2010-03-10|&t=1",
+"total": 62,
+"pages": 2
+},
+{
+"w": "business-bay|2010-03-10|2010-03-10|&t=1",
+"total": 260,
+"pages": 6
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1|td",
+"total": 860,
+"pages": 10
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1|td",
+"total": 686,
+"pages": 10
+},
+{
+"w": "the-views|2010-03-02|2010-03-02|&t=1",
+"total": 409,
+"pages": 9
+},
+{
+"w": "downtown-dubai|2010-06-29|2010-06-29|&t=1",
+"total": 437,
+"pages": 9
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1|td",
+"total": 654,
+"pages": 10
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1|ta",
+"total": 553,
+"pages": 10
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1",
+"total": 553,
+"note": "over cap, first and last 500 only"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1|ta",
+"total": 589,
+"pages": 10
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1",
+"total": 589,
+"note": "over cap, first and last 500 only"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1|ta",
+"total": 686,
+"pages": 10
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1",
+"total": 686,
+"note": "over cap, first and last 500 only"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1|ta",
+"total": 860,
+"pages": 10
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1",
+"total": 860,
+"note": "over cap, first and last 500 only"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1|ta",
+"total": 654,
+"pages": 10
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1",
+"total": 654,
+"note": "over cap, first and last 500 only"
+}
+]
+}
