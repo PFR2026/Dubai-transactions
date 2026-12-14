@@ -1,0 +1,546 @@
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2011-01-01",
+"end": "2015-12-31",
+"rows": 4674,
+"requests": 174,
+"seconds": 29,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2013-10-03|2013-10-03|&t=1",
+"total": 2105,
+"split": "location",
+"children_sum": 2105
+},
+{
+"w": "dubai|2013-10-02|2013-10-02|&t=1",
+"total": 1163,
+"split": "location",
+"children_sum": 1163
+},
+{
+"w": "dubai|2013-10-01|2013-10-01|&t=1",
+"total": 904,
+"split": "location",
+"children_sum": 904
+},
+{
+"w": "dubai|2013-09-26|2013-09-26|&t=1",
+"total": 508,
+"split": "location",
+"children_sum": 508
+},
+{
+"w": "dubai-investment-park-dip|2013-10-03|2013-10-03|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "al-furjan|2013-10-03|2013-10-03|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2013-10-03|2013-10-03|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2013-10-03|2013-10-03|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "motor-city|2013-10-03|2013-10-03|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2013-10-03|2013-10-03|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "greens|2013-10-03|2013-10-03|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2013-10-03|2013-10-03|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "the-hills|2013-10-03|2013-10-03|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "arjan|2013-10-03|2013-10-03|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "the-views|2013-10-03|2013-10-03|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2013-10-03|2013-10-03|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2013-10-03|2013-10-03|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "culture-village|2013-10-03|2013-10-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "deira|2013-10-03|2013-10-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2013-10-03|2013-10-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills|2013-10-03|2013-10-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2013-10-02|2013-10-02|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2013-10-02|2013-10-02|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "the-hills|2013-10-02|2013-10-02|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2013-10-02|2013-10-02|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2013-10-02|2013-10-02|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2013-10-02|2013-10-02|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2013-10-02|2013-10-02|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "motor-city|2013-10-02|2013-10-02|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2013-10-02|2013-10-02|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-furjan|2013-10-02|2013-10-02|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "the-views|2013-10-02|2013-10-02|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2013-10-02|2013-10-02|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "greens|2013-10-02|2013-10-02|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "liwan|2013-10-02|2013-10-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2013-10-02|2013-10-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2013-10-01|2013-10-01|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2013-10-01|2013-10-01|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2013-10-01|2013-10-01|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2013-10-01|2013-10-01|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "remraam|2013-10-01|2013-10-01|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2013-10-01|2013-10-01|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2013-10-01|2013-10-01|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2013-10-01|2013-10-01|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2013-10-01|2013-10-01|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "greens|2013-10-01|2013-10-01|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2013-10-01|2013-10-01|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "the-hills|2013-10-01|2013-10-01|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "the-views|2013-10-01|2013-10-01|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-furjan|2013-10-01|2013-10-01|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2013-10-01|2013-10-01|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2013-10-01|2013-10-01|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan|2013-10-01|2013-10-01|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "culture-village|2013-10-01|2013-10-01|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2013-10-01|2013-10-01|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "business-bay|2013-09-26|2013-09-26|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2013-09-26|2013-09-26|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "dubai-marina|2013-09-26|2013-09-26|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2013-09-26|2013-09-26|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2013-09-26|2013-09-26|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "international-city|2013-09-26|2013-09-26|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "the-hills|2013-09-26|2013-09-26|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2013-09-26|2013-09-26|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-furjan|2013-09-26|2013-09-26|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "damac-hills|2013-09-26|2013-09-26|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2013-09-26|2013-09-26|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2013-09-26|2013-09-26|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "arjan|2013-09-26|2013-09-26|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2013-09-26|2013-09-26|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "greens|2013-09-26|2013-09-26|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2013-09-26|2013-09-26|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "remraam|2013-09-26|2013-09-26|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2013-09-26|2013-09-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-views|2013-09-26|2013-09-26|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "world-trade-center|2013-09-26|2013-09-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2013-10-03|2013-10-03|&t=1",
+"total": 216,
+"pages": 5
+},
+{
+"w": "downtown-dubai|2013-10-03|2013-10-03|&t=1",
+"total": 413,
+"pages": 9
+},
+{
+"w": "jumeirah-lake-towers|2013-10-03|2013-10-03|&t=1",
+"total": 134,
+"pages": 3
+},
+{
+"w": "jumeirah-village-circle|2013-10-03|2013-10-03|&t=1",
+"total": 91,
+"pages": 2
+},
+{
+"w": "palm-jumeirah|2013-10-03|2013-10-03|&t=1",
+"total": 102,
+"pages": 3
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1|td",
+"total": 506,
+"pages": 10
+},
+{
+"w": "remraam|2013-10-03|2013-10-03|&t=1",
+"total": 87,
+"pages": 2
+},
+{
+"w": "international-city|2013-10-03|2013-10-03|&t=1",
+"total": 85,
+"pages": 2
+},
+{
+"w": "downtown-jebel-ali|2013-10-03|2013-10-03|&t=1",
+"total": 54,
+"pages": 2
+},
+{
+"w": "business-bay|2013-10-03|2013-10-03|&t=1",
+"total": 66,
+"pages": 2
+},
+{
+"w": "jumeirah-beach-residence|2013-10-03|2013-10-03|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2013-10-03|2013-10-03|&t=1",
+"total": 70,
+"pages": 2
+},
+{
+"w": "downtown-dubai|2013-10-02|2013-10-02|&t=1",
+"total": 241,
+"pages": 5
+},
+{
+"w": "dubai-silicon-oasis|2013-10-02|2013-10-02|&t=1",
+"total": 101,
+"pages": 3
+},
+{
+"w": "dubai-marina|2013-10-02|2013-10-02|&t=1",
+"total": 148,
+"pages": 3
+},
+{
+"w": "jumeirah-lake-towers|2013-10-02|2013-10-02|&t=1",
+"total": 86,
+"pages": 2
+},
+{
+"w": "dubai-sports-city|2013-10-02|2013-10-02|&t=1",
+"total": 81,
+"pages": 2
+},
+{
+"w": "international-city|2013-10-02|2013-10-02|&t=1",
+"total": 77,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2013-10-02|2013-10-02|&t=1",
+"total": 99,
+"pages": 2
+},
+{
+"w": "business-bay|2013-10-02|2013-10-02|&t=1",
+"total": 55,
+"pages": 2
+},
+{
+"w": "remraam|2013-10-02|2013-10-02|&t=1",
+"total": 55,
+"pages": 2
+},
+{
+"w": "motor-city|2013-10-01|2013-10-01|&t=1",
+"total": 134,
+"pages": 3
+},
+{
+"w": "dubai-marina|2013-10-01|2013-10-01|&t=1",
+"total": 226,
+"pages": 5
+},
+{
+"w": "dubai-production-city-impz|2013-10-01|2013-10-01|&t=1",
+"total": 97,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2013-10-01|2013-10-01|&t=1",
+"total": 80,
+"pages": 2
+},
+{
+"w": "international-city|2013-10-01|2013-10-01|&t=1",
+"total": 66,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2013-09-26|2013-09-26|&t=1",
+"total": 95,
+"pages": 2
+},
+{
+"w": "business-bay|2013-10-01|2013-10-01|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "motor-city|2013-09-26|2013-09-26|&t=1",
+"total": 163,
+"pages": 4
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1|ta",
+"total": 506,
+"pages": 10
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1",
+"total": 506,
+"note": "over cap, first and last 500 only"
+}
+]
+}
