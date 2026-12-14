@@ -1,0 +1,44 @@
+[
+ {
+  "tab": "transaction",
+  "buttons_seen": [
+   "Click to reveal"
+  ]
+ },
+ {
+  "tab": "rent",
+  "buttons_seen": [
+   "Click to reveal"
+  ]
+ },
+ {
+  "tab": "land",
+  "buttons_seen": [
+   "Click to reveal"
+  ]
+ },
+ {
+  "tab": "unit",
+  "buttons_seen": [
+   "Click to reveal"
+  ]
+ },
+ {
+  "tab": "building",
+  "buttons_seen": [
+   "Click to reveal"
+  ]
+ },
+ {
+  "tab": "project",
+  "buttons_seen": [
+   "Click to reveal"
+  ]
+ },
+ {
+  "tab": "valuation",
+  "buttons_seen": [
+   "Click to reveal"
+  ]
+ }
+]
