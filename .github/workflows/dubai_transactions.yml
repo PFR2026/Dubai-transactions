@@ -4,18 +4,38 @@ on:
   workflow_dispatch:
     inputs:
       stage:
-        description: "probe = record how each source serves its data"
+        description: "probe, probe2..probe5, or pf (Property Finder pull)"
         required: true
         default: probe
+      cat:
+        description: "pf only: sold or rented"
+        required: false
+        default: sold
+      usage:
+        description: "pf only: residential or commercial"
+        required: false
+        default: residential
+      start:
+        description: "pf only: first date, YYYY-MM-DD"
+        required: false
+        default: ""
+      end:
+        description: "pf only: last date, YYYY-MM-DD"
+        required: false
+        default: ""
+      conc:
+        description: "pf only: pages fetched at once"
+        required: false
+        default: "8"
 permissions:
   contents: write
 concurrency:
-  group: dubai-transactions
+  group: dubai-transactions-${{ inputs.stage }}-${{ inputs.cat }}-${{ inputs.usage }}-${{ inputs.start }}
   cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,11 +60,21 @@ jobs:
       - name: Probe 5
         if: ${{ inputs.stage == 'probe5' }}
         run: python probe5.py
+      - name: Property Finder pull
+        if: ${{ inputs.stage == 'pf' }}
+        env:
+          CAT: ${{ inputs.cat }}
+          USAGE: ${{ inputs.usage }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+          CONC: ${{ inputs.conc }}
+        run: python pf_pull.py --cat "$CAT" --usage "$USAGE" --start "$START" --end "$END" --conc "$CONC"
       - name: Save results to repo
         if: always()
         run: |
           git config user.name "dubai-transactions-bot"
           git config user.email "actions@users.noreply.github.com"
           for d in probe_out data; do [ -e "$d" ] && git add -A "$d"; done; true
-          git diff --cached --quiet || git commit -m "dubai-transactions: ${{ inputs.stage }} results"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "dubai-transactions: ${{ inputs.stage }} ${{ inputs.cat }} ${{ inputs.usage }} ${{ inputs.start }} results"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*7)); done

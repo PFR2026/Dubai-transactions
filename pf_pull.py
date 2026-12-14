@@ -1,0 +1,146 @@
+"""Pull Property Finder transactions (sold or rented) for Dubai.
+
+Property Finder shows at most 500 rows (10 pages of 50) for any one query, so
+the pull splits the date range until each window holds 500 rows or fewer.
+A single day over 500 is split by property type (residential only), then by
+community. Residential and commercial are separate runs (--usage). Every row Property Finder returns is kept as is.
+
+Usage: python pf_pull.py --cat sold --usage residential --start 2016-01-01 --end 2016-12-31 [--conc 8]
+Output: data/pf/<cat>/<usage>_<start>_<end>.jsonl.gz  (one JSON row per transaction)
+        data/pf/<cat>/<usage>_<start>_<end>.windows.json (every window: total, fetched)
+"""
+import argparse, asyncio, gzip, json, math, pathlib, random, re, sys, time
+from datetime import date, timedelta
+from playwright.async_api import async_playwright
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+SITE = "https://www.propertyfinder.ae"
+CAP, SIZE = 500, 50
+TYPES = ["1", "35", "22", "20", "10", "5", "45"]  # apt, villa, townhouse, penthouse, building, land, hotel
+
+
+def nd(html):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    return json.loads(m.group(1)) if m else None
+
+
+class Puller:
+    def __init__(self, req, cat, conc, usage):
+        self.req, self.cat, self.usage = req, cat, usage
+        self.sem = asyncio.Semaphore(conc)
+        self.rows, self.windows, self.n_req, self.errors = {}, [], 0, []
+        self.t0 = time.time()
+
+    def url(self, slug, s, e, page=1, extra=""):
+        q = f"?start_date={s}&end_date={e}&size={SIZE}"
+        if self.usage == "commercial":
+            q += "&usage=commercial"
+        if page > 1:
+            q += f"&page={page}"
+        return f"{SITE}/en/transactions/{self.cat}/{slug}{q}{extra}"
+
+    async def get(self, url):
+        for attempt in range(7):
+            async with self.sem:
+                try:
+                    r = await self.req.get(url, timeout=90_000)
+                    st = r.status
+                    body = await r.text() if st == 200 else ""
+                except Exception as ex:
+                    st, body = -1, repr(ex)[:200]
+            self.n_req += 1
+            if st == 200:
+                d = nd(body)
+                if d:
+                    return d["props"]["pageProps"]
+            if st == 404:
+                return None
+            await asyncio.sleep(min(120, 3 * 2 ** attempt) + random.random() * 2)
+        self.errors.append(url)
+        return None
+
+    def keep(self, pp, win):
+        for x in ((pp or {}).get("list") or {}).get("transactionList") or []:
+            k = x.get("id") or json.dumps(x, sort_keys=True)
+            if k not in self.rows:
+                x["_window"] = win
+                self.rows[k] = x
+
+    async def leaf(self, slug, s, e, total, pp1, extra, label):
+        self.keep(pp1, label)
+        pages = min(math.ceil(total / SIZE), CAP // SIZE)
+        res = await asyncio.gather(*[self.get(self.url(slug, s, e, p, extra)) for p in range(2, pages + 1)])
+        for pp in res:
+            self.keep(pp, label)
+        self.windows.append({"w": label, "total": total, "pages": pages})
+
+    async def window(self, s, e, slug="dubai", extra="", depth=0):
+        label = f"{slug}|{s}|{e}|{extra}"
+        pp = await self.get(self.url(slug, s, e, 1, extra))
+        if pp is None:
+            self.windows.append({"w": label, "total": None, "note": "no page"}); return
+        total = ((pp.get("list") or {}).get("totalTransactionCount")) or 0
+        if total == 0:
+            self.windows.append({"w": label, "total": 0}); return
+        if total <= CAP:
+            await self.leaf(slug, s, e, total, pp, extra, label); return
+        ds, de = date.fromisoformat(s), date.fromisoformat(e)
+        if ds < de:
+            mid = ds + (de - ds) // 2
+            await asyncio.gather(self.window(s, mid.isoformat(), slug, extra, depth + 1),
+                                 self.window((mid + timedelta(days=1)).isoformat(), e, slug, extra, depth + 1))
+            return
+        if not extra and self.usage == "residential":  # one day over 500: split by property type first
+            self.windows.append({"w": label, "total": total, "split": "type"})
+            await asyncio.gather(*[self.window(s, e, slug, f"&t={t}", depth + 1) for t in TYPES])
+            return
+        kids = [c for c in (pp.get("childLocations") or []) if c.get("slugEn")]
+        if kids and slug == "dubai":  # then by community, keeping the type
+            got = sum(c.get("transactionCount") or 0 for c in kids)
+            self.windows.append({"w": label, "total": total, "split": "location", "children_sum": got})
+            await asyncio.gather(*[self.window(s, e, c["slugEn"], extra, depth + 1) for c in kids])
+            return
+        # still over 500 for one day, one place, one type: take newest and oldest 500
+        await self.leaf(slug, s, e, total, pp, extra, label + "|td")
+        pp2 = await self.get(self.url(slug, s, e, 1, extra + "&sort=ta"))
+        if pp2:
+            await self.leaf(slug, s, e, total, pp2, extra + "&sort=ta", label + "|ta")
+        self.windows.append({"w": label, "total": total, "note": "over cap, first and last 500 only"})
+
+
+async def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cat", required=True, choices=["sold", "rented"])
+    ap.add_argument("--start", required=True); ap.add_argument("--end", required=True)
+    ap.add_argument("--conc", type=int, default=8)
+    ap.add_argument("--usage", default="residential", choices=["residential", "commercial"])
+    ap.add_argument("--chunk-days", type=int, default=31)
+    a = ap.parse_args()
+    out = pathlib.Path("data/pf") / a.cat; out.mkdir(parents=True, exist_ok=True)
+    stem = f"{a.usage}_{a.start}_{a.end}"
+    async with async_playwright() as p:
+        br = await p.chromium.launch(headless=True)
+        ctx = await br.new_context(user_agent=UA, locale="en-US")
+        page = await ctx.new_page()
+        await page.goto(f"{SITE}/en/transactions/{a.cat}/dubai", wait_until="domcontentloaded", timeout=90_000)
+        await asyncio.sleep(5)
+        P = Puller(ctx.request, a.cat, a.conc, a.usage)
+        d = date.fromisoformat(a.start); end = date.fromisoformat(a.end)
+        while d <= end:  # month-sized starting windows keep each query light
+            e = min(end, d + timedelta(days=a.chunk_days - 1))
+            await P.window(d.isoformat(), e.isoformat())
+            print(f"{d}..{e} rows={len(P.rows)} requests={P.n_req} errors={len(P.errors)} "
+                  f"elapsed={time.time() - P.t0:.0f}s", flush=True)
+            d = e + timedelta(days=1)
+        await br.close()
+    with gzip.open(out / f"{stem}.jsonl.gz", "wt", encoding="utf-8") as f:
+        for x in P.rows.values():
+            f.write(json.dumps(x, ensure_ascii=False) + "\n")
+    (out / f"{stem}.windows.json").write_text(json.dumps(
+        {"cat": a.cat, "usage": a.usage, "start": a.start, "end": a.end, "rows": len(P.rows), "requests": P.n_req,
+         "seconds": round(time.time() - P.t0), "errors": P.errors, "windows": P.windows}, indent=0))
+    print("done rows", len(P.rows), "requests", P.n_req, "errors", len(P.errors))
+
+
+asyncio.run(main())
