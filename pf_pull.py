@@ -38,7 +38,8 @@ class Puller:
             q += "&usage=commercial"
         if page > 1:
             q += f"&page={page}"
-        return f"{SITE}/en/transactions/{self.cat}/{slug}{q}{extra}"
+        path = slug if slug == "dubai" else f"dubai/{slug}"  # community pages live under /dubai/
+        return f"{SITE}/en/transactions/{self.cat}/{path}{q}{extra}"
 
     async def get(self, url):
         for attempt in range(7):
@@ -116,9 +117,16 @@ async def main():
     ap.add_argument("--conc", type=int, default=8)
     ap.add_argument("--usage", default="residential", choices=["residential", "commercial"])
     ap.add_argument("--chunk-days", type=int, default=31)
+    ap.add_argument("--redo", action="store_true",
+                    help="re-pull only the busy days that an earlier run split by community, into <stem>_repair")
     a = ap.parse_args()
     out = pathlib.Path("data/pf") / a.cat; out.mkdir(parents=True, exist_ok=True)
     stem = f"{a.usage}_{a.start}_{a.end}"
+    redo = []
+    if a.redo:
+        old = json.loads((out / f"{stem}.windows.json").read_text())
+        redo = [x["w"].split("|") for x in old["windows"] if x.get("split") == "location" and x["w"].startswith("dubai|")]
+        stem += "_repair"
     async with async_playwright() as p:
         br = await p.chromium.launch(headless=True)
         ctx = await br.new_context(user_agent=UA, locale="en-US")
@@ -127,6 +135,10 @@ async def main():
         await asyncio.sleep(5)
         P = Puller(ctx.request, a.cat, a.conc, a.usage)
         d = date.fromisoformat(a.start); end = date.fromisoformat(a.end)
+        if a.redo:
+            await asyncio.gather(*[P.window(ws, we, "dubai", ex) for _, ws, we, ex in redo])
+            print(f"redo {len(redo)} windows rows={len(P.rows)} requests={P.n_req} errors={len(P.errors)}", flush=True)
+            d = end + timedelta(days=1)
         while d <= end:  # month-sized starting windows keep each query light
             e = min(end, d + timedelta(days=a.chunk_days - 1))
             await P.window(d.isoformat(), e.isoformat())

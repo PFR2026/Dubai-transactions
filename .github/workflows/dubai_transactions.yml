@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       stage:
-        description: "probe, probe2..probe5, or pf (Property Finder pull)"
+        description: "probe, probe2..probe5, pf (Property Finder pull) or pfredo (re-pull busy days of an earlier pf run)"
         required: true
         default: probe
       cat:
@@ -61,14 +61,15 @@ jobs:
         if: ${{ inputs.stage == 'probe5' }}
         run: python probe5.py
       - name: Property Finder pull
-        if: ${{ inputs.stage == 'pf' }}
+        if: ${{ inputs.stage == 'pf' || inputs.stage == 'pfredo' }}
         env:
+          STAGE: ${{ inputs.stage }}
           CAT: ${{ inputs.cat }}
           USAGE: ${{ inputs.usage }}
           START: ${{ inputs.start }}
           END: ${{ inputs.end }}
           CONC: ${{ inputs.conc }}
-        run: python pf_pull.py --cat "$CAT" --usage "$USAGE" --start "$START" --end "$END" --conc "$CONC"
+        run: python pf_pull.py --cat "$CAT" --usage "$USAGE" --start "$START" --end "$END" --conc "$CONC" $( [ "$STAGE" = pfredo ] && echo --redo )
       - name: Save results to repo
         if: always()
         run: |
