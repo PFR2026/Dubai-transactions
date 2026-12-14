@@ -34,6 +34,9 @@ jobs:
       - name: Probe 3
         if: ${{ inputs.stage == 'probe3' }}
         run: python probe3.py
+      - name: Probe 4
+        if: ${{ inputs.stage == 'probe4' }}
+        run: python probe4.py
       - name: Save results to repo
         if: always()
         run: |
