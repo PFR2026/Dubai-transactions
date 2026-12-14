@@ -1,0 +1,38 @@
+# Goes in the repo at .github/workflows/dubai_transactions.yml
+name: dubai-transactions
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: "probe = record how each source serves its data"
+        required: true
+        default: probe
+permissions:
+  contents: write
+concurrency:
+  group: dubai-transactions
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install playwright==1.47.0 pandas pyarrow
+          python -m playwright install --with-deps chromium
+      - name: Probe sources
+        if: ${{ inputs.stage == 'probe' }}
+        run: python probe.py
+      - name: Save results to repo
+        if: always()
+        run: |
+          git config user.name "dubai-transactions-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for d in probe_out data; do [ -e "$d" ] && git add -A "$d"; done; true
+          git diff --cached --quiet || git commit -m "dubai-transactions: ${{ inputs.stage }} results"
+          git push
