@@ -60,6 +60,9 @@ jobs:
       - name: Probe 5
         if: ${{ inputs.stage == 'probe5' }}
         run: python probe5.py
+      - name: Probe Bayut
+        if: ${{ inputs.stage == 'probe_bayut' }}
+        run: python probe_bayut.py
       - name: Property Finder pull
         if: ${{ inputs.stage == 'pf' || inputs.stage == 'pfredo' }}
         env:
