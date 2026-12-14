@@ -1,0 +1,28 @@
+{
+ "requests": [
+  [
+   "GET",
+   "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+   ""
+  ],
+  [
+   "GET",
+   "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   ""
+  ],
+  [
+   "POST",
+   "https://dubailand.gov.ae/cdn-cgi/rum?",
+   "{\"startTime\":1797290569390,\"pageloadId\":\"93293aae-ce33-4ef8-bb63-8fc7332883ef\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://dubailand.gov.ae/en/open-data/real-estate-data/\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"126\",\"bv\":\"126\",\"ov\":\"10\"},\"memory\":{\"totalJSHeapSize\":10000000,\"usedJSHeapSize\":10000000,\"jsHeapSizeLimit\":2190000000},\"firstPaint\":0,\"firstContentfulPaint\":0,\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"domainLookupStart\":6,\"domainLookupEnd\":3"
+  ]
+ ],
+ "console": [
+  "Failed to load resource: the server responded with a status of 403 ()"
+ ],
+ "title": "Attention Required! | Cloudflare",
+ "url": "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+ "text": "Sorry, you have been blocked\nYou are unable to access dubailand.gov.ae\nWhy have I been blocked?\n\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n\nWhat can I do to resolve this?\n\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n\nCloudflare Ray ID: a6a0f3eb0ef8f2d1 \u2022 Your IP: Click to reveal \u2022 Performance & security by Cloudflare",
+ "frames": [
+  "https://dubailand.gov.ae/en/open-data/real-estate-data/"
+ ]
+}

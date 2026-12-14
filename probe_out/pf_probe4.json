@@ -1,0 +1,21 @@
+{
+ "chunks": [
+  {
+   "src": "https://www.propertyfinder.ae/dataguru/_next/static/chunks/pages/transactions/%5Bcategory%5D/%5B...slug%5D-d8c8d3a042bf6d06.js",
+   "keys": [
+    "TransactionHistoryHero_PeriodTabCustom",
+    "SORT_NEWEST",
+    "range.from",
+    "onPeriodChange",
+    "selectedUnitNo"
+   ],
+   "len": 222709
+  }
+ ],
+ "nav": [
+  "https://www.propertyfinder.ae/en/transactions/sold/dubai/the-valley",
+  "https://www.propertyfinder.ae/en/transactions/sold/dubai/the-valley",
+  "https://www.propertyfinder.ae/en/transactions/sold/dubai/the-valley"
+ ],
+ "ui_err": "TimeoutError('Locator.click: Timeout 8000ms exceeded.\\nCall log:\\nwaiting for get_by_text(re.compile(r\"^Custom range$\")).first\\n')"
+}
