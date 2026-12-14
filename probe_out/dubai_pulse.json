@@ -1,0 +1,20 @@
+{
+ "source": "dubai_pulse",
+ "log": [],
+ "pages": [
+  {
+   "url": "https://www.dubaipulse.gov.ae/data/dld-transactions/dld_transactions-open",
+   "requests": [],
+   "file_links": [],
+   "next_data": null,
+   "error": "TimeoutError('Page.goto: Timeout 90000ms exceeded.\\nCall log:\\nnavigating to \"https://www.dubaipulse.gov.ae/data/dld-transactions/dld_transactions-open\", waiting until \"networkidle\"\\n')"
+  },
+  {
+   "url": "https://www.dubaipulse.gov.ae/data/dld-registration/dld_land_registry-open",
+   "requests": [],
+   "file_links": [],
+   "next_data": null,
+   "error": "Error('Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.dubaipulse.gov.ae/data/dld-registration/dld_land_registry-open\\nCall log:\\nnavigating to \"https://www.dubaipulse.gov.ae/data/dld-registration/dld_land_registry-open\", waiting until \"networkidle\"\\n')"
+  }
+ ]
+}
