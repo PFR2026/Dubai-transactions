@@ -28,6 +28,9 @@ jobs:
       - name: Probe sources
         if: ${{ inputs.stage == 'probe' }}
         run: python probe.py
+      - name: Probe 2
+        if: ${{ inputs.stage == 'probe2' }}
+        run: python probe2.py
       - name: Save results to repo
         if: always()
         run: |
