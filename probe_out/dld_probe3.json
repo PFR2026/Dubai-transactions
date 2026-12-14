@@ -1,0 +1,119 @@
+{
+ "calls": [],
+ "script_hits": {},
+ "direct": [
+  {
+   "path": "open-data/transactions",
+   "body": {
+    "P_FROM_DATE": "12/11/2026",
+    "P_TO_DATE": "12/14/2026",
+    "P_GROUP_ID": "",
+    "P_IS_OFFPLAN": "",
+    "P_IS_FREE_HOLD": "",
+    "P_AREA_ID": "",
+    "P_USAGE_ID": "",
+    "P_PROP_TYPE_ID": "",
+    "P_TAKE": "10",
+    "P_SKIP": "0",
+    "P_SORT": "TRANSACTION_NUMBER_ASC"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  },
+  {
+   "path": "open-data/transactions/export/csv",
+   "body": {
+    "P_FROM_DATE": "12/11/2026",
+    "P_TO_DATE": "12/14/2026",
+    "P_GROUP_ID": "",
+    "P_IS_OFFPLAN": "",
+    "P_IS_FREE_HOLD": "",
+    "P_AREA_ID": "",
+    "P_USAGE_ID": "",
+    "P_PROP_TYPE_ID": "",
+    "P_TAKE": "10",
+    "P_SKIP": "0",
+    "P_SORT": "TRANSACTION_NUMBER_ASC"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  },
+  {
+   "path": "open-data/rents",
+   "body": {
+    "P_DATE_TYPE": "0",
+    "P_FROM_DATE": "12/11/2026",
+    "P_TO_DATE": "12/14/2026",
+    "P_VERSION": "",
+    "P_AREA_ID": "",
+    "P_IS_OFFPLAN": "",
+    "P_IS_FREE_HOLD": "",
+    "P_PROP_TYPE_ID": "",
+    "P_USAGE_ID": "",
+    "P_TAKE": "10",
+    "P_SKIP": "0",
+    "P_SORT": "CONTRACT_NUMBER_ASC"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  },
+  {
+   "path": "open-data/rents/export/csv",
+   "body": {
+    "P_DATE_TYPE": "0",
+    "P_FROM_DATE": "12/11/2026",
+    "P_TO_DATE": "12/14/2026",
+    "P_VERSION": "",
+    "P_AREA_ID": "",
+    "P_IS_OFFPLAN": "",
+    "P_IS_FREE_HOLD": "",
+    "P_PROP_TYPE_ID": "",
+    "P_USAGE_ID": "",
+    "P_TAKE": "10",
+    "P_SKIP": "0",
+    "P_SORT": "CONTRACT_NUMBER_ASC"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  },
+  {
+   "path": "open-data/units",
+   "body": {
+    "P_TAKE": "10",
+    "P_SKIP": "0"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  },
+  {
+   "path": "open-data/lands",
+   "body": {
+    "P_TAKE": "10",
+    "P_SKIP": "0"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  },
+  {
+   "path": "open-data/buildings",
+   "body": {
+    "P_TAKE": "10",
+    "P_SKIP": "0"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  },
+  {
+   "path": "open-data/projects",
+   "body": {
+    "P_TAKE": "10",
+    "P_SKIP": "0"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  },
+  {
+   "path": "open-data/valuations",
+   "body": {
+    "P_TAKE": "10",
+    "P_SKIP": "0"
+   },
+   "error": "Error('Page.evaluate: TypeError: Failed to fetch\\n    at eval (eval at evaluate (:234:30), <anonymous>:1:36)\\n    at UtilityScript.evaluate (<anonymous>:241:19)\\n    at UtilityScript.<anonymous> (<anonymous>:1:44)')"
+  }
+ ],
+ "clicked": [],
+ "visible_texts": [],
+ "hrefs": []
+}

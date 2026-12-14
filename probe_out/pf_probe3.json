@@ -1,0 +1,881 @@
+{
+ "tests": [
+  {
+   "variant": "?page=2",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "2",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "page": "2",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=3y",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 518856
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "3y",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=5y",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 731545
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "5y",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=10y",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 918881
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "10y",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=all",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "all",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=max",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "max",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=2y",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "2y",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=6m",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 65104
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "6m",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?pageSize=100",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "pageSize": "100",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?page_size=100",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "page_size": "100",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?sort=td_asc",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "sort": "td_asc",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=custom&startDate=01/01/2015&endDate=31/12/2015",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "custom",
+    "startDate": "01/01/2015",
+    "endDate": "31/12/2015",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?period=custom&from=2015-01-01&to=2015-12-31",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "period": "custom",
+    "from": "2015-01-01",
+    "to": "2015-12-31",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  },
+  {
+   "variant": "?fromDate=2015-01-01&toDate=2015-12-31",
+   "html_status": 200,
+   "html": {
+    "period": null,
+    "summary_keys": [
+     "selectedSort",
+     "totalTransactionCount",
+     "volumeChange"
+    ],
+    "meta": {
+     "category": "1",
+     "pageSize": 10,
+     "selectedPageNo": "1",
+     "totalPageCount": 50,
+     "totalTransactionCount": 149091
+    },
+    "n": 10,
+    "first_dates": [
+     "2026-12-13",
+     "2026-12-13",
+     "2026-12-13"
+    ],
+    "last_dates": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "html_query": {
+    "fromDate": "2015-01-01",
+    "toDate": "2015-12-31",
+    "category": "sold",
+    "slug": [
+     "dubai"
+    ]
+   },
+   "data_status": 405,
+   "data_ct": "text/html; charset=UTF-8"
+  }
+ ],
+ "buildId": "Q1yqJLOqMBqi1f_u4ryus",
+ "root": {
+  "period": null,
+  "summary_keys": [
+   "selectedSort",
+   "totalTransactionCount",
+   "volumeChange"
+  ],
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 149091
+  },
+  "n": 10,
+  "first_dates": [
+   "2026-12-13",
+   "2026-12-13",
+   "2026-12-13"
+  ],
+  "last_dates": [
+   "2026-12-13",
+   "2026-12-13"
+  ]
+ },
+ "root_pageProps_keys": [
+  "_nextI18Next",
+  "abTests",
+  "blockSnowplowTracking",
+  "countryConfigs",
+  "devicePlatform",
+  "env",
+  "environment",
+  "featureFlags",
+  "featureToggles",
+  "flagshipId",
+  "remoteFlags",
+  "serverTraceId",
+  "adConfig",
+  "appConfig",
+  "category",
+  "childLocations",
+  "city",
+  "cmsMeta",
+  "filters",
+  "fragmentsResponse",
+  "hasAppBannerCookie",
+  "insights",
+  "list",
+  "listingsUrl",
+  "location",
+  "locationBreadcrumbs",
+  "market",
+  "metaTemplate",
+  "pageName",
+  "pageType",
+  "pageUrl",
+  "properties",
+  "referer",
+  "search",
+  "seoContent",
+  "seoLinks",
+  "summary"
+ ],
+ "root_query": {
+  "category": "sold",
+  "slug": [
+   "dubai"
+  ]
+ },
+ "childLocations_head": [
+  {
+   "averagePrice": null,
+   "citySlugEn": "dubai",
+   "locationId": 8648,
+   "locationType": "COMMUNITY",
+   "name": "Dubai South (Dubai World Central)",
+   "pathName": "Dubai",
+   "slug": "",
+   "slugEn": "dubai-south-dubai-world-central",
+   "transactionCount": 13919
+  },
+  {
+   "averagePrice": null,
+   "citySlugEn": "dubai",
+   "locationId": 73,
+   "locationType": "COMMUNITY",
+   "name": "Jumeirah Village Circle",
+   "pathName": "Dubai",
+   "slug": "",
+   "slugEn": "jumeirah-village-circle",
+   "transactionCount": 10046
+  },
+  {
+   "averagePrice": null,
+   "citySlugEn": "dubai",
+   "locationId": 121,
+   "locationType": "COMMUNITY",
+   "name": "Majan",
+   "pathName": "Dubai",
+   "slug": "",
+   "slugEn": "majan",
+   "transactionCount": 6040
+  },
+  {
+   "averagePrice": null,
+   "citySlugEn": "dubai",
+   "locationId": 123,
+   "locationType": "COMMUNITY",
+   "name": "Dubai Land Residence Complex",
+   "pathName": "Dubai",
+   "slug": "",
+   "slugEn": "dubai-land-residence-complex",
+   "transactionCount": 5822
+  },
+  {
+   "averagePrice": null,
+   "citySlugEn": "dubai",
+   "locationId": 36,
+   "locationType": "COMMUNITY",
+   "name": "Business Bay",
+   "pathName": "Dubai",
+   "slug": "",
+   "slugEn": "business-bay",
+   "transactionCount": 5026
+  }
+ ],
+ "n_childLocations": 136,
+ "js_key_context": [
+  " n=e[i.deals],s=o||null===n||n>0;return{deals:n,high:i.high&&s?e[i.high]:null,isPartial:!1,label:rA({interval:t,isRTL:a,period:e.period,t:r}),low:i.low&&s?e[i.low]:null,value:s?e[i.value]:null}}),c=l.findIndex(e=>!rc(e));return -1===c?[]:l.slice(",
+  " t(\"filters/price-period/month\");case\"weekly\":return t(\"filters/price-period/week\");case\"daily\":return t(\"filters/price-period/day\");default:return t(\"buy\")}};var i=r(88018);let a=e=>{let{t,value:r,locale:a,period:o,currencyCode:l,countryConfigs:",
+  " t=es(e);if(!t)return e.t(\"AskForPrice\");var a=t.currency?\" \".concat(t.currency):\"\",n=\"word\"===t.periodStyle?\" \":\"\",r=t.period?\"\".concat(n).concat(t.period):\"\";return\"\".concat(t.figure).concat(a).concat(r)},ed=function(e){var t=e.isRtl,a=e.locale",
+  "!==(n=null==i?void 0:i.suggestions[0])&&void 0!==n?n:null}},rQ=e=>{let{category:t,endDate:a,filtersValue:n,locationId:r,period:s,startDate:i}=e,o=n[et.T.PROPERTY_TYPE_ID],l=n[et.T.BEDROOMS],c=n[et.T.MIN_PRICE],d=n[et.T.MAX_PRICE],u=n[et.T.MIN_ARE",
+  "!K(d)||!K(_))){let e,t;let n=eU(_),r=eU(d);if(K(h)||isNaN(h)){let a=o.valueAsDate||new Date(h),l=e=>new Date(new Date().toDateString()+\" \"+e),i=\"time\"==o.type,s=\"week\"==o.type;eC(n.value)&&h&&(e=i?l(h)>l(n.value):s?h>n.value:a>new Date(n.value)),",
+  "!M(u)||!M(d))){let e,t;let r=eL(d),o=eL(u);if(M(E)||isNaN(E)){let n=l.valueAsDate||new Date(E),i=e=>new Date(new Date().toDateString()+\" \"+e),a=\"time\"==l.type,s=\"week\"==l.type;ee(r.value)&&E&&(e=a?i(E)>i(r.value):s?E>r.value:n>new Date(r.value)),",
+  "\",{count:t,period:s,total:o}):i(\"TransactionHistoryList_ShowingN\",{count:t,total:o})},s8=e=>{var t;let{filters:a,list:n,period:r}=e,{locale:s,t:i}=(0,y.useStore)(),{query:l}=(0,e$.useRouter)(),c=se(),{setQueryParam:d}=e0(),{bulkTransaction:u}=e5(",
+  "\":r(\"from\"),className:n0()[\"transaction-revamp-hero-period-custom-range__input\"],\"data-testid\":\"transaction-revamp-hero-period-from\",elementtiming:\"transactions-page:period-from:hero\",inputMode:\"numeric\",maxLength:10,onBlur:c,onKeyDown:d(\"forward",
+  "\"aria-pressed\":t,className:(0,Z.bQ)(n3()[\"transaction-revamp-hero-period-menu__option\"],{[n3()[\"transaction-revamp-hero-period-menu__option--active\"]]:t}),\"data-testid\":\"transaction-revamp-hero-period-menu-\".concat(e.value),elementtiming:\"transac",
+  "\"data-testid\":\"listing-card-price-prefix\"},i),t,\"\\xa0\",l.figure,!!l.period&&n.createElement(\"span\",{className:eW.price__period,\"data-style\":l.periodStyle},l.period)):c),u),(!!o||!!a||!!r)&&n.createElement(\"div\",{className:eW.price__tags},!!o&&n.c",
+  "\"dubai\"],e8=()=>{let e=(0,e$.useRouter)();return(0,N.useCallback)(t=>{let{filtersValue:a,from:n,isBulkOnly:r,location:s,period:i,to:l,usage:c}=t,d={...(0,e6.c)(e.query),...(0,e9.Y)(a)};d.category=a[et.T.CATEGORY_ID]===ee.l.RESIDENTIAL_FOR_RENT?\"r",
+  "$u?Date.UTC(a.$y,t,e):new Date(a.$y,t,e),a);return C?r:r.endOf(\"day\")},h=function(e,t){return w.w(a.toDate()[e].apply(a.toDate(\"s\"),(C?[0,0,0,0]:[23,59,59,999]).slice(t)),a)},p=this.$W,f=this.$M,m=this.$D,g=\"set\"+(this.$u?\"UTC\":\"\");switch(u){case",
+  "&n.createElement(\"span\",{className:eW.price__prefix,\"data-testid\":\"listing-card-price-prefix\"},i),t,\"\\xa0\",l.figure,!!l.period&&n.createElement(\"span\",{className:eW.price__period,\"data-style\":l.periodStyle},l.period)):c),u),(!!o||!!a||!!r)&&n.cre",
+  "(\"filters/price-period/year\");case\"monthly\":return t(\"filters/price-period/month\");case\"weekly\":return t(\"filters/price-period/week\");case\"daily\":return t(\"filters/price-period/day\");default:return t(\"buy\")}};var i=r(88018);let a=e=>{let{t,value:",
+  "(),[c,d]=(0,N.useState)(\"custom\"===o?\"custom\":\"preset\");return(0,h.jsxs)(\"div\",{className:n3()[\"transaction-revamp-hero-period-menu__body\"],children:[(0,h.jsx)($.sY,{\"aria-label\":l(\"TransactionHistoryHero_ChartPeriod\"),\"data-testid\":\"transaction-",
+  "(y=e.sale_p75_price_per_sqft)&&void 0!==y?y:null}),G=e=>({...B(e),...q(e),isPartial:null!==(E=e.partial)&&void 0!==E&&E,period:e.period,volume:null!==(T=e.volume)&&void 0!==T?T:null}),V=e=>({saleMedianPrice:null!==(P=e.sale_median_price)&&void 0!",
+  "),S=N.contacted,T=N.currency,R=N.currencyMark,M=N.eagerImages,L=N.icons,I=N.loadImages,A=N.options,D=void 0===A?P:A,O=N.periodStyle,F=N.prefetch,V=N.renderMapSlide,B=N.save,Y=N.trackingContext,j=i({add:(0,n.useCallback)(function(e){var t=e.channe",
+  ",\"YYYY-MM\",!0);return a.isValid()?(0,Z.Jb)(a.format(\"YYYY-MM-DD\"),t,rE):e};(0,an.c)();let rA=e=>{let{interval:t,isRTL:a,period:n,t:r}=e,s=aa()(n,\"YYYY-MM\",!0);return\"quarter\"===t&&s.isValid()?r(\"TransactionHistoryHero_ChartQuarter\",{quarter:Math.",
+  ",an.c)();let ar=(e,t)=>aa()(e,\"YYYY-MM-DD\",!0).isValid()?(0,Z.Jb)(e,t,\"D MMM [\u2019]YY\"):\"\",as=e=>{var t;let{from:a,isRTL:n,period:r,t:s,to:i}=e;if(a||i)return[ar(a,n),ar(i,n)].filter(Boolean).join(\" - \");let o=tE(s);return(null!==(t=o.find(e=>e.valu",
+  ",ejariRegistrationFee:this._calcEjariRegistrationFee(r,t),month:this._calcMonth(r),movingCost:this._calcMovingCost(r,e),period:r,realEstateFee:this._calcRealEstateFee(r,e,t),rentPaymentAmountAnnual:this._calcRentPaymentAnnual(r,e),rentPaymentAmou",
+  ",h.jsx)(\"span\",{className:nL()[\"transaction-revamp-hero-metrics__period\"],\"data-testid\":\"transaction-revamp-hero-metric-period-\".concat(a.key),children:a.period}),a.info&&(0,h.jsx)(nA,{className:nL()[\"transaction-revamp-hero-metrics__info\"],conte",
+  ",i=tQ(n);if((0,ti.s)(e))r=i.sell;else{if(!t)return console.error(\"makePriceChoices(\".concat(e,\") had not provided price period.\")),s;r=i.rent[t]}if(!r)return console.error(\"Price config not found for (\".concat(e,\", \").concat(t,\")\")),s;let o=r.min",
+  ",info:rP(p),label:c,period:h(v.lastPeriod),value:rt(v.value,p)}:l?{...m,change:null,changeLabel:null,info:rP(p),label:c,period:null,value:rt(l,p)}:r?{...m,change:null!=s?s:null,changeLabel:rD(e),info:null,label:i,period:null,value:rt(r,p)}:null},",
+  ",n.createElement(\"span\",{\"aria-hidden\":c,className:eZ.flip__yearly},r.yearly,n.createElement(\"span\",{className:eZ.flip__period},r.yearSuffix)),n.createElement(\"span\",{\"aria-hidden\":!c,className:eZ.flip__monthly},r.monthly,n.createElement(\"span\",{",
+  ",periodStyle:l,price:s,t:c}),priceDrop:d&&{text:d.text,tooltip:d.tooltip},pricePerArea:o,priceText:eu({isRtl:a,locale:r,periodStyle:l,price:s,t:c}),rnpm:u&&{badge:u.lead,monthly:u.monthly,monthSuffix:u.suffix,yearly:u.yearly,yearSuffix:null!==(t=",
+  "-card-price-prefix\"},i),t,\"\\xa0\",l.figure,!!l.period&&n.createElement(\"span\",{className:eW.price__period,\"data-style\":l.periodStyle},l.period)):c),u),(!!o||!!a||!!r)&&n.createElement(\"div\",{className:eW.price__tags},!!o&&n.createElement(b.Vp,{\"da",
+  "-hero-period-custom-range__input\"],\"data-testid\":\"transaction-revamp-hero-period-from\",elementtiming:\"transactions-page:period-from:hero\",inputMode:\"numeric\",maxLength:10,onBlur:c,onKeyDown:d(\"forward\"),onChange:e=>i(t=>({...t,from:nZ(e.target.va",
+  "-hero-period-menu__option__w4XM3\",\"transaction-revamp-hero-period-menu__option--active\":\"styles_transaction-revamp-hero-period-menu__option--active__o3FZu\",\"transaction-revamp-hero-period-menu__check\":\"styles_transaction-revamp-hero-period-menu__",
+  ".isHidden)return{currency:t,figure:(0,_.s)({isRtl:a,locale:n}).number(i.value),period:ec({period:i.period,style:r,t:l}),periodStyle:r}},eu=function(e){var t=es(e);if(!t)return e.t(\"AskForPrice\");var a=t.currency?\" \".concat(t.currency):\"\",n=\"word\"",
+  ".join(\", \")}):r.join(\", \")},aC=e=>{var t,a;let{draft:n,filtersData:r,isRTL:s,locale:i,t:o}=e,{filtersValue:l,location:c,period:d,range:u,usage:_}=n,p=tB({hasRange:!!(u.from||u.to),period:d}),m=aS({locale:i,max:l[et.T.MAX_PRICE],min:l[et.T.MIN_PRI",
+  ".jsx)($.$0,{className:ad()[\"transaction-revamp-header-band-period-panel\"],\"data-testid\":\"transaction-revamp-header-band-period-panel\",title:n(\"TransactionHistoryFilters_RegisteredIn\"),titleId:r,titleSize:\"medium\",children:(0,h.jsx)(tI,{\"aria-labe",
+  ".period,i=e.t,l=e.value,a=\"\".concat(Y(r,l,n),\" \").concat(t);if(o&&\"sell\"!==o)switch(o){case\"yearly\":a+=i(\"filters/price-period/year\");break;case\"monthly\":a+=i(\"filters/price-period/month\");break;case\"weekly\":a+=i(\"filters/price-period/week\");brea",
+  ".replace(/([a-z])/g,function(e){return e.toUpperCase()})},K=function(e){var t=e.currencyCode,r=e.locale,n=e.options,o=e.period,i=e.t,l=e.value,a=\"\".concat(Y(r,l,n),\" \").concat(t);if(o&&\"sell\"!==o)switch(o){case\"yearly\":a+=i(\"filters/price-period/",
+  "0:i.overviewKey)||null,suggestion:null!==(n=null==i?void 0:i.suggestions[0])&&void 0!==n?n:null}},rQ=e=>{let{category:t,endDate:a,filtersValue:n,locationId:r,period:s,startDate:i}=e,o=n[et.T.PROPERTY_TYPE_ID],l=n[et.T.BEDROOMS],c=n[et.T.MIN_PRICE]",
+  "695:function(e){e.exports={\"transaction-revamp-hero-period-custom-range__range\":\"styles_desktop_transaction-revamp-hero-period-custom-range__range__If4Mb\",\"transaction-revamp-hero-period-custom-range__field\":\"styles_desktop_transaction-revamp-her",
+  "84995);let s={[r.T.PROPERTY_TYPE_ID]:\"property_type\",[r.T.VIRTUAL_VIEWINGS]:\"virtual_viewing\",[r.T.PRICE_PERIOD]:\"price_period\",[r.T.MIN_PRICE]:\"price_from\",[r.T.MAX_PRICE]:\"price_to\",[r.T.BEDROOMS]:\"bedrooms\",[r.T.BATHROOMS]:\"bathrooms\",[r.T.MIN",
+  ":\"down\"}}},ec=function(e){var t=e.period,a=e.style,n=e.t,r=\"suffix\"===a;switch(t){case\"daily\":return n(r?\"filters/price-period/day\":\"Daily\");case\"weekly\":return n(r?\"filters/price-period/week\":\"Weekly\");case\"monthly\":return n(r?\"filters/price-per",
+  ":c,\"aria-label\":_,className:n3()[\"transaction-revamp-hero-period-menu__popover\"],\"data-testid\":\"transaction-revamp-hero-period-menu-popover\",onOpenChange:u,open:d,variant:\"list\",children:(0,h.jsx)(n4,{custom:n,onCustomChange:s,onPick:e=>{r(e),u(!",
+  ":function(e,t){let a=!(arguments.length>2)||void 0===arguments[2]||arguments[2];l(e),a&&T(t,e)},onWidgetTrack:e=>T(e,d),period:m,usage:x}};var ta=a(92879),tn=a.n(ta);let tr=e=>{let{className:t,isClearDisabled:a,onApply:n,onClear:r,surface:s}=e,{t",
+  ":n});return(0,h.jsxs)(h.Fragment,{children:[(0,h.jsx)(aK,{childLocations:e.childLocations,city:e.city,filters:e.filters,period:e.insights.period,search:e.search}),(0,h.jsxs)(\"main\",{className:lT()[\"transaction-revamp-container\"],children:[(0,h.js",
+  ":o,t:l}=e;if(!r)return[];let c={isRTL:s,market:i,period:o,t:l};if(n===rR.B.RESIDENTIAL_FOR_RENT){let e=l(\"filters/price-period/year\");return[rH(c,{average:r.newRentalsAveragePrice,averageChange:r.newRentalsAveragePriceChange,averageLabel:l(\"Trans",
+  ":r}},eu=function(e){var t=es(e);if(!t)return e.t(\"AskForPrice\");var a=t.currency?\" \".concat(t.currency):\"\",n=\"word\"===t.periodStyle?\" \":\"\",r=t.period?\"\".concat(n).concat(t.period):\"\";return\"\".concat(t.figure).concat(a).concat(r)},ed=function(e){v",
+  ":s,t:c}),rnpm:u&&{badge:u.lead,monthly:u.monthly,monthSuffix:u.suffix,yearly:u.yearly,yearSuffix:null!==(t=ec({period:s.period,style:\"suffix\",t:c}))&&void 0!==t?t:\"\"}}},em=function(e,t){var a={t:t,wording:\"figure\"};return Y({bathrooms:u((0,r._)((",
+  ";return{beds:ak(null!==(t=l[et.T.BEDROOMS])&&void 0!==t?t:[],o),location:null!==(a=null==c?void 0:c.n)&&void 0!==a?a:\"\",period:p?as({from:u.from,isRTL:s,period:d,t:o,to:u.to}):\"\",price:m.length?(0,h.jsx)(aj,{parts:m}):\"\",type:aT({commercialLabel:",
+  "===(a=t.location)||void 0===a?void 0:a.id)===(null===(n=e.location)||void 0===n?void 0:n.id)?void 0:t.location,period:t.period,to:t.range.to,usage:t.usage===e.usage?void 0:t.usage}},aG=(e,t,a)=>{let n=t===L.m.COMMERCIAL?[et.T.PROPERTY_TYPE_ID,et.",
+  "=c),delete d.c,delete d.start_date,delete d.end_date,delete d.period,n||l?(n&&(d.start_date=n),l&&(d.end_date=l)):i&&(d.period=i),e.push(K(d))},[e])},te={from:\"\",to:\"\"},tt=e=>{let{onClose:t,onLocationApply:a}=e,{query:n}=(0,e$.useRouter)(),r=(0,N",
+  "=null!==(a=null==p?void 0:p.id)&&void 0!==a?a:l.id,k=rK({category:i,filtersValue:d.filtersValue,isMobile:b,locationId:j,period:_.period}),C=(0,N.useId)(),R=(0,N.useId)(),[E,I]=(0,N.useState)(!1),w=rN({filtersValue:d.filtersValue,period:_.period})",
+  "?e:\"\",aF=e=>{let{filtersValue:t,query:a,selectedLocation:n}=e;return{filtersValue:t,location:null!=n?n:null,period:aU(a.period),range:e4(a),usage:a.usage===L.m.COMMERCIAL?L.m.COMMERCIAL:L.m.RESIDENTIAL}},aY=e=>{let{filtersValue:t,location:a,perio",
+  "ATUS],m=n[et.T.CONTRACT_STATUS],v=n[et.T.SOLD_BY];return{c:t,l:r,...i||a?{...i?{start_date:i}:{},...a?{end_date:a}:{}}:{period:s},...o?{t:o.toString()}:{},...(null==l?void 0:l.length)?{\"bdr[]\":l.map(String)}:{},...c?{[O.I.MIN_PRICE]:String(c)}:{}",
+  "BEDROOMS])&&void 0!==t?t:[],o),location:null!==(a=null==c?void 0:c.n)&&void 0!==a?a:\"\",period:p?as({from:u.from,isRTL:s,period:d,t:o,to:u.to}):\"\",price:m.length?(0,h.jsx)(aj,{parts:m}):\"\",type:aT({commercialLabel:_===L.m.COMMERCIAL?o(\"Commercial\"",
+  "Card_perMonthSuffix\"),yearly:l.number(n.value)}}},ep=function(e){var t,a=e.isRtl,n=e.listing,r=e.locale,i=e.options,l=e.periodStyle,o=e.pricePerArea,c=e.t,s=n.price,u=i.rnpm?ed({isRtl:a,locale:r,price:s,rnpm:n.rnpm,t:c}):void 0,d=i.priceChange?eo",
+  "Date,contactedType:null==z?void 0:z.contactType,currency:T,eagerImages:void 0===M?0:M,listing:d,options:D,orientation:v,periodStyle:O,position:b,viewed:y}),Q=e0({context:Y,listing:d,position:b,tags:K.tagIds}),G=eC({listing:d,loadImages:I,onFloorP",
+  "ENTIAL_FOR_SALE})}),(0,h.jsx)($.$0,{\"data-section\":\"period\",\"data-testid\":\"transaction-revamp-hero-more-filters-section-period\",title:d(\"TransactionHistoryFilters_RegisteredIn\"),titleId:p,children:(0,h.jsx)(tI,{\"aria-labelledby\":p,onPeriodChange:",
+  "HistoryHero_PeriodDatePlaceholder\"),value:s.to})]}),(t||n)&&(0,h.jsx)(\"footer\",{className:n0()[\"transaction-revamp-hero-period-custom-range__footer\"],children:(0,h.jsx)($.zx,{\"data-testid\":\"transaction-revamp-hero-period-clear\",elementtiming:\"tra",
+  "I.CONTRACT_STATUS]:m}:{},...v?{[O.I.SOLD_BY]:v}:{}}},rK=e=>{var t;let{category:a,filtersValue:n,isMobile:r,locationId:s,period:i}=e,{query:o}=(0,e$.useRouter)(),{appConfig:l}=(0,T.A)(),c=!!(null==l?void 0:null===(t=l[\"transaction-scout\"])||void 0",
+  "InfoText1\"),e(\"TransactionHistoryHero_MedianInfoText2\")],title:e(\"TransactionHistoryHero_MedianInfoTitle\")}),rD=e=>{let{period:t,t:a}=e;return a(\"1y\"===t?\"TransactionHistoryHero_VsPreviousYear\":\"TransactionHistoryHero_VsLastPeriod\")},rH=(e,t)=>{v",
+  "Last3Years\"),value:\"3y\"},{label:e(\"TransactionHistoryHero_PeriodLast10Years\"),value:\"10y\"}],tI=e=>{let{onPeriodChange:t,period:a,...n}=e,{t:r}=(0,y.useStore)();return(0,h.jsx)($.Zn,{...n,onChange:t,options:tE(r),value:a})};var tw=a(65765);(s=c||(",
+  "Memo)(()=>({currency:t.value,currencyMark:r?(0,h.jsx)(to,{}):void 0,icons:iT,options:{whatsappOnly:n,withSuperAgent:!0},periodStyle:\"ae\"===a.countryCode?\"word\":\"suffix\",trackingContext:{currencyCode:t.value}}),[a.countryCode,t.value,r,n])};var ij",
+  "YPE_ID,et.T.COMPLETION_STATUS,et.T.CONTRACT_STATUS]},aM=(e,t,a)=>\"location\"===t?{...e,location:null}:\"period\"===t?{...e,period:\"\",range:{from:\"\",to:\"\"}}:{...e,filtersValue:{...e.filtersValue,...aD(a,aH[t])},usage:\"type\"===t?L.m.RESIDENTIAL:e.usag",
+  "[\"transaction-revamp-hero-period-custom-range__footer\"],children:(0,h.jsx)($.zx,{\"data-testid\":\"transaction-revamp-hero-period-clear\",elementtiming:\"transactions-page:period-clear:hero\",onClick:()=>a({}),variant:\"link\",children:r(\"SERP_MF_Widget_",
+  "[]})})]}),period:(0,h.jsx)(au,{onPeriodChange:e=>{d.onPeriodChange(e),j(\"period\")},period:v.range.from||v.range.to?\"\":v.period||\"1y\"}),price:(0,h.jsx)(am,{filtersValue:v.filtersValue,onChange:e=>d.onFiltersChange(e,!1)}),type:(0,h.jsx)(ay,{filter",
+  "[null===c?\"\":r(\"MonthsN\",{count:c})]}:{kind:\"sale\",label:r(\"TransactionHistoryUnit_SaleType\"),values:[s.status]},{kind:\"period\",label:r(\"TransactionHistoryUnit_ContractPeriod\"),values:l?[\"\".concat(i(s.contractStartDate),\" \u2013\"),i(s.contractEndDate)",
+  "],children:[(0,h.jsx)($.sY,{\"aria-label\":l(\"TransactionHistoryHero_ChartPeriod\"),\"data-testid\":\"transaction-revamp-hero-period-menu-tabs\",onChange:d,options:[{label:l(\"TransactionHistoryHero_PeriodTabPreset\"),value:\"preset\"},{label:l(\"Transaction",
+  "];t&&eW(m.filtersValue,e),h({...m,filtersValue:e})},onLocationChange:e=>h({...m,location:e}),onPeriodChange:e=>{h({...m,period:e,range:{from:\"\",to:\"\"}}),eV(\"period;\".concat(e))},onUsageChange:e=>{y(aG(m,e,v)),eV(\"usage;\".concat(e))},setExpanded:e",
+  "]=(0,N.useState)(null),h=e1(p.bulk_transaction)===o.ONLY,g=(0,N.useMemo)(()=>rY({category:i,insights:l,isRTL:u,market:c,period:d,t:_}),[i,l,u,c,d,_]),f=g.filter(e=>!e.isStatic),b=null!==(t=f.find(e=>e.key===m))&&void 0!==t?t:f[0],x=null!==(a=null",
+  "_.trend)&&void 0!==a?a:[],rO[o]),h=e=>rA({interval:null!==(n=null==_?void 0:_.trendInterval)&&void 0!==n?n:null,isRTL:u,period:e,t:p});return v?{...m,change:v.change,changeLabel:p(\"TransactionHistoryUnit_VsDate\",{date:h(v.firstPeriod)}),info:rP(p",
+  "__nopUR\",price__row:\"price-module_price__row_0-2-0__-ziKF\",price__value:\"price-module_price__value_0-2-0__r9KsT\",price__period:\"price-module_price__period_0-2-0__u63Lm\",price__prefix:\"price-module_price__prefix_0-2-0__xqsc8\",price__tags:\"price-mo",
+  "__unit-no\"],children:(0,h.jsx)(tk,{selectedUnitNo:c.selectedUnitNo,unitNos:null!==(s=c.unitNos)&&void 0!==s?s:[]})})]}),period:(0,h.jsx)(au,{onPeriodChange:e=>{d.onPeriodChange(e),j(\"period\")},period:v.range.from||v.range.to?\"\":v.period||\"1y\"}),p",
+  "__yearly:\"rnpm-flip-module_flip__yearly_0-2-0__djv-m\",flip__monthly:\"rnpm-flip-module_flip__monthly_0-2-0__3Y-H-\",flip__period:\"rnpm-flip-module_flip__period_0-2-0__qPI1v\",flip__badge:\"rnpm-flip-module_flip__badge_0-2-0__1zra-\",\"flip--monthly\":\"r",
+  "__yearly_0-2-0__djv-m\",flip__monthly:\"rnpm-flip-module_flip__monthly_0-2-0__3Y-H-\",flip__period:\"rnpm-flip-module_flip__period_0-2-0__qPI1v\",flip__badge:\"rnpm-flip-module_flip__badge_0-2-0__1zra-\",\"flip--monthly\":\"rnpm-flip-module_flip--monthly_0",
+  "_p75_price_per_sqft)&&void 0!==y?y:null}),G=e=>({...B(e),...q(e),isPartial:null!==(E=e.partial)&&void 0!==E&&E,period:e.period,volume:null!==(T=e.volume)&&void 0!==T?T:null}),V=e=>({saleMedianPrice:null!==(P=e.sale_median_price)&&void 0!==P?P:nul",
+  "a=null==p?void 0:p.id)&&void 0!==a?a:l.id,k=rK({category:i,filtersValue:d.filtersValue,isMobile:b,locationId:j,period:_.period}),C=(0,N.useId)(),R=(0,N.useId)(),[E,I]=(0,N.useState)(!1),w=rN({filtersValue:d.filtersValue,period:_.period}),{activeT",
+  "ale,r=e.periodStyle,i=e.price,l=e.t;if(!i.isHidden)return{currency:t,figure:(0,_.s)({isRtl:a,locale:n}).number(i.value),period:ec({period:i.period,style:r,t:l}),periodStyle:r}},eu=function(e){var t=es(e);if(!t)return e.t(\"AskForPrice\");var a=t.cu",
+  "als],s=o||null===n||n>0;return{deals:n,high:i.high&&s?e[i.high]:null,isPartial:!1,label:rA({interval:t,isRTL:a,period:e.period,t:r}),low:i.low&&s?e[i.low]:null,value:s?e[i.value]:null}}),c=l.findIndex(e=>!rc(e));return -1===c?[]:l.slice(c)},rq=e=",
+  "ansaction-revamp-hero-metrics__period\"],\"data-testid\":\"transaction-revamp-hero-metric-period-\".concat(a.key),children:a.period}),a.info&&(0,h.jsx)(nA,{className:nL()[\"transaction-revamp-hero-metrics__info\"],content:a.info,testId:\"transaction-reva",
+  "ar:e=>{let t=aM(m,e,v);(\"type\"===e||\"beds\"===e)&&eW(m.filtersValue,t.filtersValue),h(t)},onClearAll:()=>{h([\"location\",\"period\",\"type\",\"beds\",\"price\"].reduce((e,t)=>aM(e,t,v),m)),eV(\"clear_all\")},onFiltersChange:function(e){let t=!(arguments.leng",
+  "art__note\"],\"data-testid\":\"transaction-revamp-hero-trend-chart-note\",children:_(\"TransactionHistoryHero_NoDealsBefore\",{period:o[0].label})})]})},rN=e=>{var t,a;let{filtersValue:n,period:r}=e,{query:s}=(0,e$.useRouter)(),i=e8(),{from:o,to:l}=e4(s",
+  "at(t);if(o&&\"sell\"!==o)switch(o){case\"yearly\":a+=i(\"filters/price-period/year\");break;case\"monthly\":a+=i(\"filters/price-period/month\");break;case\"weekly\":a+=i(\"filters/price-period/week\");break;case\"daily\":a+=i(\"filters/price-period/day\");break;d",
+  "ate)(!1),_=l(\"TransactionHistoryHero_ChartPeriod\"),p=as({from:null!==(t=null==n?void 0:n.from)&&void 0!==t?t:\"\",isRTL:o,period:i,t:l,to:null!==(a=null==n?void 0:n.to)&&void 0!==a?a:\"\"});return(0,h.jsxs)(h.Fragment,{children:[(0,h.jsx)($.Af,{ref:c",
+  "ation)&&void 0!==n?n:o,x=ax({cityName:o.n,isResidential:v.usage===L.m.RESIDENTIAL,periodPlaceholder:as({from:\"\",isRTL:u,period:\"1y\",t:p,to:\"\"}),t:p}),T=x.map(e=>e.id),{active:S,advance:j,close:k,direction:C,goTo:R}=ag({expanded:g,segmentIds:T,set",
+  "ativeOtherRecurrentCosts(w),f=u+d+_+m+p;var k=this.calcSellingIncome(w),L=this.calcCumulativeGain(k,c,f),N=void 0!==l[w.period-1]?l[w.period-1].cumulativeGain:0,S=this.calcAuxMinimumPeriodPriorToSelling(L,N);r=0!==(b=S&&0==b?w.period:b);var A=-1*",
+  "b:A,hasSeries:O,isLateStart:L,onSelect:P,points:D,tabs:H}=rz({category:g.category,insights:_.insights,market:m,period:_.period}),M=u||T,U=H.length>0,F=rJ({filtersData:d.filtersData,filtersValue:d.filtersValue,t:x}),Y=(0,h.jsx)(rC,{control:(0,h.js",
+  "c,minimumYear:r,rentCostTotal:g,savingsFromRentOptinOne:R,savingsFromRentOptinTwo:M,sellingIncome:k},V=F(F({},w),I);l[w.period]=V,o[w.period]=V}var P=s.overview.closingCostsTotal-s.overview.recurrentCostsTotal-s.overview.initialNonRecurrentCostsT",
+  "cationId:j,period:_.period}),C=(0,N.useId)(),R=(0,N.useId)(),[E,I]=(0,N.useState)(!1),w=rN({filtersValue:d.filtersValue,period:_.period}),{activeTab:A,hasSeries:O,isLateStart:L,onSelect:P,points:D,tabs:H}=rz({category:g.category,insights:_.insigh",
+  "ch-bar/where\"),panelAlign:\"start\",panelWidth:.5,placeholder:r(\"search-bar/search-locations\")},{compactPlaceholder:n,id:\"period\",label:r(\"TransactionHistoryFilters_When\"),panelAlign:\"start\",panelWidth:.6,placeholder:n},{compactPlaceholder:r(\"searc",
+  "children:(0,h.jsx)(sb,{columns:g,emptyLabel:sJ(t.category,i),groups:s0(t.transactionList),isLoading:c,loadingRowCount:t.pageSize,onTransactionSelect:a})}),c?(0,h.jsx)(sr,{isLoading:!0}):v&&t.totalPageCount>0&&(0,h.jsx)(sr,{currentPage:Number(_),get",
+  "children:[s.value,s.period&&(0,h.jsx)(\"small\",{className:nc()[\"transaction-revamp-hero-chart-sheet__period\"],children:s.period})]}),o&&(0,h.jsx)(no,{change:null!==(t=s.change)&&void 0!==t?t:0,changeLabel:s.changeLabel,testId:\"transaction-revamp-h",
+  "ck:()=>s(e.value),type:\"button\",children:[e.label,t&&(0,h.jsx)(X.IconCheckmark,{className:n3()[\"transaction-revamp-hero-period-menu__check\"]})]})},e.value)})}):(0,h.jsx)(n2,{from:null!==(t=null==n?void 0:n.from)&&void 0!==t?t:\"\",onChange:r,to:nul",
+  "createElement(\"span\",{\"aria-hidden\":!c,className:eZ.flip__monthly},r.monthly,n.createElement(\"span\",{className:eZ.flip__period},r.monthSuffix))),n.createElement(\"span\",{\"aria-hidden\":!c,className:eZ.flip__badge},r.badge))},eW={price:\"price-module",
+  "cs__tab--active\":\"styles_desktop_transaction-revamp-hero-metrics__tab--active__75E1F\",\"transaction-revamp-hero-metrics__period\":\"styles_desktop_transaction-revamp-hero-metrics__period__Jb8IT\",\"transaction-revamp-hero-metrics__info\":\"styles_deskto",
+  "ction-revamp-hero-period-menu__body\":\"styles_transaction-revamp-hero-period-menu__body__E9REH\",\"transaction-revamp-hero-period-menu__list\":\"styles_transaction-revamp-hero-period-menu__list__k_ykk\",\"transaction-revamp-hero-period-menu__option\":\"st",
+  "ction-revamp-hero-period-menu__body__E9REH\",\"transaction-revamp-hero-period-menu__list\":\"styles_transaction-revamp-hero-period-menu__list__k_ykk\",\"transaction-revamp-hero-period-menu__option\":\"styles_transaction-revamp-hero-period-menu__option__w",
+  "ction-revamp-hero-period-menu__list\":\"styles_transaction-revamp-hero-period-menu__list__k_ykk\",\"transaction-revamp-hero-period-menu__option\":\"styles_transaction-revamp-hero-period-menu__option__w4XM3\",\"transaction-revamp-hero-period-menu__option-",
+  "ctionHistoryFilters_RegisteredIn\"),titleId:p,children:(0,h.jsx)(tI,{\"aria-labelledby\":p,onPeriodChange:l.onPeriodChange,period:l.hasRange?\"\":l.period})}),(0,h.jsxs)($.$0,{\"data-section\":\"type\",\"data-testid\":\"transaction-revamp-hero-more-filters-s",
+  "d),{from:d,to:u}=e4(o),_=d||void 0,p=u||void 0,m=(0,N.useMemo)(()=>rQ({category:a,endDate:p,filtersValue:n,locationId:s,period:i,startDate:_}),[a,p,n,s,i,_]),v=rW(m,c&&!r);return{isButtonShown:c&&r,isPanelShown:c&&!r&&(v.isLoading||!!v.body),over",
+  "d,to:u}=e4(o),_=d||void 0,p=u||void 0,m=(0,N.useMemo)(()=>rQ({category:a,endDate:p,filtersValue:n,locationId:s,period:i,startDate:_}),[a,p,n,s,i,_]),v=rW(m,c&&!r);return{isButtonShown:c&&r,isPanelShown:c&&!r&&(v.isLoading||!!v.body),overview:v}};var",
+  "dollar;\"],[0,\"&percnt;\"],[0,\"&amp;\"],[0,\"&apos;\"],[0,\"&lpar;\"],[0,\"&rpar;\"],[0,\"&ast;\"],[0,\"&plus;\"],[0,\"&comma;\"],[1,\"&period;\"],[0,\"&sol;\"],[10,\"&colon;\"],[0,\"&semi;\"],[0,{v:\"&lt;\",n:8402,o:\"&nvlt;\"}],[0,{v:\"&equals;\",n:8421,o:\"&bne;\"}],[0,{v:\"",
+  "dren:\"sold\"===n?s(\"TransactionHistoryUnit_NoSales\"):s(\"TransactionHistoryUnit_NoRentals\")})]})};var oV=a(97451);let oG={period:\"10y\",size:\"50\",sort:m.SORT_NEWEST},oW=e=>{var t,a;let{city:n,query:r}=e,{countryCode:s,environment:i,locale:o}=(0,y.us",
+  "e\"daily\":return t(\"filters/price-period/day\");default:return t(\"buy\")}};var i=r(88018);let a=e=>{let{t,value:r,locale:a,period:o,currencyCode:l,countryConfigs:s}=e;return\"\".concat((0,i.t)({t,figure:r,locale:a,currencyCode:l,countryConfigs:s})).co",
+  "e,t){var n,a,r,l,o,i,s,c=0,u=0,d=0,_=0,m=0,p=0,f=0,g=0,v=0,h=0,C=0,y=0,b=0,E=0,w=0,x=0,k=0;for(var L in e){var N=e[L];N.period>12*t.livingDurationInYear||(y+=N.cleanedBuildingInsurance+N.cleanedLifeInsurance,b+=N.cleanedIPMT,E+=N.cleanedPPMT,c+=N",
+  "e8(),{from:o,to:l}=e4(s),c=o||l?{from:o,to:l}:null,d=c?\"custom\":r;return{custom:c,onChange:e=>{e!==d&&i({filtersValue:n,period:e})},onCustomChange:e=>i({filtersValue:n,from:null!==(t=e.from)&&void 0!==t?t:\"\",to:null!==(a=e.to)&&void 0!==a?a:\"\"}),",
+  "e:[et.T.PROPERTY_TYPE_ID,et.T.COMPLETION_STATUS,et.T.CONTRACT_STATUS]},aM=(e,t,a)=>\"location\"===t?{...e,location:null}:\"period\"===t?{...e,period:\"\",range:{from:\"\",to:\"\"}}:{...e,filtersValue:{...e.filtersValue,...aD(a,aH[t])},usage:\"type\"===t?L.m.",
+  "e:l,price:s,t:c}),rnpm:u&&{badge:u.lead,monthly:u.monthly,monthSuffix:u.suffix,yearly:u.yearly,yearSuffix:null!==(t=ec({period:s.period,style:\"suffix\",t:c}))&&void 0!==t?t:\"\"}}},em=function(e,t){var a={t:t,wording:\"figure\"};return Y({bathrooms:u(",
+  "e:lT()[\"transaction-revamp-container__history\"],children:[(0,h.jsx)(s8,{filters:e.filters,list:e.list,period:e.insights.period}),(0,h.jsx)(s1,{list:e.list,onTransactionSelect:r.open,selectedSort:e.summary.selectedSort}),(0,h.jsx)(\"div\",{className",
+  "e:x===ee.l.RESIDENTIAL_FOR_RENT?ee.l.RESIDENTIAL_FOR_RENT:ee.l.RESIDENTIAL_FOR_SALE})}),(0,h.jsx)($.$0,{\"data-section\":\"period\",\"data-testid\":\"transaction-revamp-hero-more-filters-section-period\",title:d(\"TransactionHistoryFilters_RegisteredIn\"),",
+  "e;return t.length>0&&a.filter(e=>!e.isPartial).length>t.length},rz=e=>{var t,a,n,r,s;let{category:i,insights:l,market:c,period:d}=e,{isRTL:u,t:_}=(0,y.useStore)(),{query:p}=(0,e$.useRouter)(),[m,v]=(0,N.useState)(null),h=e1(p.bulk_transaction)===",
+  "eck\":\"styles_transaction-revamp-hero-period-menu__check__JJ4AV\"}},72695:function(e){e.exports={\"transaction-revamp-hero-period-custom-range__range\":\"styles_desktop_transaction-revamp-hero-period-custom-range__range__If4Mb\",\"transaction-revamp-her",
+  "el\":r(\"to\"),className:n0()[\"transaction-revamp-hero-period-custom-range__input\"],\"data-testid\":\"transaction-revamp-hero-period-to\",elementtiming:\"transactions-page:period-to:hero\",inputMode:\"numeric\",maxLength:10,onBlur:c,onKeyDown:d(\"backward\"),",
+  "el:null,info:rP(p),label:c,period:null,value:rt(l,p)}:r?{...m,change:null!=s?s:null,changeLabel:rD(e),info:null,label:i,period:null,value:rt(r,p)}:null},rM=(e,t)=>t.totalTransactionCount?{change:t.volumeChange,changeLabel:rD(e),info:null,isAmount",
+  "enu__option\"],{[n3()[\"transaction-revamp-hero-period-menu__option--active\"]]:t}),\"data-testid\":\"transaction-revamp-hero-period-menu-\".concat(e.value),elementtiming:\"transactions-page:period-menu-option:hero\",onClick:()=>s(e.value),type:\"button\",c",
+  "eptTransferVariableFee:T,landDeptTrusteeAppointment:D,lifeInsurance:x,maintenanceCost:N,month:p,mortgageProcessingFee:I,period:_,pmt:y,ppmt:b,realEstateBuyingFee:V,valuationFee:P,year:m}}return a},e.prototype.generateOverview=function(e,t){var n,",
+  "eriod),range:e4(a),usage:a.usage===L.m.COMMERCIAL?L.m.COMMERCIAL:L.m.RESIDENTIAL}},aY=e=>{let{filtersValue:t,location:a,period:n,range:r,usage:s}=e;return JSON.stringify([t,null!==(u=null==a?void 0:a.id)&&void 0!==u?u:null,n,r,s])},aB=(e,t)=>aY(e",
+  "es_desktop_transaction-revamp-hero-more-filters__dialog__e_F0I\"}},55910:function(e){e.exports={\"transaction-revamp-hero-period-menu__popover\":\"styles_transaction-revamp-hero-period-menu__popover__q_iUi\",\"transaction-revamp-hero-period-menu__body\"",
+  "eturn v?{...m,change:v.change,changeLabel:p(\"TransactionHistoryUnit_VsDate\",{date:h(v.firstPeriod)}),info:rP(p),label:c,period:h(v.lastPeriod),value:rt(v.value,p)}:l?{...m,change:null,changeLabel:null,info:rP(p),label:c,period:null,value:rt(l,p)}",
+  "eturn w},dateGetDiff:function(){return I},dateIntervalToDuration:function(){return _},dateToLocale:function(){return L},dateToRfc:function(){return b},dateToTime:function(){return S},deepEqual:function(){return k},deviceIsTouchable:function(){ret",
+  "f(!e)return this.$L;var r=this.clone(),n=E(e,t,!0);return n&&(r.$L=n),r},h.clone=function(){return w.w(this.$d,this)},h.toDate=function(){return new Date(this.valueOf())},h.toJSON=function(){return this.isValid()?this.toISOString():null},h.toISOS",
+  "filters/price-period/month\");break;case\"weekly\":a+=i(\"filters/price-period/week\");break;case\"daily\":a+=i(\"filters/price-period/day\");break;default:a+=i(\"buy\")}return a},Q=function(e){var t=e.countryCode,r=e.language,n=e.locale,o=e.path,i=e.relati",
+  "fix\"},i),t,\"\\xa0\",l.figure,!!l.period&&n.createElement(\"span\",{className:eW.price__period,\"data-style\":l.periodStyle},l.period)):c),u),(!!o||!!a||!!r)&&n.createElement(\"div\",{className:eW.price__tags},!!o&&n.createElement(b.Vp,{\"data-testid\":\"lis",
+  "footer\"],children:(0,h.jsx)($.zx,{\"data-testid\":\"transaction-revamp-hero-period-clear\",elementtiming:\"transactions-page:period-clear:hero\",onClick:()=>a({}),variant:\"link\",children:r(\"SERP_MF_Widget_Clear_Filter\")})})]})};var n5=a(55910),n3=a.n(n",
+  "function(e,t){var n,a,r=Math.ceil(t.annualRentAmount/12),l=0,o=0,i=0,s=0,c=0,u=0,d=0,_=0;return e.forEach(function(e){e.period<=12*t.loanDurationOnPurchase&&(l+=e.realEstateFee,s+=e.realEstateFee+e.ejariRegistrationFee+e.ejariCancellationFee+e.mo",
+  "g\"==typeof e?e:\"\",aF=e=>{let{filtersValue:t,query:a,selectedLocation:n}=e;return{filtersValue:t,location:null!=n?n:null,period:aU(a.period),range:e4(a),usage:a.usage===L.m.COMMERCIAL?L.m.COMMERCIAL:L.m.RESIDENTIAL}},aY=e=>{let{filtersValue:t,loca",
+  "g__e_F0I\"}},55910:function(e){e.exports={\"transaction-revamp-hero-period-menu__popover\":\"styles_transaction-revamp-hero-period-menu__popover__q_iUi\",\"transaction-revamp-hero-period-menu__body\":\"styles_transaction-revamp-hero-period-menu__body__E9",
+  "ge,changeLabel:rD(e),info:null,isAmount:!1,isStatic:!1,key:\"transactions\",label:e.t(\"TransactionHistory_SummaryVolume\"),period:null,unit:null,value:re(t.totalTransactionCount)}:null,rU=(e,t)=>t.roi?{change:null,changeLabel:null,info:{label:e(\"Tra",
+  "gth,t9=(e,t)=>t6(e)&&t6(t)||JSON.stringify(e)===JSON.stringify(t),t7=(e,t)=>{let{filtersValue:a,hasRange:n,isBulkOnly:r,period:s}=e,i=[...Object.keys(t4(a[et.T.CATEGORY_ID])),et.T.MAX_PRICE,et.T.MAX_AREA];return r||tB({hasRange:n,period:s})||i.so",
+  "h.jsx)(tu,{isBulkOnly:l.isBulkOnly,onChange:l.onBulkChange})})]})};var tF=a(85242),tY=a.n(tF);let tB=e=>{let{hasRange:t,period:a}=e;return t||!!a&&\"1y\"!==a};var tq=a(4211);let tz=e=>(0,h.jsx)(ek,{label:e.t(\"filters-modal/bedrooms-title\"),icon:(0,",
+  "h<2)return null;let n=a[0],r=a[a.length-1],s=n[t.value],i=r[t.value];return{change:0===s?null:(i-s)/s*100,firstPeriod:n.period,lastPeriod:r.period,value:i}},rP=e=>({label:e(\"TransactionHistoryHero_MedianInfoLabel\"),text:[e(\"TransactionHistoryHero",
+  "hart-sheet__value\"],children:[s.value,s.period&&(0,h.jsx)(\"small\",{className:nc()[\"transaction-revamp-hero-chart-sheet__period\"],children:s.period})]}),o&&(0,h.jsx)(no,{change:null!==(t=s.change)&&void 0!==t?t:0,changeLabel:s.changeLabel,testId:\"",
+  "hiftKey:t.shiftKey);a&&t.nativeEvent.stopPropagation()};return(0,h.jsxs)(\"div\",{className:n0()[\"transaction-revamp-hero-period-custom-range__range\"],children:[(0,h.jsxs)(\"div\",{className:n0()[\"transaction-revamp-hero-period-custom-range__field\"],",
+  "houldUpdateFiltersData:!1}),[_,p]=(0,N.useState)(void 0),[m,v]=(0,N.useState)(()=>\"string\"==typeof n.period&&n.period?n.period:\"1y\"),h=e4(n),[y,g]=(0,N.useState)(()=>!!(h.from||h.to)),[f,b]=(0,N.useState)(i===o.ONLY),x=n.usage===L.m.COMMERCIAL?L.",
+  "i=e.price,l=e.t;if(!i.isHidden)return{currency:t,figure:(0,_.s)({isRtl:a,locale:n}).number(i.value),period:ec({period:i.period,style:r,t:l}),periodStyle:r}},eu=function(e){var t=es(e);if(!t)return e.t(\"AskForPrice\");var a=t.currency?\" \".concat(t.",
+  "id 0!==a?a:0,i=r?[\"\".concat(.05>Math.abs(s)?\"\":s<0?\"-\":\"+\").concat(nM(s.toFixed(2))),e.changeLabel]:[];return[e.label,e.period,n,...i].filter(Boolean).join(\", \")},nF=[\"first\",\"second\",\"third\"],nY=e=>{var t;let{hasPanel:a,idPrefix:n,onSelect:r,onT",
+  "id 0:a.map(e=>({id:e.id,l_t:e.type,n:e.name})),price:{...e.price,text:(0,d.U)({countryConfigs:i,locale:r,period:e.price.period,t,value:e.price.value})},propertyTypeName:e.propertyType,size:{...e.size,text:\"\".concat((0,c.Y4)(r,e.size.value),\" \").c",
+  "iod/day\":\"Daily\");case\"weekly\":return n(r?\"filters/price-period/week\":\"Weekly\");case\"monthly\":return n(r?\"filters/price-period/month\":\"Monthly\");case\"yearly\":return n(r?\"filters/price-period/year\":\"Yearly\");default:return}},es=function(e){var t=e",
+  "iodStyle,i=e.price,l=e.t;if(!i.isHidden)return{currency:t,figure:(0,_.s)({isRtl:a,locale:n}).number(i.value),period:ec({period:i.period,style:r,t:l}),periodStyle:r}},eu=function(e){var t=es(e);if(!t)return e.t(\"AskForPrice\");var a=t.currency?\" \".",
+  "ion(e){var t=e.contactedDate,a=e.contactedType,i=e.currency,l=e.eagerImages,o=e.listing,s=e.options,u=e.orientation,d=e.periodStyle,p=e.position,h=e.viewed,g=(0,c.useStore)(),v=g.isRTL,b=g.locale,y=g.t;return(0,n.useMemo)(function(){var e,n,c,g,w",
+  "ion-revamp-hero-period-menu__list__k_ykk\",\"transaction-revamp-hero-period-menu__option\":\"styles_transaction-revamp-hero-period-menu__option__w4XM3\",\"transaction-revamp-hero-period-menu__option--active\":\"styles_transaction-revamp-hero-period-menu_",
+  "ion:(null===(a=t.location)||void 0===a?void 0:a.id)===(null===(n=e.location)||void 0===n?void 0:n.id)?void 0:t.location,period:t.period,to:t.range.to,usage:t.usage===e.usage?void 0:t.usage}},aG=(e,t,a)=>{let n=t===L.m.COMMERCIAL?[et.T.PROPERTY_TY",
+  "ions\":\"TransactionHistoryList_ShowingNMatchingSales\",{count:t}):s?i(\"TransactionHistoryList_ShowingNForPeriod\",{count:t,period:s,total:o}):i(\"TransactionHistoryList_ShowingN\",{count:t,total:o})},s8=e=>{var t;let{filters:a,list:n,period:r}=e,{loca",
+  "isteredIn\"),titleId:p,children:(0,h.jsx)(tI,{\"aria-labelledby\":p,onPeriodChange:l.onPeriodChange,period:l.hasRange?\"\":l.period})}),(0,h.jsxs)($.$0,{\"data-section\":\"type\",\"data-testid\":\"transaction-revamp-hero-more-filters-section-type\",title:d(\"f",
+  "ize:\"small\",children:p}),(0,h.jsx)($.J2,{align:\"end\",anchorRef:c,\"aria-label\":_,className:n3()[\"transaction-revamp-hero-period-menu__popover\"],\"data-testid\":\"transaction-revamp-hero-period-menu-popover\",onOpenChange:u,open:d,variant:\"list\",childr",
+  "j,period:_.period}),C=(0,N.useId)(),R=(0,N.useId)(),[E,I]=(0,N.useState)(!1),w=rN({filtersValue:d.filtersValue,period:_.period}),{activeTab:A,hasSeries:O,isLateStart:L,onSelect:P,points:D,tabs:H}=rz({category:g.category,insights:_.insights,market",
+  "kForPrice\");var a=t.currency?\" \".concat(t.currency):\"\",n=\"word\"===t.periodStyle?\" \":\"\",r=t.period?\"\".concat(n).concat(t.period):\"\";return\"\".concat(t.figure).concat(a).concat(r)},ed=function(e){var t=e.isRtl,a=e.locale,n=e.price,r=e.rnpm,i=e.t;if(",
+  "l==i?void 0:i.suggestions[0])&&void 0!==n?n:null}},rQ=e=>{let{category:t,endDate:a,filtersValue:n,locationId:r,period:s,startDate:i}=e,o=n[et.T.PROPERTY_TYPE_ID],l=n[et.T.BEDROOMS],c=n[et.T.MIN_PRICE],d=n[et.T.MAX_PRICE],u=n[et.T.MIN_AREA],_=n[et.T.",
+  "label\":\"\".concat(_,\": \").concat(p),\"data-testid\":\"transaction-revamp-hero-period-menu\",elementtiming:\"transactions-page:period-menu:hero\",endIcon:(0,h.jsx)(X.IconChevronDownSmall,{}),expanded:d,onClick:()=>u(!d),size:\"small\",children:p}),(0,h.jsx",
+  "lan:te({isRtl:l,locale:o,paymentPlans:r.paymentPlans,t:s}),photoLoading:F({eagerImages:t,position:a}),price:n?{figure:n,periodStyle:\"suffix\"}:void 0,priceText:s(\"AskForPrice\"),propertyType:r.propertyType,propertyTypeIcon:tn(r.propertyType),title:",
+  "let{categoryId:t,countryConfigs:r,property:n}=e,i=s.F[t],a=(0,c.L)(t),o=n.agent,l=n.broker,p=n.client,_=n.price?n.price.period:\"\",m=u(n),v=n.isSmartAd,g=n.isCts,f=n.isCommunityExpert;return{agent:{id:o?parseInt(o.id,10):0,isVerified:(null==o?void",
+  "lk_transaction,r&&(d.bulk_transaction=o.ONLY)),c&&(d.usage=c),delete d.c,delete d.start_date,delete d.end_date,delete d.period,n||l?(n&&(d.start_date=n),l&&(d.end_date=l)):i&&(d.period=i),e.push(K(d))},[e])},te={from:\"\",to:\"\"},tt=e=>{let{onClose:",
+  "ll!==(t=n[et.T.BEDROOMS])&&void 0!==t?t:[]).map(String)})})};var ac=a(66897),ad=a.n(ac);let au=e=>{let{onPeriodChange:t,period:a}=e,{t:n}=(0,y.useStore)(),r=(0,N.useId)();return(0,h.jsx)($.$0,{className:ad()[\"transaction-revamp-header-band-period",
+  "ll!==e,rY=e=>{var t,a;let{category:n,insights:r,isRTL:s,market:i,period:o,t:l}=e;if(!r)return[];let c={isRTL:s,market:i,period:o,t:l};if(n===rR.B.RESIDENTIAL_FOR_RENT){let e=l(\"filters/price-period/year\");return[rH(c,{average:r.newRentalsAverageP",
+  "ll,value:re(t.roi,{decimals:2,unit:\"%\"})}:null,rF=e=>null!==e,rY=e=>{var t,a;let{category:n,insights:r,isRTL:s,market:i,period:o,t:l}=e;if(!r)return[];let c={isRTL:s,market:i,period:o,t:l};if(n===rR.B.RESIDENTIAL_FOR_RENT){let e=l(\"filters/price-"
+ ],
+ "period_buttons": 3,
+ "period_options": [
+  "Call",
+  "Last 10 years",
+  "Last 3 months",
+  "Last 3 years",
+  "Last 6 months",
+  "Last month",
+  "Last year",
+  "The Valley\n826",
+  "When\nLast year"
+ ],
+ "period_click_err": "TimeoutError('Locator.click: Timeout 5000ms exceeded.\\nCall log:\\nwaiting for get_by_role(\"button\", name=re.compile(r\"Show\", re.IGNORECASE)).first\\n  -   locator resolved to <button type=\"button\" data-size=\"medium\" data-variant=\"ghost\" aria-expanded=\"false\" aria-controls=\":R3ed9d6:\" data-testid=\"chi",
+ "xhr_seen": [
+  "https://ad.doubleclick.net/activity;src=14980332;type=events;cat=web-c0;rcb=2;ord=2637462660883;npa=0;auiddc=442803424.1797290358;u5=ae;u2=null;gdid=dYmQxMT;uaa=x64;uab=64;uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6cb1v9198837231za200zb9177613091zd9177613091xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843772;epver=2;dc_random=1797290398_KvCcM8kxgIvONRGNPd2_wEUgKFHwvRGn-w;~oref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai?",
+  "https://ad.doubleclick.net/activity;src=14980332;type=events;cat=web-c0;rcb=6;ord=1770735204705;npa=0;auiddc=442803424.1797290358;u5=ae;u2=null;gdid=dYmQxMT;uaa=x64;uab=64;uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6cb1v9198837231za200zd9198837231xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770;epver=2;ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai;dc_random=1797290358_8tD2kCJerHzpndf2DJxiFDySamAV84IJBg;~oref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai?",
+  "https://analytics.google.com/g/collect?v=2&tid=G-WC7F61HJCT&gtm=45je6cb1v9177613091za200zb9198837231zd9198837231xf1&_p=1797290357462&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&ecid=24685196&_eu=EAAAAGAC&are=1&cid=123904372.1797290358&ec_mode=c&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1280x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938468~120213116~120385422~124411064~124706729~124706737~124843770~124896445&dr=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&sid=1797290358&sct=1&seg=0&tfd=5790",
+  "https://analytics.google.com/g/collect?v=2&tid=G-WC7F61HJCT&gtm=45je6cb1v9177613091za200zb9198837231zd9198837231xf1&_p=1797290357462&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&ecid=24685196&_eu=EAAAAGQC&are=1&cid=123904372.1797290358&ec_mode=c&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1280x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115938466~115938468~120213116~120385422~124411064~124706729~124706737~124843770~124896445&dr=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&sid=1797290358&sct=1&seg=0&en=scout_overview_impression&_ee=1&ep.ga4_measurement_id=G-WC7F61HJCT&ep.referrer_previous_page=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ep.currency_code=AED&ep.page_type=listing&ep.event_action=scout_overview_impression&ep.event_category=historical_transactions&ep.event_label=scout_overview&ep.page_category=historical_transactions&ep.content_group=historical_transactions&epn.custom_timestamp_msec=1797290356937&ep.previous_page_category=historical_transactions&ep.final_session=1797290356021&_et=98&tfd=5906",
+  "https://analytics.google.com/g/collect?v=2&tid=G-WC7F61HJCT&gtm=45je6cb1v9177613091za200zb9198837231zd9198837231xf1&_p=1797290357462&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&ecid=24685196&_eu=EAAAAGQC&are=1&cid=123904372.1797290358&ec_mode=c&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1280x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=3&tag_exp=115938466~115938468~120213116~120385422~124411064~124706729~124706737~124843770~124896445&dr=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&sid=1797290358&sct=1&seg=0&en=cheq_threat_ready&_ee=1&ep.ga4_measurement_id=G-WC7F61HJCT&ep.referrer_previous_page=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ep.currency_code=AED&ep.page_type=listing&ep.page_category=historical_transactions&ep.content_group=historical_transactions&epn.custom_timestamp_msec=1797290357777&ep.previous_page_category=historical_transactions&ep.cq_p_tg=bots&ep.cq_p_tt=Automation%20tool&ep.final_session=1797290356021&ep.cheq_threat_request_id=3ff0b83bcd18b0258100ceeb650a2c89&_et=8&up.cq_p_tg_user=bots&up.cq_p_tt_user=Automation%20tool&up.cheq_threat_request_id=3ff0b83bcd18b0258100ceeb650a2c89&tfd=5927",
+  "https://analytics.google.com/g/collect?v=2&tid=G-WC7F61HJCT&gtm=45je6cb1v9177613091za200zb9198837231zd9198837231xf1&_p=1797290357462&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&ecid=24685196&_eu=EAAAAGQC&are=1&cid=123904372.1797290358&ec_mode=c&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1280x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=4&tag_exp=115938466~115938468~120213116~120385422~124411064~124706729~124706737~124843770~124896445&sid=1797290358&sct=1&seg=1&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dr=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&en=user_engagement&_et=37091&tfd=43025",
+  "https://analytics.google.com/g/collect?v=2&tid=G-WC7F61HJCT&gtm=45je6cb1v9177613091za200zd9177613091xf1&_p=1797290397395&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&ecid=24685196&_eu=EAAAAGQC&are=1&cid=123904372.1797290358&ec_mode=c&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1280x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938466~115938468~120213116~120385423~124411062~124706729~124706737~124843772~124896445&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&sid=1797290358&sct=1&seg=1&tfd=2200",
+  "https://analytics.google.com/g/collect?v=2&tid=G-WC7F61HJCT&gtm=45je6cb1v9177613091za200zd9177613091xf1&_p=1797290397395&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&ecid=24685196&_eu=EAAAAGQC&are=1&cid=123904372.1797290358&ec_mode=c&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1280x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115616986~115938466~115938468~120213116~120385423~124411062~124706729~124706737~124843772~124896445&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&sid=1797290358&sct=1&seg=1&en=scout_overview_impression&_ee=1&ep.ga4_measurement_id=G-WC7F61HJCT&ep.currency_code=AED&ep.page_type=listing&ep.event_action=scout_overview_impression&ep.event_category=historical_transactions&ep.event_label=scout_overview&ep.page_category=historical_transactions&ep.content_group=historical_transactions&epn.custom_timestamp_msec=1797290397530&ep.cq_p_tg=bots&ep.cq_p_tt=Automation%20tool&ep.cookie_session=1797290358&ep.final_session=1797290358&ep.ga_clientid=123904372.1797290358&_et=14&tfd=2222",
+  "https://analytics.google.com/g/collect?v=2&tid=G-WC7F61HJCT&gtm=45je6cb1v9177613091za200zd9177613091xf1&_p=1797290397395&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&ecid=24685196&_eu=EAAAAGQC&are=1&cid=123904372.1797290358&ec_mode=c&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1280x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=3&tag_exp=115616986~115938466~115938468~120213116~120385423~124411062~124706729~124706737~124843772~124896445&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&sid=1797290358&sct=1&seg=1&en=cheq_threat_ready&_ee=1&ep.ga4_measurement_id=G-WC7F61HJCT&ep.currency_code=AED&ep.page_type=listing&ep.page_category=historical_transactions&ep.content_group=historical_transactions&epn.custom_timestamp_msec=1797290398174&ep.cq_p_tg=bots&ep.cq_p_tt=Automation%20tool&ep.cookie_session=1797290358&ep.final_session=1797290358&ep.cheq_threat_request_id=dbb4b4abc0c38a8a642e3309ef657d4f&ep.ga_clientid=123904372.1797290358&ep.tealapi_session=1797290358&_et=246&up.cheq_threat_request_id=dbb4b4abc0c38a8a642e3309ef657d4f&tfd=2476",
+  "https://analytics.google.com/g/collect?v=2&tid=G-WC7F61HJCT&gtm=45je6cb1v9177613091za200zd9177613091xf1&_p=1797290397395&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&ecid=24685196&_eu=EAAAAGQC&are=1&cid=123904372.1797290358&ec_mode=c&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1280x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=4&tag_exp=115616986~115938466~115938468~120213116~120385423~124411062~124706729~124706737~124843772~124896445&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&sid=1797290358&sct=1&seg=1&en=search_filters_options&_ee=1&ep.ga4_measurement_id=G-WC7F61HJCT&ep.currency_code=AED&ep.page_type=listing&ep.event_action=filter_options_select&ep.event_category=filter_search&ep.event_label=period%3B3y&ep.page_category=historical_transactions&ep.content_group=historical_transactions&epn.custom_timestamp_msec=1797290404536&ep.cq_p_tg=bots&ep.cq_p_tt=Automation%20tool&ep.cookie_session=1797290358&ep.final_session=1797290358&ep.ga_clientid=123904372.1797290358&ep.tealapi_client=123904372.1797290358&ep.tealapi_session=1797290358&_et=6356&up.criteo_user_id=pqYZA19HMFdQdXNYZGF2UTFONGZPZUl5SkZrQkNZTXN2OEExRSUyQjdWNWU2MzM0T29MUmxuQVRwNTBpaWc3diUyRmV2QnJ3VQ&tfd=8840",
+  "https://collect.propertyfinder.ae/propertyfinder/main/2/i.gif",
+  "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/989827475/?random=1168483749&cv=11&fst=1797290398132&fmt=8&bg=ffffff&guid=ON&async=1&en=CHEQ&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&label=H8JBCLPBm6waEJOj_tcD&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=442803424.1797290358&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=5~0~0~0&data=event%3DCHEQ&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkcKEAiAxP7YBhDciqzA0LPitxISMwDtAUVuJK_GvMT1Zo6hYlFWoY8R_BhwCvQ35UhEI4VFzXtqoKKJp_JZ1iJ1bhza5zSUOvD_BwE&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII3_OxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSgd0cmlnZ2VyWgMKAQFiAwoBAw&cerd=Chi5674ty6O_Lb-lvy3Grb8t966_LYu8vy0&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV7tlW5mY1nbHF443k2r0xWAWh_X0ntbzAfg430wR_h2vLglD99qUMBoCLhQ&pscrd=IhMIr7v1vYTUmAMVcoU6BR2QQRAXOjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXIwZVV5U2Q0dmJEVW9hVDAxTmFldU1lbHlyZE5aRm1FZGwxSXFvX2hYellQZFFhdlNoaEtBegwICWIICAAQABgAIAA",
+  "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/989827475/?random=1309940095&cv=11&fst=1797290358778&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=2~0~0~0&data=event%3Dpage_view&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkUKEAiAxP7YBhDciqzA0LPitxISMQDtAUVuGT1HvIks5auBlIKk7Mv35db3v17Gx13bUqszscWVPbhvE9yJOz9Ucroc-v3w_wcB&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII3_OxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSiZ0cmlnZ2VyPW5hdmlnYXRpb24tc291cmNlO2V2ZW50LXNvdXJjZVoDCgEBYgMKAQM&cerd=Chi5674ty6O_Lb6lvy3Grb8ti7G_LYy8vy0&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV26uIB4JAbAO4_XfbWRfo9gsTU7Ck2HctFrBXjh51KQlc21qasIZQxoC16U&pscrd=IhMIlKWWq4TUmAMV5YU6BR1h4hZ8OjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXJOM2JKU0tFZzV6Mlg0SE9hSl90anpJVDg0YVJDNVhudnN0eWhEVmw1MTZGaXY3dVY4cHBnegwICWIICAAQABgAIAA",
+  "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/989827475/?random=1374476132&cv=11&fst=1797290358725&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za208zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=1~0~0~0&data=event%3Dgtag.config&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkcKEAiAxP7YBhDciqzA0LPitxISMwDtAUVua9LnNE5wFnqT2IbagYAimY1_20oq6aH4d90FoBKQyvLWkux8Psx3Sau1DBzPKfD_BwE&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSit0cmlnZ2VyO2V2ZW50LXNvdXJjZSwgbm90LW5hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw&cerd=ChyR574tyOy-Lcujvy2_pb8txq2_LYuxvy2LvL8t&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV3hSkzI3AFvfo6tOxk1mr9pKokUV_d1ggm91jtu_1P5OjJGB5iBgERoCe68&pscrd=IhMImZSWq4TUmAMVhac6BR0G3xOuOjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXJudWZzUnBXandPZ0RFTWVhUU9YXzNtVVlQcF9oT3o4X0ltQy1DdXZmaXBMeW1YOWlaNElRegwICWIICAAQABgAIAA",
+  "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/989827475/?random=1799854370&cv=11&fst=1797290398100&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za208zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=3~0~0~0&data=event%3Dgtag.config&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkcKEAiAxP7YBhDciqzA0LPitxISMwDtAUVupeDZE5tUALJVNmOi4VBezLV94eEEqAv24vjG404L8E4J6oYJxML_env27wO1zPD_BwE&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSiZ0cmlnZ2VyPWV2ZW50LXNvdXJjZTtuYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=ChzI7L4ty6O_Lb6lvy3Grb8t-K6_LYuxvy2MvL8t&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV-rFmzHkYePsD8qLXebL886RyxDjaAjLeq66-cLnmzVQi2gyo0xsWBoCejg&pscrd=IhMIn7bzvYTUmAMV81kIBB3QRyB3OjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXBNLUlzTkEwRm9SZEh2Y1FIbUtOQ1VMTEJJM2pMaGlzRGlBZ3pwLWNTcnotbW96ZzVSbHpvegwICWIICAAQABgAIAA",
+  "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/989827475/?random=340489547&cv=11&fst=1797290398117&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=4~0~0~0&data=event%3Dpage_view&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkYKEAiAxP7YBhDciqzA0LPitxISMgDtAUVuB9WMb34l9yHVEiBDttzg39h-0etbQ9OmZW_TNspxmeSQ9AfeNZ5Mjs2XLIN48P8HAQ&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII3_OxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSiZ0cmlnZ2VyPWV2ZW50LXNvdXJjZTtuYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=ChTI7L4tzKO_Lb-lvy3Grb8ti7y_LQ&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV5CA0lCSloOYVl21I7hVEza8RvepxXBojks0-Zq8doYtg23q4S2GkRoCvzA&pscrd=IhMIxPL0vYTUmAMVyEIIBB1oNxJIOjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXE0MnBKMEJzWmo0WFJmZ1JfYUxzVEpkN2oyMklHMDZhZVd0ZlNoZDMzcVhvXzV2OFZjVTYwegwICWIICAAQABgAIAA",
+  "https://grafana-faro-production.sre.propertyfinder.com/collect",
+  "https://gum.criteo.com/sid/json?origin=onetag&domain=propertyfinder.ae&sn=ChromeSyncframe&so=undefined&topUrl=www.propertyfinder.ae&bundle=hwgKlV8lMkIxaEdoM1hON2xHUEt3cE50cG1ERkhJSjVBTzN4cGxZSGpDVEJvbGZqTXA3YTVyMURZZWJzbzJ6VlRJTEVCVjV4elFMeFdmJTJGTzNLQjBGc3VTaE1GdndQelh5c3pxbzlNUzB2TFdybk54ZkNmS05GM1NPZm8lMkY2bm4xaHpTUCUyQlhjYm9QU1g4cWg0MWJTQ1dTclRQSTNjUSUzRCUzRA&ceid=9a0099d8-1e52-4f6e-94cd-0dfa7e20c615&page_view_id=a89053ae-7a2d-4b27-b794-8791424960a3",
+  "https://gum.criteo.com/sid/json?origin=onetag&domain=propertyfinder.ae&sn=ChromeSyncframe&so=undefined&topUrl=www.propertyfinder.ae&ceid=d8d351cc-77f7-4068-91a0-dcdbaca43ddf&page_view_id=61e994ca-c973-4c8e-8f5d-9dd22746ba27",
+  "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=442803424.1797290358&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&tid=AW-820837805&en=page_view&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dr=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&scrsrc=www.googletagmanager.com&rnd=1921653379.1797290358&navt=r&npa=0&did=dYmQxMT&gdid=dYmQxMT&gtm=45be6cb1v898877424za208zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&tft=1797290358796&tfd=6084&tids=AW-820837805~AW-989827475&fmt=8",
+  "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=1&auid=442803424.1797290358&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&tid=AW-820837805&en=page_view&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&scrsrc=www.googletagmanager.com&rnd=2067236266.1797290398&navt=n&npa=0&did=dYmQxMT&gdid=dYmQxMT&gtm=45be6cb1v898877424za208zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&tft=1797290398145&tfd=2431&tids=AW-820837805~AW-989827475&fmt=8",
+  "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=442803424.1797290358&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&tid=DC-14980332&en=page_view&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&scrsrc=www.googletagmanager.com&rnd=2067236266.1797290398&navt=n&npa=0&gdid=dYmQxMT&gtm=45fe6cb1v9198837231za208zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843772&tft=1797290398437&tfd=2723&tids=DC-14980332&fmt=8",
+  "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=1&auid=442803424.1797290358&dt=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&tid=DC-14980332&en=page_view&dl=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&dr=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&scrsrc=www.googletagmanager.com&rnd=1921653379.1797290358&navt=r&npa=0&gdid=dYmQxMT&gtm=45fe6cb1v9198837231za208zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&tft=1797290358089&tfd=5377&tids=DC-14980332&fmt=8",
+  "https://www.google.com/gmp/conversion/_dc_unique_id=1397172379489306461;_dc_ptd=ChAIgMT-2AYQ5oq0--7V2I9BEh8AIcCvsB02dxioHxYWtcOZENsP9JxEZB5jHIj626nl;_dc_time=1797290358;src=14980332;type=events;cat=web-c0;rcb=6;ord=1770735204705;npa=0;auiddc=442803424.1797290358;u5=ae;u2=null;gdid=dYmQxMT;uaa=x64;uab=64;uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6cb1v9198837231za200zd9198837231xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770;epver=2;ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai;dc_random=1797290358_8tD2kCJerHzpndf2DJxiFDySamAV84IJBg;~oref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai?",
+  "https://www.google.com/gmp/conversion/_dc_unique_id=14080014646913520273;_dc_ptd=ChAIgMT-2AYQ5oq0--7V2I9BEh8AIcCvsJO_ODSkxsvztBYahO6f_YGr5Jl7LsG7ARy0;_dc_time=1797290398;cid=CAQS4QEAogo4dXDoHANhZ6ufFddeKOGfwi6UT7MgAaIVQEaWlKRvIWDGfpSx2JoPEwvTjBX2JHfmN2XZYWZynmjcy_T9SnIGoT-6cJdJYvILoXv5EwDjGU-hSrGAh7DyMi9aD1mkUy5gGJRv2GRvyqsRH33e8dWx7WgL_Jh8kRi6xU6XFaa7T5OXtva2-KF0KpOAwvsOVYbBsaee52il6dr8LYRc1yBXjI1Ju9CML1nuro3LFVaK14JkXPxB2luPR01_sOD0SSrGpCHL_r7IYLCBSFnsdirXITgSxCFdJ1K5B2hPprg;eps=AHas8cBs63Td_kSY8hvgsFU-M1BuI7lP_MqfSLlakt_QtIIbqgkBJodZVGoFp-XCYpg-MsmvfyhGuBNfiMW-WJniJG4SrxT2UYG7S0qlI3B5HHGy5w;src=14980332;type=events;cat=web-c0;rcb=2;ord=2637462660883;npa=0;auiddc=442803424.1797290358;u5=ae;u2=null;gdid=dYmQxMT;uaa=x64;uab=64;uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6cb1v9198837231za200zb9177613091zd9177613091xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843772;epver=2;dc_random=1797290398_KvCcM8kxgIvONRGNPd2_wEUgKFHwvRGn-w;~oref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai?",
+  "https://www.google.com/pagead/1p-conversion/989827475/?random=1168483749&cv=11&fst=1797290398132&fmt=8&bg=ffffff&guid=ON&async=1&en=CHEQ&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&label=H8JBCLPBm6waEJOj_tcD&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=442803424.1797290358&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=5~0~0~0&data=event%3DCHEQ&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkcKEAiAxP7YBhDciqzA0LPitxISMwDtAUVuJK_GvMT1Zo6hYlFWoY8R_BhwCvQ35UhEI4VFzXtqoKKJp_JZ1iJ1bhza5zSUOvD_BwE&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII3_OxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSgd0cmlnZ2VyWgMKAQFiAwoBAw&cerd=Chi5674ty6O_Lb-lvy3Grb8t966_LYu8vy0&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV7tlW5mY1nbHF443k2r0xWAWh_X0ntbzAfg430wR_h2vLglD99qUMBoCLhQ&pscrd=IhMIr7v1vYTUmAMVcoU6BR2QQRAXOjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXIwZVV5U2Q0dmJEVW9hVDAxTmFldU1lbHlyZE5aRm1FZGwxSXFvX2hYellQZFFhdlNoaEtBegwICWIICAAQABgAIAA&is_vtc=1&cid=CAQS4QEAogo4dY0sFiWWJ2bvGdZ6FWbiE8Kn4pvFhQVialZLBYf-aY-iYM6d5TvLenmPtoTpeqqj9_PuaFEqJRYN4oecqTbo6DluRc6I_u27oyh3W7qT1pzPkNOISo4Ky9I9DxezcX0f4Zn-m_7UUZphdteCNwYnFOW-Y6QZNyFpf0eVbkIDxN_PUVMJjPL7qeFhKy0XzG-Vh_5OwK3xroj2uslV6cbZV39w9B2ZXfQixpEHuqdUXOVe3-AyHRA4lwSveaik1SuoeqR2IONhQa7g3h2Mv0N5VC8FfQPHr68_7IfZjV4&random=2518086071",
+  "https://www.google.com/pagead/1p-conversion/989827475/?random=1309940095&cv=11&fst=1797290358778&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=2~0~0~0&data=event%3Dpage_view&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkUKEAiAxP7YBhDciqzA0LPitxISMQDtAUVuGT1HvIks5auBlIKk7Mv35db3v17Gx13bUqszscWVPbhvE9yJOz9Ucroc-v3w_wcB&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII3_OxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSiZ0cmlnZ2VyPW5hdmlnYXRpb24tc291cmNlO2V2ZW50LXNvdXJjZVoDCgEBYgMKAQM&cerd=Chi5674ty6O_Lb6lvy3Grb8ti7G_LYy8vy0&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV26uIB4JAbAO4_XfbWRfo9gsTU7Ck2HctFrBXjh51KQlc21qasIZQxoC16U&pscrd=IhMIlKWWq4TUmAMV5YU6BR1h4hZ8OjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXJOM2JKU0tFZzV6Mlg0SE9hSl90anpJVDg0YVJDNVhudnN0eWhEVmw1MTZGaXY3dVY4cHBnegwICWIICAAQABgAIAA&is_vtc=1&cid=CAQS4QEAogo4dYis3t8IZoYHoAjyMRuNd0RVvyHc481uD4yBIrZdpYUddUY85E7GANop7hal_VlMMOwwNCWXgOp7EhSrdsyR5f_N_UFB4vDY_-5pk5RPc_673TrW14bCXkg-wbXiZ40DCVq3ew3a8UiazwjMnPRmzkoi3l9EydQLV74aO-5ObqaV7bq3qavoYJ3tyeWHl7y4JhS8-2rtV2hAxyy4Ex-OOofZyMlwJawvClb2YQ2ZizlXVv8uj20SNDm9v_GwNuipLMXknbUcZkBW7CO0DC0mo9zHOvbLKKY2c3IY6XU&random=548695061",
+  "https://www.google.com/pagead/1p-conversion/989827475/?random=1374476132&cv=11&fst=1797290358725&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za208zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=1~0~0~0&data=event%3Dgtag.config&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkcKEAiAxP7YBhDciqzA0LPitxISMwDtAUVua9LnNE5wFnqT2IbagYAimY1_20oq6aH4d90FoBKQyvLWkux8Psx3Sau1DBzPKfD_BwE&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSit0cmlnZ2VyO2V2ZW50LXNvdXJjZSwgbm90LW5hdmlnYXRpb24tc291cmNlWgMKAQFiAwoBAw&cerd=ChyR574tyOy-Lcujvy2_pb8txq2_LYuxvy2LvL8t&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV3hSkzI3AFvfo6tOxk1mr9pKokUV_d1ggm91jtu_1P5OjJGB5iBgERoCe68&pscrd=IhMImZSWq4TUmAMVhac6BR0G3xOuOjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXJudWZzUnBXandPZ0RFTWVhUU9YXzNtVVlQcF9oT3o4X0ltQy1DdXZmaXBMeW1YOWlaNElRegwICWIICAAQABgAIAA&is_vtc=1&cid=CAQS4QEAogo4dZBXodpIOlBfU2F5H3lWVY14mTleqrgkTuM2C3-EoM3qgp1rLJKeuoNC1jx5lCep2Iolh-csCQJ90u_yMgwB-8MqUP5-chqZdxLR7xbT-L5wtmwVQ0rEtl9DtNCnp1QfHX0fSwRon_3ij70COPToTAncqCgyqtA0RPp2kyB271dCCjtvgsusPVsv8MnTbx7PiMYun7XpCJER95uKgm4eHY4K3vmf0bmBUASBPs1o-CMig5E1Vw_HqJVY4X-lCGTy81WZW2chH5U-RKm_1qPGfbYQaesDhoChE5c0T4k&random=1106986348",
+  "https://www.google.com/pagead/1p-conversion/989827475/?random=1799854370&cv=11&fst=1797290398100&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za208zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=3~0~0~0&data=event%3Dgtag.config&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkcKEAiAxP7YBhDciqzA0LPitxISMwDtAUVupeDZE5tUALJVNmOi4VBezLV94eEEqAv24vjG404L8E4J6oYJxML_env27wO1zPD_BwE&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII4POxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSiZ0cmlnZ2VyPWV2ZW50LXNvdXJjZTtuYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=ChzI7L4ty6O_Lb6lvy3Grb8t-K6_LYuxvy2MvL8t&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV-rFmzHkYePsD8qLXebL886RyxDjaAjLeq66-cLnmzVQi2gyo0xsWBoCejg&pscrd=IhMIn7bzvYTUmAMV81kIBB3QRyB3OjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXBNLUlzTkEwRm9SZEh2Y1FIbUtOQ1VMTEJJM2pMaGlzRGlBZ3pwLWNTcnotbW96ZzVSbHpvegwICWIICAAQABgAIAA&is_vtc=1&cid=CAQS4QEAogo4dbDcKZMlpOLJvMQTvjhvB2-erILOdgp9kX0_rYBmqaXv0GxYIY707Bpqf6qoIHl6qxGpV0pNLc7-0R6OFsvVkvn7XlDP_zG2M4SXbWec6-r4ZvWsbWLQJWZ3oIs2FCD16WQdhTETMWF-yUdBU87ypl6fEIB8f7U31HqApVlDxatrCey7YXkLN8uNwzhtd43Pm4XQt3s3ltL3f2wLnk-LKPsiVZCiabFQIf5ePxqGm9HW9b4bnfdj8rq0EcNpBXHnduBfCNBp7ZwYmfPwsBIz_e6Rr-eoVL-dhffrk8o&random=1860614834",
+  "https://www.google.com/pagead/1p-conversion/989827475/?random=340489547&cv=11&fst=1797290398117&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=4~0~0~0&data=event%3Dpage_view&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5&ct_cookie_present=false&eoid=CkYKEAiAxP7YBhDciqzA0LPitxISMgDtAUVuB9WMb34l9yHVEiBDttzg39h-0etbQ9OmZW_TNspxmeSQ9AfeNZ5Mjs2XLIN48P8HAQ&crd=CLTesQII8t-xAgit4bECCK_hsQIIobixAgixwbECCLDBsQIIscOxAgiKxbECCMLJsQII1-ixAgi0xrECCOHTsQII3_OxAgiH27ECCNPFsQII68yxAgjtzrECCNXPsQIIivKxAgj02rECCOLqsQII6O6xAgi48rECCJLrsQII-eqxAgic9LECCJfUsQIIyduxAgim3bECCLDesQIIgNuxAgjN4bECSiZ0cmlnZ2VyPWV2ZW50LXNvdXJjZTtuYXZpZ2F0aW9uLXNvdXJjZVoDCgEBYgMKAQM&cerd=ChTI7L4tzKO_Lb-lvy3Grb8ti7y_LQ&fsk=ChAIgMT-2AYQ4vD6w6SU84oMEiwAE7ZKV5CA0lCSloOYVl21I7hVEza8RvepxXBojks0-Zq8doYtg23q4S2GkRoCvzA&pscrd=IhMIxPL0vYTUmAMVyEIIBB1oNxJIOjhodHRwczovL3d3dy5wcm9wZXJ0eWZpbmRlci5hZS9lbi90cmFuc2FjdGlvbnMvc29sZC9kdWJhaUJXQ2hFSWdNVC0yQVlRd2M3M3g2dWE4NGlEQVJJc0FBcGlHVXE0MnBKMEJzWmo0WFJmZ1JfYUxzVEpkN2oyMklHMDZhZVd0ZlNoZDMzcVhvXzV2OFZjVTYwegwICWIICAAQABgAIAA&is_vtc=1&cid=CAQS4QEAogo4dQAGfUrqCwQXhFNJNQeJ9_hGYW2EqgTzJGxQ2Z9kFLTc9IjEqD82xFSFtG4g3r_URqOvCEKWIzlZWrP4ogFD5AAZT46GPkc4UNQiKCE0zCRbMDdwRhLjqsI2zg63E9TFHotMDRcif62qArApi4ZphFFV1b-FCWIu23bqGbpMjEVONjK3_oMAcfd_-6_tqvJaTLe1T3_n0sDRxIXL1iO0bZqHsmUKeSlOxquqXo6iz5JfWjn0LSrNhKM_xri_PpNKR0moMPSCrm-Ok65Tmll9q7d_5Wo3N73ZG-vEtxo&random=3894377857",
+  "https://www.google.com/rmkt/collect/989827475/?random=1797290358767&cv=11&fst=1797290358767&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=442803424.1797290358&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dpage_view&ept=68&gcp=5",
+  "https://www.google.com/rmkt/collect/989827475/?random=1797290398107&cv=11&fst=1797290398107&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=442803424.1797290358&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dpage_view&ept=68&gcp=5",
+  "https://www.googleadservices.com/ccm/conversion/989827475/?random=1797290358725&cv=11&fst=1797290358725&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za208zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_1861822110.1797290359&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=1~0~0~0&data=event%3Dgtag.config&category=acrcp_v1_512&em=tv.1&emd=tvd.1",
+  "https://www.googleadservices.com/ccm/conversion/989827475/?random=1797290358778&cv=11&fst=1797290358778&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_58661152.1797290359&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=2~0~0~0&data=event%3Dpage_view&category=acrcp_v1_512&em=tv.1&emd=tvd.1",
+  "https://www.googleadservices.com/ccm/conversion/989827475/?random=1797290398100&cv=11&fst=1797290398100&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za208zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_1715214692.1797290398&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=3~0~0~0&data=event%3Dgtag.config&category=acrcp_v1_512&em=tv.1&emd=tvd.1",
+  "https://www.googleadservices.com/ccm/conversion/989827475/?random=1797290398117&cv=11&fst=1797290398117&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_582936221.1797290398&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=4~0~0~0&data=event%3Dpage_view&category=acrcp_v1_512&em=tv.1&emd=tvd.1",
+  "https://www.googleadservices.com/ccm/conversion/989827475/?random=1797290398132&cv=11&fst=1797290398132&fmt=8&bg=ffffff&guid=ON&async=1&en=CHEQ&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&label=H8JBCLPBm6waEJOj_tcD&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=442803424.1797290358&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_1795097637.1797290398&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=5~0~0~0&data=event%3DCHEQ&category=acrcp_v1_512&em=tv.1&emd=tvd.1",
+  "https://www.googleadservices.com/pagead/conversion/989827475/?random=1797290358725&cv=11&fst=1797290358725&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za208zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_1861822110.1797290359&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=1~0~0~0&data=event%3Dgtag.config&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+  "https://www.googleadservices.com/pagead/conversion/989827475/?random=1797290358778&cv=11&fst=1797290358778&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9198837231zd9198837231xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~120213116~120385422~123322201~124706729~124706737~124843770&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&ref=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_58661152.1797290359&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=2~0~0~0&data=event%3Dpage_view&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+  "https://www.googleadservices.com/pagead/conversion/989827475/?random=1797290398100&cv=11&fst=1797290398100&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za208zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_1715214692.1797290398&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=3~0~0~0&data=event%3Dgtag.config&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+  "https://www.googleadservices.com/pagead/conversion/989827475/?random=1797290398117&cv=11&fst=1797290398117&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&npa=0&pscdl=noapi&auid=442803424.1797290358&label=sV2WCIXy7LgaEJOj_tcD&hn=www.googleadservices.com&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_582936221.1797290398&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=4~0~0~0&data=event%3Dpage_view&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+  "https://www.googleadservices.com/pagead/conversion/989827475/?random=1797290398132&cv=11&fst=1797290398132&fmt=7&bg=ffffff&guid=ON&async=1&en=CHEQ&gtm=45be6cb1v898877424za200zb9177613091zd9177613091xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~120213116~120385423~123322201~124411063~124706729~124706737~124843772&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.propertyfinder.ae%2Fen%2Ftransactions%2Fsold%2Fdubai&rcb=14&label=H8JBCLPBm6waEJOj_tcD&capi=1&gtm_ee=1&frm=0&tiba=DLD%20Real%20Estate%20Transactions%20in%20Dubai%20%26%20Property%20Prices%20%7C%20Property%20Finder&did=dYmQxMT&gdid=dYmQxMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=442803424.1797290358&uaa=x64&uab=64&uafvl=HeadlessChrome%3B129.0.6668.29%7CNot%253DA%253FBrand%3B8.0.0.0%7CChromium%3B129.0.6668.29&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&ec_mode=c&oid=GG_1795097637.1797290398&oidsrc=3&ecsid=211208248.1797290359&_tu=ABA&gcl_ctr=5~0~0~0&data=event%3DCHEQ&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+  "https://www.propertyfinder.ae/scout/v4/api/overview",
+  "https://www.propertyfinder.ae/sp_events/com.snowplowanalytics.snowplow/tp2"
+ ]
+}
