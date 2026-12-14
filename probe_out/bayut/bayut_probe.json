@@ -1,0 +1,26 @@
+{
+ "https://www.bayut.com/property-market-analysis/transactions/sale/dubai/": {
+  "url": "https://www.bayut.com/property-market-analysis/transactions/sale/dubai/",
+  "status": 503,
+  "title": "Security check | Bayut",
+  "text": "",
+  "table_headers": [],
+  "xhr": []
+ },
+ "https://www.bayut.com/property-market-analysis/transactions/rent/dubai/": {
+  "url": "https://www.bayut.com/property-market-analysis/transactions/rent/dubai/",
+  "status": 503,
+  "title": "Security check | Bayut",
+  "text": "",
+  "table_headers": [],
+  "xhr": []
+ },
+ "https://www.bayut.com/property-market-analysis/transactions/sale/dubai/dubai-marina/": {
+  "url": "https://www.bayut.com/property-market-analysis/transactions/sale/dubai/dubai-marina/",
+  "status": 503,
+  "title": "Security check | Bayut",
+  "text": "",
+  "table_headers": [],
+  "xhr": []
+ }
+}
