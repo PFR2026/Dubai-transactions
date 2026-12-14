@@ -1,0 +1,893 @@
+[
+ {
+  "cat": "sold",
+  "q": "?start_date=2016-01-01&end_date=2016-12-31",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 33388
+  },
+  "n": 10,
+  "dates": [
+   "2016-12-28",
+   "2016-12-28"
+  ],
+  "types": [
+   "Apartment",
+   "Land",
+   "Townhouse",
+   "Villa"
+  ],
+  "sample_land": [
+   {
+    "propertyNumber": "6160",
+    "propertyType": "Land",
+    "plotArea": 2167.9570989999997,
+    "locationName": "Basswood"
+   },
+   {
+    "propertyNumber": "5725",
+    "propertyType": "Land",
+    "plotArea": 1208.140136,
+    "locationName": "Albizia"
+   },
+   {
+    "propertyNumber": "5842",
+    "propertyType": "Land",
+    "plotArea": 1208.140136,
+    "locationName": "Albizia"
+   }
+  ],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 33388,
+   "volumeChange": -14.492716650934973
+  },
+  "query": {
+   "start_date": "2016-01-01",
+   "end_date": "2016-12-31",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2016-01-01&end_date=2016-12-31&size=50",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 50,
+   "selectedPageNo": "1",
+   "totalPageCount": 10,
+   "totalTransactionCount": 33388
+  },
+  "n": 50,
+  "dates": [
+   "2016-12-28",
+   "2016-12-28"
+  ],
+  "types": [
+   "Apartment",
+   "Hotel Apartment",
+   "Land",
+   "Townhouse",
+   "Villa"
+  ],
+  "sample_land": [
+   {
+    "propertyNumber": "6160",
+    "propertyType": "Land",
+    "plotArea": 2167.9570989999997,
+    "locationName": "Basswood"
+   },
+   {
+    "propertyNumber": "5725",
+    "propertyType": "Land",
+    "plotArea": 1208.140136,
+    "locationName": "Albizia"
+   },
+   {
+    "propertyNumber": "5842",
+    "propertyType": "Land",
+    "plotArea": 1208.140136,
+    "locationName": "Albizia"
+   }
+  ],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 33388,
+   "volumeChange": -14.492716650934973
+  },
+  "query": {
+   "start_date": "2016-01-01",
+   "end_date": "2016-12-31",
+   "size": "50",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2016-01-01&end_date=2016-12-31&size=100",
+  "status": 404,
+  "meta": {
+   "category": "1",
+   "pageSize": 100,
+   "selectedPageNo": "1",
+   "totalPageCount": 0,
+   "totalTransactionCount": 0
+  },
+  "n": 0,
+  "dates": null,
+  "types": [],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td"
+  },
+  "query": {
+   "start_date": "2016-01-01",
+   "end_date": "2016-12-31",
+   "size": "100",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2016-01-01&end_date=2016-12-31&size=50&page=50",
+  "status": 404,
+  "meta": {
+   "category": "1",
+   "pageSize": 50,
+   "selectedPageNo": "50",
+   "totalPageCount": 0,
+   "totalTransactionCount": 0
+  },
+  "n": 0,
+  "dates": null,
+  "types": [],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td"
+  },
+  "query": {
+   "start_date": "2016-01-01",
+   "end_date": "2016-12-31",
+   "size": "50",
+   "page": "50",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2016-01-01&end_date=2016-12-31&size=50&page=51",
+  "status": 404,
+  "meta": {
+   "category": "1",
+   "pageSize": 50,
+   "selectedPageNo": "51",
+   "totalPageCount": 0,
+   "totalTransactionCount": 0
+  },
+  "n": 0,
+  "dates": null,
+  "types": [],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td"
+  },
+  "query": {
+   "start_date": "2016-01-01",
+   "end_date": "2016-12-31",
+   "size": "50",
+   "page": "51",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2016-01-01&end_date=2016-12-31&size=50&sort=ta",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 50,
+   "selectedPageNo": "1",
+   "totalPageCount": 10,
+   "totalTransactionCount": 33388
+  },
+  "n": 50,
+  "dates": [
+   "2016-01-03",
+   "2016-01-03"
+  ],
+  "types": [
+   "Apartment",
+   "Hotel Apartment",
+   "Land",
+   "Villa"
+  ],
+  "sample_land": [
+   {
+    "propertyNumber": "59",
+    "propertyType": "Land",
+    "plotArea": 119711.79024,
+    "locationName": "Aria Gardens A"
+   },
+   {
+    "propertyNumber": "85",
+    "propertyType": "Land",
+    "plotArea": 15000.032845,
+    "locationName": "Nadd Al Hammar"
+   },
+   {
+    "propertyNumber": "3806",
+    "propertyType": "Land",
+    "plotArea": 80729.25,
+    "locationName": "Jebel Ali"
+   }
+  ],
+  "summary": {
+   "selectedSort": "ta",
+   "totalTransactionCount": 33388,
+   "volumeChange": -14.492716650934973
+  },
+  "query": {
+   "start_date": "2016-01-01",
+   "end_date": "2016-12-31",
+   "size": "50",
+   "sort": "ta",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2000-01-01&end_date=2005-12-31",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 7791
+  },
+  "n": 10,
+  "dates": [
+   "2005-12-31",
+   "2005-12-26"
+  ],
+  "types": [
+   "Land"
+  ],
+  "sample_land": [
+   {
+    "propertyNumber": "225",
+    "propertyType": "Land",
+    "plotArea": 4232.042563,
+    "locationName": "Deira"
+   },
+   {
+    "propertyNumber": "579",
+    "propertyType": "Land",
+    "plotArea": 1381.5465649999999,
+    "locationName": "Al Satwa"
+   },
+   {
+    "propertyNumber": "3",
+    "propertyType": "Land",
+    "plotArea": 14867.959792,
+    "locationName": "Mirdif"
+   }
+  ],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 7791,
+   "volumeChange": null
+  },
+  "query": {
+   "start_date": "2000-01-01",
+   "end_date": "2005-12-31",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2006-01-01&end_date=2010-12-31",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 129338
+  },
+  "n": 10,
+  "dates": [
+   "2010-12-30",
+   "2010-12-30"
+  ],
+  "types": [
+   "Apartment",
+   "Villa"
+  ],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 129338,
+   "volumeChange": null
+  },
+  "query": {
+   "start_date": "2006-01-01",
+   "end_date": "2010-12-31",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2011-01-01&end_date=2013-12-31",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 104593
+  },
+  "n": 10,
+  "dates": [
+   "2013-12-31",
+   "2013-12-31"
+  ],
+  "types": [
+   "Apartment",
+   "Land"
+  ],
+  "sample_land": [
+   {
+    "propertyNumber": "802",
+    "propertyType": "Land",
+    "plotArea": 2496.040771,
+    "locationName": "Al Badaa"
+   }
+  ],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 104593,
+   "volumeChange": null
+  },
+  "query": {
+   "start_date": "2011-01-01",
+   "end_date": "2013-12-31",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2014-01-01&end_date=2015-12-31",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 84629
+  },
+  "n": 10,
+  "dates": [
+   "2015-12-31",
+   "2015-12-31"
+  ],
+  "types": [
+   "Apartment",
+   "Hotel Apartment",
+   "Land"
+  ],
+  "sample_land": [
+   {
+    "propertyNumber": "3630",
+    "propertyType": "Land",
+    "plotArea": 4080.1639339999997,
+    "locationName": "Arabella Townhouses 1"
+   },
+   {
+    "propertyNumber": "2759",
+    "propertyType": "Land",
+    "plotArea": 10529.892813999999,
+    "locationName": "Rahat"
+   },
+   {
+    "propertyNumber": "3565",
+    "propertyType": "Land",
+    "plotArea": 2999.253096,
+    "locationName": "Arabella Townhouses 1"
+   }
+  ],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 84629,
+   "volumeChange": 5.117441402402994
+  },
+  "query": {
+   "start_date": "2014-01-01",
+   "end_date": "2015-12-31",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=1990-01-01&end_date=2026-12-31",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 1277795
+  },
+  "n": 10,
+  "dates": [
+   "2026-12-13",
+   "2026-12-13"
+  ],
+  "types": [
+   "Apartment",
+   "Villa"
+  ],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 1277795,
+   "volumeChange": null
+  },
+  "query": {
+   "start_date": "1990-01-01",
+   "end_date": "2026-12-31",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2026-12-01&end_date=2026-12-01",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 573
+  },
+  "n": 10,
+  "dates": [
+   "2026-12-01",
+   "2026-12-01"
+  ],
+  "types": [
+   "Apartment",
+   "Villa"
+  ],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 573,
+   "volumeChange": null
+  },
+  "query": {
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-01",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?start_date=2026-12-01&end_date=2026-12-01&bulk_transaction=only",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 573
+  },
+  "n": 10,
+  "dates": [
+   "2026-12-01",
+   "2026-12-01"
+  ],
+  "types": [
+   "Apartment",
+   "Villa"
+  ],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 573,
+   "volumeChange": null
+  },
+  "query": {
+   "start_date": "2026-12-01",
+   "end_date": "2026-12-01",
+   "bulk_transaction": "only",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?period=10y&bulk_transaction=only",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 918881
+  },
+  "n": 10,
+  "dates": [
+   "2026-12-13",
+   "2026-12-13"
+  ],
+  "types": [
+   "Apartment",
+   "Villa"
+  ],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 918881,
+   "volumeChange": null
+  },
+  "query": {
+   "period": "10y",
+   "bulk_transaction": "only",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "rented",
+  "q": "?period=10y",
+  "status": 503,
+  "meta": {
+   "category": "2",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 0,
+   "totalTransactionCount": 0
+  },
+  "n": 0,
+  "dates": null,
+  "types": [],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td"
+  },
+  "query": {
+   "period": "10y",
+   "category": "rented",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "rented",
+  "q": "?start_date=1990-01-01&end_date=2026-12-31",
+  "status": 503,
+  "meta": {
+   "category": "2",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 0,
+   "totalTransactionCount": 0
+  },
+  "n": 0,
+  "dates": null,
+  "types": [],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td"
+  },
+  "query": {
+   "start_date": "1990-01-01",
+   "end_date": "2026-12-31",
+   "category": "rented",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "rented",
+  "q": "?start_date=2016-01-01&end_date=2016-12-31&size=50",
+  "status": 200,
+  "meta": {
+   "category": "2",
+   "pageSize": 50,
+   "selectedPageNo": "1",
+   "totalPageCount": 10,
+   "totalTransactionCount": 277587
+  },
+  "n": 50,
+  "dates": [
+   "2016-12-30",
+   "2016-12-29"
+  ],
+  "types": [
+   "Apartment",
+   "Villa"
+  ],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 277587,
+   "volumeChange": 4.590671917014326
+  },
+  "query": {
+   "start_date": "2016-01-01",
+   "end_date": "2016-12-31",
+   "size": "50",
+   "category": "rented",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "cat": "sold",
+  "q": "?usage=commercial&period=10y",
+  "status": 200,
+  "meta": {
+   "category": "1",
+   "pageSize": 10,
+   "selectedPageNo": "1",
+   "totalPageCount": 50,
+   "totalTransactionCount": 46557
+  },
+  "n": 10,
+  "dates": [
+   "2026-12-13",
+   "2026-12-11"
+  ],
+  "types": [
+   "Office"
+  ],
+  "sample_land": [],
+  "summary": {
+   "selectedSort": "td",
+   "totalTransactionCount": 46557,
+   "volumeChange": null
+  },
+  "query": {
+   "period": "10y",
+   "usage": "commercial",
+   "category": "sold",
+   "slug": [
+    "dubai"
+   ]
+  }
+ },
+ {
+  "land_q": "?t=5&period=10y",
+  "types": [
+   "Land"
+  ],
+  "rows": [
+   {
+    "propertyNumber": "4597",
+    "propertyType": "Land",
+    "plotArea": 2059.3493479999997,
+    "builtupArea": null,
+    "locationName": "Hawthorn",
+    "price": 960000
+   },
+   {
+    "propertyNumber": "263",
+    "propertyType": "Land",
+    "plotArea": 14799.931944,
+    "builtupArea": null,
+    "locationName": "Al Twar 1",
+    "price": 2035695
+   },
+   {
+    "propertyNumber": "150",
+    "propertyType": "Land",
+    "plotArea": 43049.572216,
+    "builtupArea": null,
+    "locationName": "International City",
+    "price": 2000000
+   },
+   {
+    "propertyNumber": "661",
+    "propertyType": "Land",
+    "plotArea": 12018.001989,
+    "builtupArea": null,
+    "locationName": "Solaire 11",
+    "price": 3500000
+   },
+   {
+    "propertyNumber": "531",
+    "propertyType": "Land",
+    "plotArea": 9999.986017,
+    "builtupArea": null,
+    "locationName": "Al Twar 4",
+    "price": 2750000
+   },
+   {
+    "propertyNumber": "751",
+    "propertyType": "Land",
+    "plotArea": 9999.6631,
+    "builtupArea": null,
+    "locationName": "Al Wasl",
+    "price": 8820000
+   },
+   {
+    "propertyNumber": "302",
+    "propertyType": "Land",
+    "plotArea": 6136.49939,
+    "builtupArea": null,
+    "locationName": "Jumeirah 3",
+    "price": 5000000
+   },
+   {
+    "propertyNumber": "290",
+    "propertyType": "Land",
+    "plotArea": 2721.006281,
+    "builtupArea": null,
+    "locationName": "Abu Hail",
+    "price": 800000
+   },
+   {
+    "propertyNumber": "1188",
+    "propertyType": "Land",
+    "plotArea": 9999.986017,
+    "builtupArea": null,
+    "locationName": "Al Wuheida",
+    "price": 2700000
+   },
+   {
+    "propertyNumber": "459",
+    "propertyType": "Land",
+    "plotArea": 5005.2135,
+    "builtupArea": null,
+    "locationName": "Al Warsan 3",
+    "price": 1502000
+   }
+  ]
+ },
+ {
+  "land_q": "?property_type=land&period=10y",
+  "types": [
+   "Apartment",
+   "Villa"
+  ],
+  "rows": [
+   {
+    "propertyNumber": "1812",
+    "propertyType": "Apartment",
+    "plotArea": 580.712405,
+    "builtupArea": null,
+    "locationName": "Binghatti Etherea",
+    "price": 1244999
+   },
+   {
+    "propertyNumber": "2217",
+    "propertyType": "Apartment",
+    "plotArea": 508.37899699999997,
+    "builtupArea": null,
+    "locationName": "Binghatti Spectre Tower B",
+    "price": 860224.1
+   },
+   {
+    "propertyNumber": "110",
+    "propertyType": "Apartment",
+    "plotArea": 699.2229439999999,
+    "builtupArea": null,
+    "locationName": "Binghatti Cullinan",
+    "price": 1556999
+   },
+   {
+    "propertyNumber": "CL131-T-2",
+    "propertyType": "Villa",
+    "plotArea": 1657.6406,
+    "builtupArea": 2842.207763671875,
+    "locationName": "Tilal Binghatti",
+    "price": 4500000
+   },
+   {
+    "propertyNumber": "2304",
+    "propertyType": "Apartment",
+    "plotArea": 720.643105,
+    "builtupArea": null,
+    "locationName": "Binghatti Spectre Tower B",
+    "price": 1213149.05
+   },
+   {
+    "propertyNumber": "CL182-T-4",
+    "propertyType": "Villa",
+    "plotArea": 1657.6406,
+    "builtupArea": 2842.207763671875,
+    "locationName": "Tilal Binghatti",
+    "price": 4275000
+   },
+   {
+    "propertyNumber": "748",
+    "propertyType": "Apartment",
+    "plotArea": 390.944848,
+    "builtupArea": null,
+    "locationName": "Binghatti Starfall",
+    "price": 758099.05
+   },
+   {
+    "propertyNumber": "2414",
+    "propertyType": "Apartment",
+    "plotArea": 790.1778989999999,
+    "builtupArea": null,
+    "locationName": "Binghatti Spectre Tower B",
+    "price": 1403999
+   },
+   {
+    "propertyNumber": "1510",
+    "propertyType": "Apartment",
+    "plotArea": 405.153196,
+    "builtupArea": null,
+    "locationName": "Project Maybach",
+    "price": 1300000
+   },
+   {
+    "propertyNumber": "CL155-T-2",
+    "propertyType": "Villa",
+    "plotArea": 1644.2933639999999,
+    "builtupArea": 2842.207763671875,
+    "locationName": "Tilal Binghatti",
+    "price": 4310000
+   }
+  ]
+ },
+ {
+  "filters_data_keys": [
+   "initialState",
+   "filterChoices"
+  ],
+  "property_types": "[{\"value\": \"\", \"label\": \"\", \"slug\": []}, {\"value\": \"1\", \"label\": \"Apartment\", \"slug\": [\"apartment\", \"apartments\"]}, {\"value\": \"35\", \"label\": \"Villa\", \"slug\": [\"villa\", \"villas\"]}, {\"value\": \"22\", \"label\": \"Townhouse\", \"slug\": [\"townhouse\", \"townhouses\"]}, {\"value\": \"20\", \"label\": \"Penthouse\", \"slug\": [\"penthouse\", \"penthouses\"]}, {\"value\": \"10\", \"label\": \"Whole Building\", \"slug\": [\"whole-building\", \"whole-buildings\"]}, {\"value\": \"5\", \"label\": \"Land\", \"slug\": [\"land\", \"land\"]}, {\"value\": \"45\", \"label\": \"Hotel & Hotel Apartment\", \"slug\": [\"hotel-hotel-apartment\", \"hotels-hotel-apartments\"]}]"
+ }
+]
