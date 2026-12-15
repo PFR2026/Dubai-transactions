@@ -1,0 +1,44 @@
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2015-01-01",
+"end": "2015-12-31",
+"complete": false,
+"through": "2015-01-31",
+"rows": 1793,
+"requests": 44,
+"seconds": 6,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2015-01-09|2015-01-16|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2015-01-01|2015-01-08|",
+"total": 240,
+"pages": 5
+},
+{
+"w": "dubai|2015-01-29|2015-01-31|",
+"total": 215,
+"pages": 5
+},
+{
+"w": "dubai|2015-01-25|2015-01-28|",
+"total": 415,
+"pages": 9
+},
+{
+"w": "dubai|2015-01-17|2015-01-20|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2015-01-21|2015-01-24|",
+"total": 255,
+"pages": 6
+}
+]
+}
