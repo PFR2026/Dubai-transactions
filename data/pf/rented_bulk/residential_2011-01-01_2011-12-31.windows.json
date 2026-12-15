@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2011-01-01",
 "end": "2011-12-31",
-"complete": false,
-"through": "2011-12-07",
-"rows": 411,
-"requests": 15,
-"seconds": 125,
+"complete": true,
+"through": "2011-12-31",
+"rows": 459,
+"requests": 16,
+"seconds": 127,
 "errors": [],
 "windows": [
 {
@@ -62,6 +62,11 @@
 },
 {
 "w": "dubai|2011-11-07|2011-12-07|",
+"total": 48,
+"pages": 1
+},
+{
+"w": "dubai|2011-12-08|2011-12-31|",
 "total": 48,
 "pages": 1
 }
