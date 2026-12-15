@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2012-08-29",
-"rows": 6302,
-"requests": 399,
-"seconds": 1812,
+"through": "2012-09-29",
+"rows": 6371,
+"requests": 401,
+"seconds": 1816,
 "errors": [],
 "windows": [
 {
@@ -1354,6 +1354,11 @@
 "w": "dubai|2012-07-30|2012-08-29|",
 "total": 9,
 "pages": 1
+},
+{
+"w": "dubai|2012-08-30|2012-09-29|",
+"total": 69,
+"pages": 2
 }
 ]
 }
