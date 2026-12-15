@@ -1,0 +1,372 @@
+{
+"cat": "sold",
+"usage": "residential",
+"start": "1990-01-01",
+"end": "2010-12-31",
+"rows": 3343,
+"requests": 203,
+"seconds": 63,
+"errors": [],
+"windows": [
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1",
+"total": 553,
+"split": "price"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1",
+"total": 860,
+"split": "price"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1",
+"total": 589,
+"split": "price"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1",
+"total": 654,
+"split": "price"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1",
+"total": 687,
+"split": "price"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=7812501&pt=15625000",
+"total": 2,
+"pages": 1
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=7812501&pt=15625000",
+"total": 3,
+"pages": 1
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=3906251&pt=7812500",
+"total": 24,
+"pages": 1
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=1953126&pt=3906250",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=3906251&pt=7812500",
+"total": 54,
+"pages": 2
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=1953126&pt=3906250",
+"total": 173,
+"pages": 4
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pt=976562",
+"total": 238,
+"pages": 5
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "living-legends|2010-02-11|2010-02-11|&t=1&pf=976563&pt=1953125",
+"total": 310,
+"pages": 7
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=488282&pt=976562",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pf=1953126&pt=3906250",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pt=976562",
+"total": 254,
+"pages": 6
+},
+{
+"w": "dubai-marina|2010-03-02|2010-03-02|&t=1&pf=976563&pt=1953125",
+"total": 407,
+"pages": 9
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pt=244140",
+"total": 113,
+"pages": 3
+},
+{
+"w": "dubai-land-residence-complex|2009-10-23|2009-10-23|&t=1&pf=244141&pt=488281",
+"total": 474,
+"pages": 10
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pf=488282&pt=976562",
+"total": 302,
+"pages": 7
+},
+{
+"w": "downtown-dubai|2010-03-02|2010-03-02|&t=1&pt=1953125",
+"total": 280,
+"pages": 6
+},
+{
+"w": "international-city|2010-03-07|2010-03-07|&t=1&pt=488281",
+"total": 352,
+"pages": 8
+}
+]
+}
