@@ -4,10 +4,10 @@
 "start": "2022-01-01",
 "end": "2022-12-31",
 "complete": false,
-"through": "2022-10-06",
-"rows": 88305,
-"requests": 3102,
-"seconds": 795,
+"through": "2022-11-06",
+"rows": 98129,
+"requests": 3444,
+"seconds": 874,
 "errors": [],
 "windows": [
 {
@@ -6842,6 +6842,843 @@
 "w": "jebel-ali|2022-09-20|2022-09-20|&pf=15259&pt=30517",
 "total": 433,
 "pages": 9
+},
+{
+"w": "dubai|2022-11-04|2022-11-06|",
+"total": 399,
+"pages": 8
+},
+{
+"w": "dubai|2022-10-29|2022-10-30|",
+"total": 49,
+"pages": 1
+},
+{
+"w": "dubai|2022-11-03|2022-11-03|",
+"total": 735,
+"split": "location",
+"children_sum": 735
+},
+{
+"w": "dubai|2022-10-27|2022-10-27|",
+"total": 527,
+"split": "location",
+"children_sum": 527
+},
+{
+"w": "dubai|2022-11-01|2022-11-01|",
+"total": 669,
+"split": "location",
+"children_sum": 669
+},
+{
+"w": "dubai|2022-10-23|2022-10-24|",
+"total": 342,
+"pages": 7
+},
+{
+"w": "dubai|2022-10-09|2022-10-10|",
+"total": 345,
+"pages": 7
+},
+{
+"w": "dubai|2022-10-25|2022-10-25|",
+"total": 651,
+"split": "location",
+"children_sum": 651
+},
+{
+"w": "dubai|2022-10-07|2022-10-08|",
+"total": 390,
+"pages": 8
+},
+{
+"w": "dubai|2022-10-15|2022-10-16|",
+"total": 124,
+"pages": 3
+},
+{
+"w": "dubai|2022-10-17|2022-10-17|",
+"total": 663,
+"split": "location",
+"children_sum": 663
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|",
+"total": 505,
+"split": "location",
+"children_sum": 505
+},
+{
+"w": "dubai|2022-10-11|2022-10-11|",
+"total": 934,
+"split": "location",
+"children_sum": 934
+},
+{
+"w": "dubai|2022-10-21|2022-10-22|",
+"total": 294,
+"pages": 6
+},
+{
+"w": "dubai|2022-11-02|2022-11-02|",
+"total": 486,
+"pages": 10
+},
+{
+"w": "bur-dubai|2022-11-03|2022-11-03|",
+"total": 35,
+"pages": 1
+},
+{
+"w": "dubai-design-district|2022-11-03|2022-11-03|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "deira|2022-11-03|2022-11-03|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2022-11-03|2022-11-03|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-manara|2022-11-03|2022-11-03|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "international-city|2022-11-03|2022-11-03|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-garhoud|2022-11-03|2022-11-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2022-11-03|2022-11-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "world-trade-center|2022-11-03|2022-11-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "business-bay|2022-11-03|2022-11-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2022-11-03|2022-11-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2022-11-03|2022-11-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah|2022-11-03|2022-11-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2022-11-03|2022-11-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2022-10-27|2022-10-27|",
+"total": 42,
+"pages": 1
+},
+{
+"w": "bur-dubai|2022-10-27|2022-10-27|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2022-10-27|2022-10-27|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "deira|2022-10-27|2022-10-27|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "world-trade-center|2022-10-27|2022-10-27|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-satwa|2022-10-27|2022-10-27|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "business-bay|2022-10-27|2022-10-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2022-10-27|2022-10-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "mirdif|2022-10-27|2022-10-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2022-10-27|2022-10-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2022-10-27|2022-10-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-barsha|2022-10-27|2022-10-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2022-10-27|2022-10-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "international-city|2022-10-27|2022-10-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2022-10-27|2022-10-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-furjan|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-mizhar|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-nahda|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-qusais|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-rowaiyah-3|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2022-10-27|2022-10-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2022-10-28|2022-10-28|",
+"total": 299,
+"pages": 6
+},
+{
+"w": "dubai|2022-10-31|2022-10-31|",
+"total": 204,
+"pages": 5
+},
+{
+"w": "umm-ramool|2022-11-01|2022-11-01|",
+"total": 40,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2022-11-01|2022-11-01|",
+"total": 45,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2022-11-01|2022-11-01|",
+"total": 27,
+"pages": 1
+},
+{
+"w": "deira|2022-11-01|2022-11-01|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "bur-dubai|2022-11-01|2022-11-01|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "business-bay|2022-11-01|2022-11-01|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "international-city|2022-11-01|2022-11-01|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "motor-city|2022-11-01|2022-11-01|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-barsha|2022-11-01|2022-11-01|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2022-11-01|2022-11-01|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-badaa|2022-11-01|2022-11-01|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2022-11-01|2022-11-01|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2022-11-01|2022-11-01|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-twar|2022-11-01|2022-11-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2022-11-01|2022-11-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2022-11-01|2022-11-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2022-11-01|2022-11-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2022-11-01|2022-11-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "deira|2022-10-25|2022-10-25|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2022-10-25|2022-10-25|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "bur-dubai|2022-10-25|2022-10-25|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2022-10-25|2022-10-25|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "business-bay|2022-10-25|2022-10-25|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "umm-ramool|2022-10-25|2022-10-25|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "world-trade-center|2022-10-25|2022-10-25|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2022-10-25|2022-10-25|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2022-10-25|2022-10-25|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2022-10-25|2022-10-25|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2022-10-25|2022-10-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-twar|2022-10-25|2022-10-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "arjan|2022-10-25|2022-10-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2022-10-25|2022-10-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2022-10-25|2022-10-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2022-10-26|2022-10-26|",
+"total": 343,
+"pages": 7
+},
+{
+"w": "deira|2022-10-17|2022-10-17|",
+"total": 37,
+"pages": 1
+},
+{
+"w": "international-city|2022-10-17|2022-10-17|",
+"total": 37,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2022-10-17|2022-10-17|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "bur-dubai|2022-10-17|2022-10-17|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2022-10-17|2022-10-17|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "umm-ramool|2022-10-17|2022-10-17|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-qusais|2022-10-17|2022-10-17|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2022-10-17|2022-10-17|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2022-10-17|2022-10-17|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2022-10-17|2022-10-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-mizhar|2022-10-17|2022-10-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2022-10-17|2022-10-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2022-10-17|2022-10-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2022-10-17|2022-10-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2022-10-17|2022-10-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2022-10-17|2022-10-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2022-10-17|2022-10-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2022-10-18|2022-10-18|",
+"total": 398,
+"pages": 8
+},
+{
+"w": "al-muhaisnah|2022-10-13|2022-10-13|",
+"total": 49,
+"pages": 1
+},
+{
+"w": "deira|2022-10-13|2022-10-13|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "bur-dubai|2022-10-13|2022-10-13|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2022-10-13|2022-10-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-qusais|2022-10-13|2022-10-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2022-10-13|2022-10-13|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2022-10-13|2022-10-13|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "international-city|2022-10-13|2022-10-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2022-10-13|2022-10-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barsha|2022-10-13|2022-10-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "arjan|2022-10-13|2022-10-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2022-10-13|2022-10-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bur-dubai|2022-10-11|2022-10-11|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2022-10-11|2022-10-11|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-barsha|2022-10-11|2022-10-11|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2022-10-11|2022-10-11|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2022-10-11|2022-10-11|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-mizhar|2022-10-11|2022-10-11|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2022-10-11|2022-10-11|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "international-city|2022-10-11|2022-10-11|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-badaa|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-qusais|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2022-10-11|2022-10-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2022-10-14|2022-10-14|",
+"total": 213,
+"pages": 5
+},
+{
+"w": "dubai|2022-10-12|2022-10-12|",
+"total": 294,
+"pages": 6
+},
+{
+"w": "dubai|2022-10-19|2022-10-19|",
+"total": 465,
+"pages": 10
+},
+{
+"w": "dubai|2022-10-20|2022-10-20|",
+"total": 495,
+"pages": 10
+},
+{
+"w": "jebel-ali|2022-11-03|2022-11-03|",
+"total": 320,
+"pages": 7
+},
+{
+"w": "al-muhaisnah|2022-11-03|2022-11-03|",
+"total": 142,
+"pages": 3
+},
+{
+"w": "al-quoz|2022-11-03|2022-11-03|",
+"total": 84,
+"pages": 2
+},
+{
+"w": "dubai-industrial-city|2022-11-03|2022-11-03|",
+"total": 74,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2022-10-27|2022-10-27|",
+"total": 118,
+"pages": 3
+},
+{
+"w": "jebel-ali|2022-10-27|2022-10-27|",
+"total": 133,
+"pages": 3
+},
+{
+"w": "dubai-investment-park-dip|2022-10-27|2022-10-27|",
+"total": 65,
+"pages": 2
+},
+{
+"w": "al-quoz|2022-10-27|2022-10-27|",
+"total": 57,
+"pages": 2
+},
+{
+"w": "al-warsan-3|2022-11-01|2022-11-01|",
+"total": 341,
+"pages": 7
+},
+{
+"w": "jebel-ali|2022-11-01|2022-11-01|",
+"total": 65,
+"pages": 2
+},
+{
+"w": "al-quoz|2022-11-01|2022-11-01|",
+"total": 51,
+"pages": 2
+},
+{
+"w": "al-quoz|2022-10-25|2022-10-25|",
+"total": 183,
+"pages": 4
+},
+{
+"w": "dubai-investment-park-dip|2022-10-25|2022-10-25|",
+"total": 160,
+"pages": 4
+},
+{
+"w": "jebel-ali|2022-10-25|2022-10-25|",
+"total": 149,
+"pages": 3
+},
+{
+"w": "dubai-industrial-city|2022-10-25|2022-10-25|",
+"total": 52,
+"pages": 2
+},
+{
+"w": "jebel-ali|2022-10-17|2022-10-17|",
+"total": 263,
+"pages": 6
+},
+{
+"w": "al-quoz|2022-10-17|2022-10-17|",
+"total": 150,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2022-10-17|2022-10-17|",
+"total": 86,
+"pages": 2
+},
+{
+"w": "jebel-ali|2022-10-13|2022-10-13|",
+"total": 283,
+"pages": 6
+},
+{
+"w": "al-quoz|2022-10-13|2022-10-13|",
+"total": 102,
+"pages": 3
+},
+{
+"w": "jebel-ali|2022-10-11|2022-10-11|",
+"total": 380,
+"pages": 8
+},
+{
+"w": "dubai-investment-park-dip|2022-10-11|2022-10-11|",
+"total": 152,
+"pages": 4
+},
+{
+"w": "al-muhaisnah|2022-10-11|2022-10-11|",
+"total": 147,
+"pages": 3
+},
+{
+"w": "al-quoz|2022-10-11|2022-10-11|",
+"total": 104,
+"pages": 3
+},
+{
+"w": "deira|2022-10-11|2022-10-11|",
+"total": 67,
+"pages": 2
 }
 ]
 }
