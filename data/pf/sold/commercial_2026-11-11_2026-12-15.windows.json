@@ -1,0 +1,24 @@
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2026-11-11",
+"end": "2026-12-15",
+"complete": false,
+"through": "2026-12-11",
+"rows": 697,
+"requests": 16,
+"seconds": 7,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2026-11-11|2026-11-26|",
+"total": 396,
+"pages": 8
+},
+{
+"w": "dubai|2026-11-27|2026-12-11|",
+"total": 301,
+"pages": 7
+}
+]
+}

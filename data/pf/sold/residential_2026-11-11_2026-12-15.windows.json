@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2026-11-11",
 "end": "2026-12-15",
-"complete": false,
-"through": "2026-12-11",
-"rows": 9460,
-"requests": 286,
-"seconds": 53,
+"complete": true,
+"through": "2026-12-15",
+"rows": 10187,
+"requests": 303,
+"seconds": 75,
 "errors": [],
 "windows": [
 {
@@ -495,6 +495,16 @@
 "w": "al-jaddaf|2026-12-07|2026-12-07|&t=1",
 "total": 207,
 "pages": 5
+},
+{
+"w": "dubai|2026-12-14|2026-12-15|",
+"total": 472,
+"pages": 10
+},
+{
+"w": "dubai|2026-12-12|2026-12-13|",
+"total": 255,
+"pages": 6
 }
 ]
 }
