@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2017-01-27",
-"rows": 11106,
-"requests": 518,
-"seconds": 2401,
+"through": "2017-02-27",
+"rows": 11179,
+"requests": 520,
+"seconds": 2404,
 "errors": [],
 "windows": [
 {
@@ -1614,6 +1614,11 @@
 "w": "dubai|2016-12-28|2017-01-27|",
 "total": 264,
 "pages": 6
+},
+{
+"w": "dubai|2017-01-28|2017-02-27|",
+"total": 73,
+"pages": 2
 }
 ]
 }
