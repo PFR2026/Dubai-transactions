@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2004-11-07",
-"rows": 10,
-"requests": 196,
-"seconds": 1090,
+"through": "2004-12-08",
+"rows": 17,
+"requests": 197,
+"seconds": 1093,
 "errors": [],
 "windows": [
 {
@@ -884,6 +884,11 @@
 "w": "dubai|2004-10-08|2004-11-07|",
 "total": null,
 "note": "no page"
+},
+{
+"w": "dubai|2004-11-08|2004-12-08|",
+"total": 7,
+"pages": 1
 }
 ]
 }
