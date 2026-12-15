@@ -1,0 +1,12760 @@
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "1990-01-01",
+"end": "2015-12-31",
+"rows": 337726,
+"requests": 9605,
+"seconds": 2333,
+"errors": [],
+"windows": [
+{
+"w": "dubai|1990-01-01|1990-01-31|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-02-01|1990-03-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-03-04|1990-04-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-04-04|1990-05-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-05-05|1990-06-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-06-05|1990-07-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-07-06|1990-08-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-08-06|1990-09-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-09-06|1990-10-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-10-07|1990-11-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-11-07|1990-12-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-12-08|1991-01-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-01-08|1991-02-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-02-08|1991-03-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-03-11|1991-04-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-04-11|1991-05-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-05-12|1991-06-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-06-12|1991-07-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-07-13|1991-08-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-08-13|1991-09-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-09-13|1991-10-13|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-10-14|1991-11-13|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-11-14|1991-12-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-12-15|1992-01-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-01-15|1992-02-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-02-15|1992-03-16|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-03-17|1992-04-16|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-04-17|1992-05-17|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-05-18|1992-06-17|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-06-18|1992-07-18|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-07-19|1992-08-18|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-08-19|1992-09-18|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-09-19|1992-10-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-10-20|1992-11-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-11-20|1992-12-20|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1992-12-21|1993-01-20|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-01-21|1993-02-20|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-02-21|1993-03-23|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-03-24|1993-04-23|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-04-24|1993-05-24|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-05-25|1993-06-24|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-06-25|1993-07-25|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-07-26|1993-08-25|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-08-26|1993-09-25|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-09-26|1993-10-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-10-27|1993-11-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-11-27|1993-12-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-12-28|1994-01-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-01-28|1994-02-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-02-28|1994-03-30|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-03-31|1994-04-30|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-05-01|1994-05-31|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-06-01|1994-07-01|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-07-02|1994-08-01|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-08-02|1994-09-01|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-09-02|1994-10-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-10-03|1994-11-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-11-03|1994-12-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1994-12-04|1995-01-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-01-04|1995-02-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-02-04|1995-03-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-03-07|1995-04-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-04-07|1995-05-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-05-08|1995-06-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-06-08|1995-07-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-07-09|1995-08-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-08-09|1995-09-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-09-09|1995-10-09|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-10-10|1995-11-09|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-11-10|1995-12-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-12-11|1996-01-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-01-11|1996-02-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-02-11|1996-03-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-03-13|1996-04-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-04-13|1996-05-13|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-05-14|1996-06-13|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-06-14|1996-07-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-07-15|1996-08-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-08-15|1996-09-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-09-15|1996-10-15|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-10-16|1996-11-15|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-11-16|1996-12-16|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-12-17|1997-01-16|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-01-17|1997-02-16|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-02-17|1997-03-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-03-20|1997-04-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-04-20|1997-05-20|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-05-21|1997-06-20|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-06-21|1997-07-21|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-07-22|1997-08-21|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-08-22|1997-09-21|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-09-22|1997-10-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-10-23|1997-11-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-11-23|1997-12-23|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-12-24|1998-01-23|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-01-24|1998-02-23|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-02-24|1998-03-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-03-27|1998-04-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-04-27|1998-05-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-05-28|1998-06-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-06-28|1998-07-28|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-07-29|1998-08-28|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-08-29|1998-09-28|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-09-29|1998-10-29|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-10-30|1998-11-29|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-11-30|1998-12-30|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1998-12-31|1999-01-30|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-01-31|1999-03-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-03-03|1999-04-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-04-03|1999-05-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-05-04|1999-06-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-06-04|1999-07-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-07-05|1999-08-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-08-05|1999-09-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-09-05|1999-10-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-10-06|1999-11-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-11-06|1999-12-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-12-07|2000-01-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-01-07|2000-02-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-02-07|2000-03-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-03-09|2000-04-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-04-09|2000-05-09|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-05-10|2000-06-09|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-06-10|2000-07-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-07-11|2000-08-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-08-11|2000-09-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-09-11|2000-10-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-10-12|2000-11-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-11-12|2000-12-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-12-13|2001-01-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-01-13|2001-02-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-02-13|2001-03-15|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-03-16|2001-04-15|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-04-16|2001-05-16|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-05-17|2001-06-16|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-06-17|2001-07-17|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-07-18|2001-08-17|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-08-18|2001-09-17|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-09-18|2001-10-18|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-10-19|2001-11-18|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-11-19|2001-12-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2001-12-20|2002-01-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-01-20|2002-02-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-02-20|2002-03-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-03-23|2002-04-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-04-23|2002-05-23|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-05-24|2002-06-23|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-06-24|2002-07-24|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-07-25|2002-08-24|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-08-25|2002-09-24|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-09-25|2002-10-25|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-10-26|2002-11-25|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-11-26|2002-12-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-12-27|2003-01-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-01-27|2003-02-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-02-27|2003-03-29|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-03-30|2003-04-29|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-04-30|2003-05-30|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-05-31|2003-06-30|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-07-01|2003-07-31|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-08-01|2003-08-31|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-09-01|2003-10-01|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-10-02|2003-11-01|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-11-02|2003-12-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2003-12-03|2004-01-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-01-03|2004-02-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-02-03|2004-03-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-03-05|2004-04-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-04-05|2004-05-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-05-06|2004-06-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-06-06|2004-07-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-07-07|2004-08-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-08-07|2004-09-06|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-09-07|2004-10-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-10-08|2004-11-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-11-08|2004-12-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2004-12-09|2005-01-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-01-09|2005-02-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-02-09|2005-03-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-03-12|2005-04-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-04-12|2005-05-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-05-13|2005-06-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-06-13|2005-07-13|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-07-14|2005-08-13|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-08-14|2005-09-13|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-09-14|2005-10-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-10-15|2005-11-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-11-15|2005-12-15|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2005-12-16|2006-01-15|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-01-16|2006-02-15|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-02-16|2006-03-18|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-03-19|2006-04-18|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-04-19|2006-05-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-05-20|2006-06-19|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-06-20|2006-07-20|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-07-21|2006-08-20|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-08-21|2006-09-20|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-09-21|2006-10-21|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-10-22|2006-11-21|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-11-22|2006-12-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2006-12-23|2007-01-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-01-23|2007-02-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-02-23|2007-03-25|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-03-26|2007-04-25|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-04-26|2007-05-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-05-27|2007-06-26|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-06-27|2007-07-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-07-28|2007-08-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-08-28|2007-09-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-09-28|2007-10-28|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-10-29|2007-11-28|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-11-29|2007-12-29|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-12-30|2008-01-29|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-01-30|2008-02-29|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-03-01|2008-03-31|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-04-01|2008-05-01|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-05-02|2008-06-01|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-06-02|2008-07-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-07-03|2008-08-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-08-03|2008-09-02|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-09-03|2008-10-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-10-04|2008-11-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-11-04|2008-12-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2008-12-05|2009-01-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-01-05|2009-02-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-02-05|2009-03-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-03-08|2009-04-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-04-08|2009-05-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-05-09|2009-06-08|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-06-09|2009-07-09|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-07-10|2009-08-09|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-08-10|2009-09-09|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-09-10|2009-10-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-10-11|2009-11-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-11-11|2009-12-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2009-12-12|2010-01-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2010-01-12|2010-02-11|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2010-02-12|2010-03-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2010-03-15|2010-04-14|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2010-04-15|2010-05-15|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2010-05-16|2010-06-15|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai|2010-06-16|2010-07-16|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai|2010-07-17|2010-08-16|",
+"total": 41,
+"pages": 1
+},
+{
+"w": "dubai|2010-08-17|2010-09-16|",
+"total": 112,
+"pages": 3
+},
+{
+"w": "dubai|2010-09-17|2010-10-17|",
+"total": 189,
+"pages": 4
+},
+{
+"w": "dubai|2010-10-18|2010-11-17|",
+"total": 112,
+"pages": 3
+},
+{
+"w": "dubai|2010-11-18|2010-12-18|",
+"total": 353,
+"pages": 8
+},
+{
+"w": "dubai|2010-12-19|2011-01-03|",
+"total": 162,
+"pages": 4
+},
+{
+"w": "dubai|2011-01-12|2011-01-18|",
+"total": 179,
+"pages": 4
+},
+{
+"w": "dubai|2011-01-04|2011-01-11|",
+"total": 327,
+"pages": 7
+},
+{
+"w": "dubai|2011-02-04|2011-02-18|",
+"total": 314,
+"pages": 7
+},
+{
+"w": "dubai|2011-01-19|2011-02-03|",
+"total": 492,
+"pages": 10
+},
+{
+"w": "dubai|2011-03-07|2011-03-21|",
+"total": 313,
+"pages": 7
+},
+{
+"w": "dubai|2011-02-19|2011-03-06|",
+"total": 213,
+"pages": 5
+},
+{
+"w": "dubai|2011-03-22|2011-04-21|",
+"total": 418,
+"pages": 9
+},
+{
+"w": "dubai|2011-04-22|2011-05-07|",
+"total": 181,
+"pages": 4
+},
+{
+"w": "dubai|2011-05-08|2011-05-22|",
+"total": 462,
+"pages": 10
+},
+{
+"w": "dubai|2011-05-23|2011-06-07|",
+"total": 312,
+"pages": 7
+},
+{
+"w": "dubai|2011-06-08|2011-06-15|",
+"total": 235,
+"pages": 5
+},
+{
+"w": "dubai|2011-06-16|2011-06-22|",
+"total": 412,
+"pages": 9
+},
+{
+"w": "dubai|2011-07-09|2011-07-23|",
+"total": 490,
+"pages": 10
+},
+{
+"w": "dubai|2011-07-01|2011-07-08|",
+"total": 459,
+"pages": 10
+},
+{
+"w": "dubai|2011-06-23|2011-06-30|",
+"total": 219,
+"pages": 5
+},
+{
+"w": "dubai|2011-08-09|2011-08-23|",
+"total": 252,
+"pages": 6
+},
+{
+"w": "dubai|2011-07-24|2011-07-31|",
+"total": 162,
+"pages": 4
+},
+{
+"w": "dubai|2011-08-01|2011-08-08|",
+"total": 482,
+"pages": 10
+},
+{
+"w": "dubai|2011-08-24|2011-09-08|",
+"total": 234,
+"pages": 5
+},
+{
+"w": "dubai|2011-09-09|2011-09-23|",
+"total": 493,
+"pages": 10
+},
+{
+"w": "dubai|2011-09-24|2011-10-09|",
+"total": 311,
+"pages": 7
+},
+{
+"w": "dubai|2011-10-10|2011-10-24|",
+"total": 411,
+"pages": 9
+},
+{
+"w": "dubai|2011-11-10|2011-11-24|",
+"total": 448,
+"pages": 9
+},
+{
+"w": "dubai|2011-10-25|2011-11-09|",
+"total": 339,
+"pages": 7
+},
+{
+"w": "dubai|2011-12-11|2011-12-25|",
+"total": 472,
+"pages": 10
+},
+{
+"w": "dubai|2011-11-25|2011-12-02|",
+"total": 219,
+"pages": 5
+},
+{
+"w": "dubai|2011-12-03|2011-12-10|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2012-01-19|2012-01-25|",
+"total": 341,
+"pages": 7
+},
+{
+"w": "dubai|2012-01-11|2012-01-18|",
+"total": 454,
+"pages": 10
+},
+{
+"w": "dubai|2011-12-26|2012-01-02|",
+"total": 302,
+"pages": 7
+},
+{
+"w": "dubai|2012-01-07|2012-01-10|",
+"total": 280,
+"pages": 6
+},
+{
+"w": "dubai|2012-01-03|2012-01-06|",
+"total": 222,
+"pages": 5
+},
+{
+"w": "dubai|2012-02-03|2012-02-10|",
+"total": 303,
+"pages": 7
+},
+{
+"w": "dubai|2012-02-11|2012-02-18|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2012-02-19|2012-02-25|",
+"total": 261,
+"pages": 6
+},
+{
+"w": "dubai|2012-01-30|2012-02-02|",
+"total": 396,
+"pages": 8
+},
+{
+"w": "dubai|2012-01-26|2012-01-29|",
+"total": 124,
+"pages": 3
+},
+{
+"w": "dubai|2012-02-26|2012-03-04|",
+"total": 381,
+"pages": 8
+},
+{
+"w": "dubai|2012-03-21|2012-03-27|",
+"total": 230,
+"pages": 5
+},
+{
+"w": "dubai|2012-03-05|2012-03-12|",
+"total": 345,
+"pages": 7
+},
+{
+"w": "dubai|2012-03-13|2012-03-20|",
+"total": 299,
+"pages": 6
+},
+{
+"w": "dubai|2012-03-28|2012-04-04|",
+"total": 337,
+"pages": 7
+},
+{
+"w": "dubai|2012-04-21|2012-04-27|",
+"total": 343,
+"pages": 7
+},
+{
+"w": "dubai|2012-04-13|2012-04-20|",
+"total": 282,
+"pages": 6
+},
+{
+"w": "dubai|2012-04-05|2012-04-12|",
+"total": 290,
+"pages": 6
+},
+{
+"w": "dubai|2012-05-06|2012-05-13|",
+"total": 485,
+"pages": 10
+},
+{
+"w": "dubai|2012-04-28|2012-05-01|",
+"total": 318,
+"pages": 7
+},
+{
+"w": "dubai|2012-05-02|2012-05-05|",
+"total": 237,
+"pages": 5
+},
+{
+"w": "dubai|2012-05-22|2012-05-25|",
+"total": 345,
+"pages": 7
+},
+{
+"w": "dubai|2012-05-26|2012-05-28|",
+"total": 164,
+"pages": 4
+},
+{
+"w": "dubai|2012-05-14|2012-05-17|",
+"total": 371,
+"pages": 8
+},
+{
+"w": "dubai|2012-05-18|2012-05-21|",
+"total": 181,
+"pages": 4
+},
+{
+"w": "dubai|2012-06-14|2012-06-21|",
+"total": 401,
+"pages": 9
+},
+{
+"w": "dubai|2012-06-22|2012-06-25|",
+"total": 196,
+"pages": 4
+},
+{
+"w": "dubai|2012-06-26|2012-06-28|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2012-06-10|2012-06-13|",
+"total": 298,
+"pages": 6
+},
+{
+"w": "dubai|2012-06-06|2012-06-09|",
+"total": 220,
+"pages": 5
+},
+{
+"w": "dubai|2012-05-29|2012-06-01|",
+"total": 405,
+"pages": 9
+},
+{
+"w": "dubai|2012-06-02|2012-06-05|",
+"total": 301,
+"pages": 7
+},
+{
+"w": "dubai|2012-06-29|2012-07-06|",
+"total": 473,
+"pages": 10
+},
+{
+"w": "dubai|2012-07-27|2012-07-29|",
+"total": 322,
+"pages": 7
+},
+{
+"w": "dubai|2012-07-19|2012-07-22|",
+"total": 463,
+"pages": 10
+},
+{
+"w": "dubai|2012-07-23|2012-07-24|",
+"total": 429,
+"pages": 9
+},
+{
+"w": "dubai|2012-07-09|2012-07-10|",
+"total": 369,
+"pages": 8
+},
+{
+"w": "dubai|2012-07-07|2012-07-08|",
+"total": 156,
+"pages": 4
+},
+{
+"w": "dubai|2012-07-11|2012-07-12|",
+"total": 337,
+"pages": 7
+},
+{
+"w": "dubai|2012-07-13|2012-07-14|",
+"total": 178,
+"pages": 4
+},
+{
+"w": "dubai|2012-07-26|2012-07-26|",
+"total": 246,
+"pages": 5
+},
+{
+"w": "dubai|2012-07-25|2012-07-25|",
+"total": 259,
+"pages": 6
+},
+{
+"w": "dubai|2012-07-16|2012-07-16|",
+"total": 283,
+"pages": 6
+},
+{
+"w": "dubai|2012-07-15|2012-07-15|",
+"total": 278,
+"pages": 6
+},
+{
+"w": "dubai|2012-07-17|2012-07-17|",
+"total": 296,
+"pages": 6
+},
+{
+"w": "dubai|2012-07-18|2012-07-18|",
+"total": 311,
+"pages": 7
+},
+{
+"w": "dubai|2012-08-15|2012-08-18|",
+"total": 436,
+"pages": 9
+},
+{
+"w": "dubai|2012-08-19|2012-08-22|",
+"total": 271,
+"pages": 6
+},
+{
+"w": "dubai|2012-08-09|2012-08-10|",
+"total": 201,
+"pages": 5
+},
+{
+"w": "dubai|2012-08-11|2012-08-12|",
+"total": 341,
+"pages": 7
+},
+{
+"w": "dubai|2012-08-05|2012-08-05|",
+"total": 503,
+"split": "location",
+"children_sum": 503
+},
+{
+"w": "dubai|2012-08-03|2012-08-04|",
+"total": 111,
+"pages": 3
+},
+{
+"w": "dubai|2012-08-23|2012-08-24|",
+"total": 187,
+"pages": 4
+},
+{
+"w": "dubai|2012-08-07|2012-08-07|",
+"total": 263,
+"pages": 6
+},
+{
+"w": "dubai|2012-08-25|2012-08-26|",
+"total": 391,
+"pages": 8
+},
+{
+"w": "dubai|2012-08-08|2012-08-08|",
+"total": 466,
+"pages": 10
+},
+{
+"w": "dubai|2012-08-29|2012-08-29|",
+"total": 235,
+"pages": 5
+},
+{
+"w": "dubai|2012-07-30|2012-07-30|",
+"total": 222,
+"pages": 5
+},
+{
+"w": "dubai|2012-07-31|2012-07-31|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2012-08-13|2012-08-13|",
+"total": 288,
+"pages": 6
+},
+{
+"w": "dubai|2012-08-14|2012-08-14|",
+"total": 276,
+"pages": 6
+},
+{
+"w": "dubai|2012-08-02|2012-08-02|",
+"total": 128,
+"pages": 3
+},
+{
+"w": "dubai|2012-08-01|2012-08-01|",
+"total": 437,
+"pages": 9
+},
+{
+"w": "bur-dubai|2012-08-05|2012-08-05|",
+"total": 38,
+"pages": 1
+},
+{
+"w": "al-quoz|2012-08-05|2012-08-05|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "al-qusais|2012-08-05|2012-08-05|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2012-08-05|2012-08-05|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "international-city|2012-08-05|2012-08-05|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2012-08-05|2012-08-05|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-nahda|2012-08-05|2012-08-05|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-badaa|2012-08-05|2012-08-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-marina|2012-08-05|2012-08-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2012-08-05|2012-08-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2012-08-05|2012-08-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2012-08-05|2012-08-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2012-08-05|2012-08-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-ramool|2012-08-05|2012-08-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2012-08-05|2012-08-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2012-08-05|2012-08-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2012-08-05|2012-08-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barsha|2012-08-05|2012-08-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-garhoud|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-mizhar|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-twar|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "business-bay|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "world-trade-center|2012-08-05|2012-08-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2012-08-06|2012-08-06|",
+"total": 241,
+"pages": 5
+},
+{
+"w": "dubai|2012-08-28|2012-08-28|",
+"total": 306,
+"pages": 7
+},
+{
+"w": "dubai|2012-08-27|2012-08-27|",
+"total": 269,
+"pages": 6
+},
+{
+"w": "downtown-dubai|2012-08-05|2012-08-05|",
+"total": 196,
+"pages": 4
+},
+{
+"w": "deira|2012-08-05|2012-08-05|",
+"total": 170,
+"pages": 4
+},
+{
+"w": "dubai|2012-09-07|2012-09-08|",
+"total": 73,
+"pages": 2
+},
+{
+"w": "dubai|2012-09-09|2012-09-10|",
+"total": 478,
+"pages": 10
+},
+{
+"w": "dubai|2012-09-27|2012-09-29|",
+"total": 336,
+"pages": 7
+},
+{
+"w": "dubai|2012-08-30|2012-08-31|",
+"total": 249,
+"pages": 5
+},
+{
+"w": "dubai|2012-09-01|2012-09-02|",
+"total": 283,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-13|2012-09-14|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-15|2012-09-16|",
+"total": 384,
+"pages": 8
+},
+{
+"w": "dubai|2012-09-21|2012-09-22|",
+"total": 124,
+"pages": 3
+},
+{
+"w": "dubai|2012-09-11|2012-09-11|",
+"total": 284,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-12|2012-09-12|",
+"total": 238,
+"pages": 5
+},
+{
+"w": "dubai|2012-09-05|2012-09-05|",
+"total": 286,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-03|2012-09-03|",
+"total": 225,
+"pages": 5
+},
+{
+"w": "dubai|2012-09-04|2012-09-04|",
+"total": 291,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-06|2012-09-06|",
+"total": 240,
+"pages": 5
+},
+{
+"w": "dubai|2012-09-17|2012-09-17|",
+"total": 283,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-18|2012-09-18|",
+"total": 328,
+"pages": 7
+},
+{
+"w": "dubai|2012-09-20|2012-09-20|",
+"total": 231,
+"pages": 5
+},
+{
+"w": "dubai|2012-09-19|2012-09-19|",
+"total": 354,
+"pages": 8
+},
+{
+"w": "dubai|2012-09-23|2012-09-23|",
+"total": 308,
+"pages": 7
+},
+{
+"w": "dubai|2012-09-24|2012-09-24|",
+"total": 252,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-25|2012-09-25|",
+"total": 278,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-26|2012-09-26|",
+"total": 269,
+"pages": 6
+},
+{
+"w": "dubai|2012-10-24|2012-10-27|",
+"total": 271,
+"pages": 6
+},
+{
+"w": "dubai|2012-10-28|2012-10-29|",
+"total": 268,
+"pages": 6
+},
+{
+"w": "dubai|2012-10-30|2012-10-30|",
+"total": 301,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-20|2012-10-21|",
+"total": 363,
+"pages": 8
+},
+{
+"w": "dubai|2012-10-18|2012-10-19|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2012-10-12|2012-10-13|",
+"total": 90,
+"pages": 2
+},
+{
+"w": "dubai|2012-10-16|2012-10-16|",
+"total": 346,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-04|2012-10-05|",
+"total": 302,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-06|2012-10-07|",
+"total": 341,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-17|2012-10-17|",
+"total": 335,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-09|2012-10-09|",
+"total": 332,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-08|2012-10-08|",
+"total": 357,
+"pages": 8
+},
+{
+"w": "dubai|2012-10-22|2012-10-22|",
+"total": 343,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-10|2012-10-10|",
+"total": 354,
+"pages": 8
+},
+{
+"w": "dubai|2012-10-14|2012-10-14|",
+"total": 395,
+"pages": 8
+},
+{
+"w": "dubai|2012-10-23|2012-10-23|",
+"total": 291,
+"pages": 6
+},
+{
+"w": "dubai|2012-10-15|2012-10-15|",
+"total": 424,
+"pages": 9
+},
+{
+"w": "dubai|2012-10-11|2012-10-11|",
+"total": 258,
+"pages": 6
+},
+{
+"w": "dubai|2012-09-30|2012-09-30|",
+"total": 306,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-01|2012-10-01|",
+"total": 317,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-02|2012-10-02|",
+"total": 306,
+"pages": 7
+},
+{
+"w": "dubai|2012-10-03|2012-10-03|",
+"total": 359,
+"pages": 8
+},
+{
+"w": "dubai|2012-11-28|2012-11-30|",
+"total": 417,
+"pages": 9
+},
+{
+"w": "dubai|2012-11-16|2012-11-17|",
+"total": 49,
+"pages": 1
+},
+{
+"w": "dubai|2012-11-24|2012-11-25|",
+"total": 311,
+"pages": 7
+},
+{
+"w": "dubai|2012-11-14|2012-11-15|",
+"total": 319,
+"pages": 7
+},
+{
+"w": "dubai|2012-11-26|2012-11-27|",
+"total": 478,
+"pages": 10
+},
+{
+"w": "dubai|2012-11-18|2012-11-19|",
+"total": 473,
+"pages": 10
+},
+{
+"w": "dubai|2012-11-22|2012-11-23|",
+"total": 240,
+"pages": 5
+},
+{
+"w": "dubai|2012-11-08|2012-11-09|",
+"total": 250,
+"pages": 5
+},
+{
+"w": "dubai|2012-11-10|2012-11-11|",
+"total": 371,
+"pages": 8
+},
+{
+"w": "dubai|2012-10-31|2012-11-01|",
+"total": 449,
+"pages": 9
+},
+{
+"w": "dubai|2012-11-02|2012-11-03|",
+"total": 82,
+"pages": 2
+},
+{
+"w": "dubai|2012-11-12|2012-11-12|",
+"total": 300,
+"pages": 6
+},
+{
+"w": "dubai|2012-11-13|2012-11-13|",
+"total": 278,
+"pages": 6
+},
+{
+"w": "dubai|2012-11-20|2012-11-20|",
+"total": 264,
+"pages": 6
+},
+{
+"w": "dubai|2012-11-21|2012-11-21|",
+"total": 255,
+"pages": 6
+},
+{
+"w": "dubai|2012-11-04|2012-11-04|",
+"total": 306,
+"pages": 7
+},
+{
+"w": "dubai|2012-11-06|2012-11-06|",
+"total": 365,
+"pages": 8
+},
+{
+"w": "dubai|2012-11-05|2012-11-05|",
+"total": 313,
+"pages": 7
+},
+{
+"w": "dubai|2012-11-07|2012-11-07|",
+"total": 250,
+"pages": 5
+},
+{
+"w": "dubai|2012-12-01|2012-12-04|",
+"total": 347,
+"pages": 7
+},
+{
+"w": "dubai|2012-12-07|2012-12-08|",
+"total": 88,
+"pages": 2
+},
+{
+"w": "dubai|2012-12-13|2012-12-14|",
+"total": 275,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-15|2012-12-16|",
+"total": 396,
+"pages": 8
+},
+{
+"w": "dubai|2012-12-27|2012-12-28|",
+"total": 267,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-29|2012-12-30|",
+"total": 436,
+"pages": 9
+},
+{
+"w": "dubai|2012-12-05|2012-12-05|",
+"total": 331,
+"pages": 7
+},
+{
+"w": "dubai|2012-12-31|2012-12-31|",
+"total": 278,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-06|2012-12-06|",
+"total": 208,
+"pages": 5
+},
+{
+"w": "dubai|2012-12-21|2012-12-22|",
+"total": 87,
+"pages": 2
+},
+{
+"w": "dubai|2012-12-09|2012-12-09|",
+"total": 280,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-10|2012-12-10|",
+"total": 288,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-11|2012-12-11|",
+"total": 272,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-12|2012-12-12|",
+"total": 264,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-26|2012-12-26|",
+"total": 266,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-25|2012-12-25|",
+"total": 253,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-17|2012-12-17|",
+"total": 344,
+"pages": 7
+},
+{
+"w": "dubai|2012-12-18|2012-12-18|",
+"total": 337,
+"pages": 7
+},
+{
+"w": "dubai|2012-12-19|2012-12-19|",
+"total": 341,
+"pages": 7
+},
+{
+"w": "dubai|2012-12-20|2012-12-20|",
+"total": 252,
+"pages": 6
+},
+{
+"w": "dubai|2012-12-23|2012-12-23|",
+"total": 326,
+"pages": 7
+},
+{
+"w": "dubai|2012-12-24|2012-12-24|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2013-01-25|2013-01-26|",
+"total": 117,
+"pages": 3
+},
+{
+"w": "dubai|2013-01-03|2013-01-04|",
+"total": 275,
+"pages": 6
+},
+{
+"w": "dubai|2013-01-01|2013-01-02|",
+"total": 283,
+"pages": 6
+},
+{
+"w": "dubai|2013-01-31|2013-01-31|",
+"total": 261,
+"pages": 6
+},
+{
+"w": "dubai|2013-01-11|2013-01-12|",
+"total": 140,
+"pages": 3
+},
+{
+"w": "dubai|2013-01-17|2013-01-18|",
+"total": 295,
+"pages": 6
+},
+{
+"w": "dubai|2013-01-19|2013-01-20|",
+"total": 492,
+"pages": 10
+},
+{
+"w": "dubai|2013-01-27|2013-01-27|",
+"total": 410,
+"pages": 9
+},
+{
+"w": "dubai|2013-01-23|2013-01-24|",
+"total": 378,
+"pages": 8
+},
+{
+"w": "dubai|2013-01-28|2013-01-28|",
+"total": 353,
+"pages": 8
+},
+{
+"w": "dubai|2013-01-06|2013-01-06|",
+"total": 365,
+"pages": 8
+},
+{
+"w": "dubai|2013-01-05|2013-01-05|",
+"total": 157,
+"pages": 4
+},
+{
+"w": "dubai|2013-01-07|2013-01-07|",
+"total": 415,
+"pages": 9
+},
+{
+"w": "dubai|2013-01-08|2013-01-08|",
+"total": 447,
+"pages": 9
+},
+{
+"w": "dubai|2013-01-09|2013-01-09|",
+"total": 441,
+"pages": 9
+},
+{
+"w": "dubai|2013-01-10|2013-01-10|",
+"total": 324,
+"pages": 7
+},
+{
+"w": "dubai|2013-01-30|2013-01-30|",
+"total": 342,
+"pages": 7
+},
+{
+"w": "dubai|2013-01-29|2013-01-29|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "dubai|2013-01-13|2013-01-13|",
+"total": 288,
+"pages": 6
+},
+{
+"w": "dubai|2013-01-14|2013-01-14|",
+"total": 416,
+"pages": 9
+},
+{
+"w": "dubai|2013-01-15|2013-01-15|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2013-01-16|2013-01-16|",
+"total": 309,
+"pages": 7
+},
+{
+"w": "dubai|2013-01-21|2013-01-21|",
+"total": 397,
+"pages": 8
+},
+{
+"w": "dubai|2013-01-22|2013-01-22|",
+"total": 284,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-01|2013-03-03|",
+"total": 376,
+"pages": 8
+},
+{
+"w": "dubai|2013-02-23|2013-02-24|",
+"total": 341,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-21|2013-02-22|",
+"total": 301,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-03|2013-02-03|",
+"total": 539,
+"split": "location",
+"children_sum": 539
+},
+{
+"w": "dubai|2013-02-01|2013-02-02|",
+"total": 107,
+"pages": 3
+},
+{
+"w": "dubai|2013-02-07|2013-02-08|",
+"total": 284,
+"pages": 6
+},
+{
+"w": "dubai|2013-02-09|2013-02-10|",
+"total": 394,
+"pages": 8
+},
+{
+"w": "dubai|2013-02-15|2013-02-16|",
+"total": 87,
+"pages": 2
+},
+{
+"w": "dubai|2013-02-17|2013-02-17|",
+"total": 344,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-18|2013-02-18|",
+"total": 284,
+"pages": 6
+},
+{
+"w": "dubai|2013-02-19|2013-02-19|",
+"total": 331,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-20|2013-02-20|",
+"total": 330,
+"pages": 7
+},
+{
+"w": "al-qusais|2013-02-03|2013-02-03|",
+"total": 25,
+"pages": 1
+},
+{
+"w": "world-trade-center|2013-02-03|2013-02-03|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2013-02-03|2013-02-03|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2013-02-03|2013-02-03|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2013-02-03|2013-02-03|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "international-city|2013-02-03|2013-02-03|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2013-02-03|2013-02-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2013-02-03|2013-02-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2013-02-03|2013-02-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-barsha|2013-02-03|2013-02-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2013-02-03|2013-02-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "business-bay|2013-02-03|2013-02-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2013-02-03|2013-02-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-twar|2013-02-03|2013-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-nahda|2013-02-03|2013-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2013-02-03|2013-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2013-02-03|2013-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2013-02-03|2013-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2013-02-03|2013-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-manara|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-badaa|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-satwa|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2013-02-03|2013-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2013-02-04|2013-02-04|",
+"total": 383,
+"pages": 8
+},
+{
+"w": "dubai|2013-02-06|2013-02-06|",
+"total": 341,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-05|2013-02-05|",
+"total": 399,
+"pages": 8
+},
+{
+"w": "dubai|2013-02-11|2013-02-11|",
+"total": 439,
+"pages": 9
+},
+{
+"w": "dubai|2013-02-12|2013-02-12|",
+"total": 332,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-13|2013-02-13|",
+"total": 328,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-14|2013-02-14|",
+"total": 290,
+"pages": 6
+},
+{
+"w": "dubai|2013-02-25|2013-02-25|",
+"total": 315,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-26|2013-02-26|",
+"total": 327,
+"pages": 7
+},
+{
+"w": "dubai|2013-02-27|2013-02-27|",
+"total": 274,
+"pages": 6
+},
+{
+"w": "dubai|2013-02-28|2013-02-28|",
+"total": 295,
+"pages": 6
+},
+{
+"w": "deira|2013-02-03|2013-02-03|",
+"total": 136,
+"pages": 3
+},
+{
+"w": "bur-dubai|2013-02-03|2013-02-03|",
+"total": 66,
+"pages": 2
+},
+{
+"w": "al-quoz|2013-02-03|2013-02-03|",
+"total": 226,
+"pages": 5
+},
+{
+"w": "dubai|2013-04-03|2013-04-03|",
+"total": 312,
+"pages": 7
+},
+{
+"w": "dubai|2013-03-14|2013-03-15|",
+"total": 258,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-16|2013-03-17|",
+"total": 349,
+"pages": 7
+},
+{
+"w": "dubai|2013-03-28|2013-03-29|",
+"total": 256,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-30|2013-03-31|",
+"total": 444,
+"pages": 9
+},
+{
+"w": "dubai|2013-03-22|2013-03-23|",
+"total": 96,
+"pages": 2
+},
+{
+"w": "dubai|2013-03-08|2013-03-09|",
+"total": 119,
+"pages": 3
+},
+{
+"w": "dubai|2013-04-01|2013-04-01|",
+"total": 351,
+"pages": 8
+},
+{
+"w": "dubai|2013-04-02|2013-04-02|",
+"total": 253,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-12|2013-03-12|",
+"total": 285,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-13|2013-03-13|",
+"total": 345,
+"pages": 7
+},
+{
+"w": "dubai|2013-03-04|2013-03-04|",
+"total": 294,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-05|2013-03-05|",
+"total": 346,
+"pages": 7
+},
+{
+"w": "dubai|2013-03-06|2013-03-06|",
+"total": 387,
+"pages": 8
+},
+{
+"w": "dubai|2013-03-07|2013-03-07|",
+"total": 257,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-19|2013-03-19|",
+"total": 380,
+"pages": 8
+},
+{
+"w": "dubai|2013-03-18|2013-03-18|",
+"total": 248,
+"pages": 5
+},
+{
+"w": "dubai|2013-03-21|2013-03-21|",
+"total": 273,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-20|2013-03-20|",
+"total": 346,
+"pages": 7
+},
+{
+"w": "dubai|2013-03-10|2013-03-10|",
+"total": 299,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-11|2013-03-11|",
+"total": 290,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-26|2013-03-26|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2013-03-27|2013-03-27|",
+"total": 359,
+"pages": 8
+},
+{
+"w": "dubai|2013-03-24|2013-03-24|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2013-03-25|2013-03-25|",
+"total": 325,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-02|2013-05-04|",
+"total": 385,
+"pages": 8
+},
+{
+"w": "dubai|2013-04-20|2013-04-21|",
+"total": 389,
+"pages": 8
+},
+{
+"w": "dubai|2013-04-26|2013-04-27|",
+"total": 80,
+"pages": 2
+},
+{
+"w": "dubai|2013-04-12|2013-04-13|",
+"total": 80,
+"pages": 2
+},
+{
+"w": "dubai|2013-04-04|2013-04-05|",
+"total": 250,
+"pages": 5
+},
+{
+"w": "dubai|2013-04-06|2013-04-07|",
+"total": 399,
+"pages": 8
+},
+{
+"w": "dubai|2013-04-18|2013-04-19|",
+"total": 233,
+"pages": 5
+},
+{
+"w": "dubai|2013-04-30|2013-04-30|",
+"total": 314,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-01|2013-05-01|",
+"total": 275,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-28|2013-04-28|",
+"total": 269,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-29|2013-04-29|",
+"total": 348,
+"pages": 7
+},
+{
+"w": "dubai|2013-04-22|2013-04-22|",
+"total": 358,
+"pages": 8
+},
+{
+"w": "dubai|2013-04-23|2013-04-23|",
+"total": 293,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-24|2013-04-24|",
+"total": 280,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-25|2013-04-25|",
+"total": 235,
+"pages": 5
+},
+{
+"w": "dubai|2013-04-14|2013-04-14|",
+"total": 278,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-15|2013-04-15|",
+"total": 308,
+"pages": 7
+},
+{
+"w": "dubai|2013-04-16|2013-04-16|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-17|2013-04-17|",
+"total": 295,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-11|2013-04-11|",
+"total": 294,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-10|2013-04-10|",
+"total": 298,
+"pages": 6
+},
+{
+"w": "dubai|2013-04-09|2013-04-09|",
+"total": 321,
+"pages": 7
+},
+{
+"w": "dubai|2013-04-08|2013-04-08|",
+"total": 304,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-31|2013-06-01|",
+"total": 45,
+"pages": 1
+},
+{
+"w": "dubai|2013-05-05|2013-05-06|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2013-05-23|2013-05-24|",
+"total": 262,
+"pages": 6
+},
+{
+"w": "dubai|2013-05-17|2013-05-18|",
+"total": 104,
+"pages": 3
+},
+{
+"w": "dubai|2013-05-09|2013-05-10|",
+"total": 242,
+"pages": 5
+},
+{
+"w": "dubai|2013-05-25|2013-05-26|",
+"total": 358,
+"pages": 8
+},
+{
+"w": "dubai|2013-06-04|2013-06-04|",
+"total": 339,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-08|2013-05-08|",
+"total": 143,
+"pages": 3
+},
+{
+"w": "dubai|2013-05-07|2013-05-07|",
+"total": 445,
+"pages": 9
+},
+{
+"w": "dubai|2013-05-14|2013-05-14|",
+"total": 367,
+"pages": 8
+},
+{
+"w": "dubai|2013-05-13|2013-05-13|",
+"total": 360,
+"pages": 8
+},
+{
+"w": "dubai|2013-05-21|2013-05-21|",
+"total": 327,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-16|2013-05-16|",
+"total": 286,
+"pages": 6
+},
+{
+"w": "dubai|2013-05-15|2013-05-15|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-22|2013-05-22|",
+"total": 312,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-19|2013-05-19|",
+"total": 301,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-20|2013-05-20|",
+"total": 356,
+"pages": 8
+},
+{
+"w": "dubai|2013-05-11|2013-05-11|",
+"total": 146,
+"pages": 3
+},
+{
+"w": "dubai|2013-05-12|2013-05-12|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2013-06-02|2013-06-02|",
+"total": 317,
+"pages": 7
+},
+{
+"w": "dubai|2013-06-03|2013-06-03|",
+"total": 317,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-27|2013-05-27|",
+"total": 307,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-28|2013-05-28|",
+"total": 326,
+"pages": 7
+},
+{
+"w": "dubai|2013-05-30|2013-05-30|",
+"total": 234,
+"pages": 5
+},
+{
+"w": "dubai|2013-05-29|2013-05-29|",
+"total": 292,
+"pages": 6
+},
+{
+"w": "dubai|2013-06-05|2013-06-08|",
+"total": 400,
+"pages": 8
+},
+{
+"w": "dubai|2013-07-05|2013-07-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2013-06-15|2013-06-16|",
+"total": 421,
+"pages": 9
+},
+{
+"w": "dubai|2013-06-13|2013-06-14|",
+"total": 270,
+"pages": 6
+},
+{
+"w": "dubai|2013-06-29|2013-06-30|",
+"total": 365,
+"pages": 8
+},
+{
+"w": "dubai|2013-06-17|2013-06-17|",
+"total": 322,
+"pages": 7
+},
+{
+"w": "dubai|2013-06-18|2013-06-18|",
+"total": 355,
+"pages": 8
+},
+{
+"w": "dubai|2013-06-21|2013-06-22|",
+"total": 114,
+"pages": 3
+},
+{
+"w": "dubai|2013-06-19|2013-06-19|",
+"total": 329,
+"pages": 7
+},
+{
+"w": "dubai|2013-06-20|2013-06-20|",
+"total": 255,
+"pages": 6
+},
+{
+"w": "dubai|2013-06-27|2013-06-28|",
+"total": 224,
+"pages": 5
+},
+{
+"w": "dubai|2013-06-09|2013-06-09|",
+"total": 345,
+"pages": 7
+},
+{
+"w": "dubai|2013-06-10|2013-06-10|",
+"total": 322,
+"pages": 7
+},
+{
+"w": "dubai|2013-07-01|2013-07-01|",
+"total": 299,
+"pages": 6
+},
+{
+"w": "dubai|2013-06-11|2013-06-11|",
+"total": 322,
+"pages": 7
+},
+{
+"w": "dubai|2013-07-03|2013-07-03|",
+"total": 289,
+"pages": 6
+},
+{
+"w": "dubai|2013-07-02|2013-07-02|",
+"total": 315,
+"pages": 7
+},
+{
+"w": "dubai|2013-06-12|2013-06-12|",
+"total": 333,
+"pages": 7
+},
+{
+"w": "dubai|2013-07-04|2013-07-04|",
+"total": 257,
+"pages": 6
+},
+{
+"w": "dubai|2013-06-26|2013-06-26|",
+"total": 259,
+"pages": 6
+},
+{
+"w": "dubai|2013-06-25|2013-06-25|",
+"total": 276,
+"pages": 6
+},
+{
+"w": "dubai|2013-06-24|2013-06-24|",
+"total": 324,
+"pages": 7
+},
+{
+"w": "dubai|2013-06-23|2013-06-23|",
+"total": 268,
+"pages": 6
+},
+{
+"w": "dubai|2013-07-12|2013-07-13|",
+"total": 67,
+"pages": 2
+},
+{
+"w": "dubai|2013-07-06|2013-07-07|",
+"total": 388,
+"pages": 8
+},
+{
+"w": "dubai|2013-07-10|2013-07-11|",
+"total": 457,
+"pages": 10
+},
+{
+"w": "dubai|2013-07-16|2013-07-17|",
+"total": 496,
+"pages": 10
+},
+{
+"w": "dubai|2013-07-18|2013-07-19|",
+"total": 229,
+"pages": 5
+},
+{
+"w": "dubai|2013-07-20|2013-07-21|",
+"total": 296,
+"pages": 6
+},
+{
+"w": "dubai|2013-08-03|2013-08-04|",
+"total": 296,
+"pages": 6
+},
+{
+"w": "dubai|2013-08-05|2013-08-05|",
+"total": 206,
+"pages": 5
+},
+{
+"w": "dubai|2013-07-30|2013-07-31|",
+"total": 412,
+"pages": 9
+},
+{
+"w": "dubai|2013-08-01|2013-08-02|",
+"total": 212,
+"pages": 5
+},
+{
+"w": "dubai|2013-07-22|2013-07-23|",
+"total": 474,
+"pages": 10
+},
+{
+"w": "dubai|2013-07-26|2013-07-27|",
+"total": 73,
+"pages": 2
+},
+{
+"w": "dubai|2013-07-24|2013-07-25|",
+"total": 460,
+"pages": 10
+},
+{
+"w": "dubai|2013-07-08|2013-07-08|",
+"total": 325,
+"pages": 7
+},
+{
+"w": "dubai|2013-07-14|2013-07-14|",
+"total": 264,
+"pages": 6
+},
+{
+"w": "dubai|2013-07-09|2013-07-09|",
+"total": 274,
+"pages": 6
+},
+{
+"w": "dubai|2013-07-15|2013-07-15|",
+"total": 244,
+"pages": 5
+},
+{
+"w": "dubai|2013-07-29|2013-07-29|",
+"total": 275,
+"pages": 6
+},
+{
+"w": "dubai|2013-07-28|2013-07-28|",
+"total": 261,
+"pages": 6
+},
+{
+"w": "dubai|2013-08-14|2013-08-17|",
+"total": 491,
+"pages": 10
+},
+{
+"w": "dubai|2013-08-06|2013-08-09|",
+"total": 282,
+"pages": 6
+},
+{
+"w": "dubai|2013-08-30|2013-08-31|",
+"total": 72,
+"pages": 2
+},
+{
+"w": "dubai|2013-08-20|2013-08-21|",
+"total": 469,
+"pages": 10
+},
+{
+"w": "dubai|2013-09-05|2013-09-05|",
+"total": 255,
+"pages": 6
+},
+{
+"w": "dubai|2013-08-10|2013-08-11|",
+"total": 192,
+"pages": 4
+},
+{
+"w": "dubai|2013-08-22|2013-08-23|",
+"total": 218,
+"pages": 5
+},
+{
+"w": "dubai|2013-08-24|2013-08-25|",
+"total": 289,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-01|2013-09-01|",
+"total": 280,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-02|2013-09-02|",
+"total": 246,
+"pages": 5
+},
+{
+"w": "dubai|2013-08-28|2013-08-29|",
+"total": 384,
+"pages": 8
+},
+{
+"w": "dubai|2013-08-18|2013-08-18|",
+"total": 246,
+"pages": 5
+},
+{
+"w": "dubai|2013-08-19|2013-08-19|",
+"total": 274,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-03|2013-09-03|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-04|2013-09-04|",
+"total": 261,
+"pages": 6
+},
+{
+"w": "dubai|2013-08-13|2013-08-13|",
+"total": 246,
+"pages": 5
+},
+{
+"w": "dubai|2013-08-12|2013-08-12|",
+"total": 265,
+"pages": 6
+},
+{
+"w": "dubai|2013-08-27|2013-08-27|",
+"total": 261,
+"pages": 6
+},
+{
+"w": "dubai|2013-08-26|2013-08-26|",
+"total": 242,
+"pages": 5
+},
+{
+"w": "dubai|2013-09-26|2013-09-29|",
+"total": 492,
+"pages": 10
+},
+{
+"w": "dubai|2013-09-14|2013-09-15|",
+"total": 388,
+"pages": 8
+},
+{
+"w": "dubai|2013-10-04|2013-10-06|",
+"total": 349,
+"pages": 7
+},
+{
+"w": "dubai|2013-09-18|2013-09-19|",
+"total": 492,
+"pages": 10
+},
+{
+"w": "dubai|2013-09-20|2013-09-21|",
+"total": 66,
+"pages": 2
+},
+{
+"w": "dubai|2013-09-06|2013-09-07|",
+"total": 80,
+"pages": 2
+},
+{
+"w": "dubai|2013-09-30|2013-10-01|",
+"total": 495,
+"pages": 10
+},
+{
+"w": "dubai|2013-10-02|2013-10-03|",
+"total": 489,
+"pages": 10
+},
+{
+"w": "dubai|2013-09-12|2013-09-13|",
+"total": 180,
+"pages": 4
+},
+{
+"w": "dubai|2013-09-16|2013-09-16|",
+"total": 256,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-17|2013-09-17|",
+"total": 323,
+"pages": 7
+},
+{
+"w": "dubai|2013-09-22|2013-09-22|",
+"total": 275,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-23|2013-09-23|",
+"total": 302,
+"pages": 7
+},
+{
+"w": "dubai|2013-09-24|2013-09-24|",
+"total": 266,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-08|2013-09-08|",
+"total": 246,
+"pages": 5
+},
+{
+"w": "dubai|2013-09-25|2013-09-25|",
+"total": 239,
+"pages": 5
+},
+{
+"w": "dubai|2013-09-09|2013-09-09|",
+"total": 284,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-11|2013-09-11|",
+"total": 285,
+"pages": 6
+},
+{
+"w": "dubai|2013-09-10|2013-09-10|",
+"total": 249,
+"pages": 5
+},
+{
+"w": "dubai|2013-10-15|2013-10-18|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai|2013-10-11|2013-10-14|",
+"total": 198,
+"pages": 4
+},
+{
+"w": "dubai|2013-10-31|2013-11-03|",
+"total": 317,
+"pages": 7
+},
+{
+"w": "dubai|2013-10-19|2013-10-20|",
+"total": 421,
+"pages": 9
+},
+{
+"w": "dubai|2013-11-06|2013-11-06|",
+"total": 314,
+"pages": 7
+},
+{
+"w": "dubai|2013-10-25|2013-10-26|",
+"total": 98,
+"pages": 2
+},
+{
+"w": "dubai|2013-10-22|2013-10-22|",
+"total": 275,
+"pages": 6
+},
+{
+"w": "dubai|2013-10-21|2013-10-21|",
+"total": 304,
+"pages": 7
+},
+{
+"w": "dubai|2013-10-07|2013-10-07|",
+"total": 261,
+"pages": 6
+},
+{
+"w": "dubai|2013-10-08|2013-10-08|",
+"total": 319,
+"pages": 7
+},
+{
+"w": "dubai|2013-10-10|2013-10-10|",
+"total": 219,
+"pages": 5
+},
+{
+"w": "dubai|2013-10-09|2013-10-09|",
+"total": 341,
+"pages": 7
+},
+{
+"w": "dubai|2013-11-04|2013-11-04|",
+"total": 278,
+"pages": 6
+},
+{
+"w": "dubai|2013-11-05|2013-11-05|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2013-10-28|2013-10-28|",
+"total": 291,
+"pages": 6
+},
+{
+"w": "dubai|2013-10-23|2013-10-23|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2013-10-24|2013-10-24|",
+"total": 267,
+"pages": 6
+},
+{
+"w": "dubai|2013-10-27|2013-10-27|",
+"total": 287,
+"pages": 6
+},
+{
+"w": "dubai|2013-10-29|2013-10-29|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2013-10-30|2013-10-30|",
+"total": 276,
+"pages": 6
+},
+{
+"w": "dubai|2013-11-27|2013-11-30|",
+"total": 465,
+"pages": 10
+},
+{
+"w": "dubai|2013-12-05|2013-12-07|",
+"total": 374,
+"pages": 8
+},
+{
+"w": "dubai|2013-11-09|2013-11-10|",
+"total": 394,
+"pages": 8
+},
+{
+"w": "dubai|2013-11-07|2013-11-08|",
+"total": 253,
+"pages": 6
+},
+{
+"w": "dubai|2013-11-23|2013-11-24|",
+"total": 336,
+"pages": 7
+},
+{
+"w": "dubai|2013-11-15|2013-11-16|",
+"total": 81,
+"pages": 2
+},
+{
+"w": "dubai|2013-11-21|2013-11-22|",
+"total": 219,
+"pages": 5
+},
+{
+"w": "dubai|2013-12-01|2013-12-02|",
+"total": 131,
+"pages": 3
+},
+{
+"w": "dubai|2013-11-25|2013-11-25|",
+"total": 313,
+"pages": 7
+},
+{
+"w": "dubai|2013-11-26|2013-11-26|",
+"total": 299,
+"pages": 6
+},
+{
+"w": "dubai|2013-11-11|2013-11-11|",
+"total": 321,
+"pages": 7
+},
+{
+"w": "dubai|2013-11-14|2013-11-14|",
+"total": 259,
+"pages": 6
+},
+{
+"w": "dubai|2013-11-12|2013-11-12|",
+"total": 290,
+"pages": 6
+},
+{
+"w": "dubai|2013-11-13|2013-11-13|",
+"total": 323,
+"pages": 7
+},
+{
+"w": "dubai|2013-11-20|2013-11-20|",
+"total": 265,
+"pages": 6
+},
+{
+"w": "dubai|2013-11-19|2013-11-19|",
+"total": 253,
+"pages": 6
+},
+{
+"w": "dubai|2013-12-03|2013-12-03|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2013-11-18|2013-11-18|",
+"total": 308,
+"pages": 7
+},
+{
+"w": "dubai|2013-11-17|2013-11-17|",
+"total": 325,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-04|2013-12-04|",
+"total": 304,
+"pages": 7
+},
+{
+"w": "dubai|2014-01-01|2014-01-04|",
+"total": 489,
+"pages": 10
+},
+{
+"w": "dubai|2013-12-26|2013-12-27|",
+"total": 290,
+"pages": 6
+},
+{
+"w": "dubai|2013-12-28|2013-12-29|",
+"total": 480,
+"pages": 10
+},
+{
+"w": "dubai|2014-01-07|2014-01-07|",
+"total": 465,
+"pages": 10
+},
+{
+"w": "dubai|2013-12-14|2013-12-15|",
+"total": 499,
+"pages": 10
+},
+{
+"w": "dubai|2013-12-12|2013-12-13|",
+"total": 322,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-24|2013-12-24|",
+"total": 354,
+"pages": 8
+},
+{
+"w": "dubai|2013-12-20|2013-12-21|",
+"total": 134,
+"pages": 3
+},
+{
+"w": "dubai|2013-12-25|2013-12-25|",
+"total": 348,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-30|2013-12-30|",
+"total": 409,
+"pages": 9
+},
+{
+"w": "dubai|2013-12-31|2013-12-31|",
+"total": 330,
+"pages": 7
+},
+{
+"w": "dubai|2014-01-05|2014-01-05|",
+"total": 497,
+"pages": 10
+},
+{
+"w": "dubai|2014-01-06|2014-01-06|",
+"total": 410,
+"pages": 9
+},
+{
+"w": "dubai|2013-12-09|2013-12-09|",
+"total": 345,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-08|2013-12-08|",
+"total": 332,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-10|2013-12-10|",
+"total": 347,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-11|2013-12-11|",
+"total": 342,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-16|2013-12-16|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-17|2013-12-17|",
+"total": 325,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-18|2013-12-18|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "dubai|2013-12-19|2013-12-19|",
+"total": 287,
+"pages": 6
+},
+{
+"w": "dubai|2013-12-23|2013-12-23|",
+"total": 287,
+"pages": 6
+},
+{
+"w": "dubai|2013-12-22|2013-12-22|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-07|2014-02-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2014-01-30|2014-01-31|",
+"total": 359,
+"pages": 8
+},
+{
+"w": "dubai|2014-01-24|2014-01-25|",
+"total": 121,
+"pages": 3
+},
+{
+"w": "dubai|2014-01-10|2014-01-11|",
+"total": 68,
+"pages": 2
+},
+{
+"w": "dubai|2014-01-28|2014-01-28|",
+"total": 445,
+"pages": 9
+},
+{
+"w": "dubai|2014-01-16|2014-01-17|",
+"total": 426,
+"pages": 9
+},
+{
+"w": "dubai|2014-01-29|2014-01-29|",
+"total": 360,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-05|2014-02-05|",
+"total": 398,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-06|2014-02-06|",
+"total": 278,
+"pages": 6
+},
+{
+"w": "dubai|2014-02-01|2014-02-01|",
+"total": 105,
+"pages": 3
+},
+{
+"w": "dubai|2014-02-02|2014-02-02|",
+"total": 404,
+"pages": 9
+},
+{
+"w": "dubai|2014-01-26|2014-01-26|",
+"total": 398,
+"pages": 8
+},
+{
+"w": "dubai|2014-01-27|2014-01-27|",
+"total": 499,
+"pages": 10
+},
+{
+"w": "dubai|2014-02-03|2014-02-03|",
+"total": 382,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-04|2014-02-04|",
+"total": 348,
+"pages": 7
+},
+{
+"w": "dubai|2014-01-08|2014-01-08|",
+"total": 431,
+"pages": 9
+},
+{
+"w": "dubai|2014-01-09|2014-01-09|",
+"total": 371,
+"pages": 8
+},
+{
+"w": "dubai|2014-01-15|2014-01-15|",
+"total": 462,
+"pages": 10
+},
+{
+"w": "dubai|2014-01-14|2014-01-14|",
+"total": 456,
+"pages": 10
+},
+{
+"w": "dubai|2014-01-20|2014-01-20|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2014-01-21|2014-01-21|",
+"total": 445,
+"pages": 9
+},
+{
+"w": "dubai|2014-01-12|2014-01-12|",
+"total": 144,
+"pages": 3
+},
+{
+"w": "dubai|2014-01-22|2014-01-22|",
+"total": 477,
+"pages": 10
+},
+{
+"w": "dubai|2014-01-13|2014-01-13|",
+"total": 406,
+"pages": 9
+},
+{
+"w": "dubai|2014-01-23|2014-01-23|",
+"total": 330,
+"pages": 7
+},
+{
+"w": "dubai|2014-01-18|2014-01-18|",
+"total": 156,
+"pages": 4
+},
+{
+"w": "dubai|2014-01-19|2014-01-19|",
+"total": 471,
+"pages": 10
+},
+{
+"w": "dubai|2014-03-10|2014-03-10|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "dubai|2014-03-06|2014-03-07|",
+"total": 324,
+"pages": 7
+},
+{
+"w": "dubai|2014-03-08|2014-03-09|",
+"total": 494,
+"pages": 10
+},
+{
+"w": "dubai|2014-02-14|2014-02-15|",
+"total": 131,
+"pages": 3
+},
+{
+"w": "dubai|2014-02-28|2014-03-01|",
+"total": 104,
+"pages": 3
+},
+{
+"w": "dubai|2014-03-04|2014-03-04|",
+"total": 370,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-22|2014-02-22|",
+"total": 46,
+"pages": 1
+},
+{
+"w": "dubai|2014-02-20|2014-02-21|",
+"total": 264,
+"pages": 6
+},
+{
+"w": "dubai|2014-03-05|2014-03-05|",
+"total": 396,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-09|2014-02-09|",
+"total": 409,
+"pages": 9
+},
+{
+"w": "dubai|2014-02-08|2014-02-08|",
+"total": 95,
+"pages": 2
+},
+{
+"w": "dubai|2014-02-12|2014-02-12|",
+"total": 363,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-10|2014-02-10|",
+"total": 432,
+"pages": 9
+},
+{
+"w": "dubai|2014-02-11|2014-02-11|",
+"total": 439,
+"pages": 9
+},
+{
+"w": "dubai|2014-02-13|2014-02-13|",
+"total": 345,
+"pages": 7
+},
+{
+"w": "dubai|2014-02-18|2014-02-18|",
+"total": 379,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-19|2014-02-19|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2014-02-16|2014-02-16|",
+"total": 410,
+"pages": 9
+},
+{
+"w": "dubai|2014-02-17|2014-02-17|",
+"total": 445,
+"pages": 9
+},
+{
+"w": "dubai|2014-02-26|2014-02-26|",
+"total": 314,
+"pages": 7
+},
+{
+"w": "dubai|2014-03-02|2014-03-02|",
+"total": 348,
+"pages": 7
+},
+{
+"w": "dubai|2014-03-03|2014-03-03|",
+"total": 369,
+"pages": 8
+},
+{
+"w": "dubai|2014-02-27|2014-02-27|",
+"total": 296,
+"pages": 6
+},
+{
+"w": "dubai|2014-02-24|2014-02-24|",
+"total": 455,
+"pages": 10
+},
+{
+"w": "dubai|2014-02-25|2014-02-25|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2014-02-23|2014-02-23|",
+"total": 458,
+"pages": 10
+},
+{
+"w": "dubai|2014-03-27|2014-03-28|",
+"total": 235,
+"pages": 5
+},
+{
+"w": "dubai|2014-03-29|2014-03-30|",
+"total": 422,
+"pages": 9
+},
+{
+"w": "dubai|2014-04-04|2014-04-05|",
+"total": 82,
+"pages": 2
+},
+{
+"w": "dubai|2014-04-10|2014-04-10|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2014-03-21|2014-03-22|",
+"total": 115,
+"pages": 3
+},
+{
+"w": "dubai|2014-03-13|2014-03-14|",
+"total": 307,
+"pages": 7
+},
+{
+"w": "dubai|2014-04-07|2014-04-07|",
+"total": 360,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-06|2014-04-06|",
+"total": 391,
+"pages": 8
+},
+{
+"w": "dubai|2014-03-31|2014-03-31|",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai|2014-04-01|2014-04-01|",
+"total": 381,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-08|2014-04-08|",
+"total": 398,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-02|2014-04-02|",
+"total": 359,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-03|2014-04-03|",
+"total": 272,
+"pages": 6
+},
+{
+"w": "dubai|2014-04-09|2014-04-09|",
+"total": 342,
+"pages": 7
+},
+{
+"w": "dubai|2014-03-19|2014-03-19|",
+"total": 346,
+"pages": 7
+},
+{
+"w": "dubai|2014-03-20|2014-03-20|",
+"total": 248,
+"pages": 5
+},
+{
+"w": "dubai|2014-03-23|2014-03-23|",
+"total": 356,
+"pages": 8
+},
+{
+"w": "dubai|2014-03-25|2014-03-25|",
+"total": 330,
+"pages": 7
+},
+{
+"w": "dubai|2014-03-26|2014-03-26|",
+"total": 270,
+"pages": 6
+},
+{
+"w": "dubai|2014-03-24|2014-03-24|",
+"total": 405,
+"pages": 9
+},
+{
+"w": "dubai|2014-03-17|2014-03-17|",
+"total": 383,
+"pages": 8
+},
+{
+"w": "dubai|2014-03-18|2014-03-18|",
+"total": 379,
+"pages": 8
+},
+{
+"w": "dubai|2014-03-11|2014-03-11|",
+"total": 442,
+"pages": 9
+},
+{
+"w": "dubai|2014-03-12|2014-03-12|",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai|2014-03-16|2014-03-16|",
+"total": 376,
+"pages": 8
+},
+{
+"w": "dubai|2014-03-15|2014-03-15|",
+"total": 128,
+"pages": 3
+},
+{
+"w": "dubai|2014-05-01|2014-05-02|",
+"total": 296,
+"pages": 6
+},
+{
+"w": "dubai|2014-04-11|2014-04-12|",
+"total": 97,
+"pages": 2
+},
+{
+"w": "dubai|2014-05-09|2014-05-10|",
+"total": 95,
+"pages": 2
+},
+{
+"w": "dubai|2014-05-11|2014-05-11|",
+"total": 445,
+"pages": 9
+},
+{
+"w": "dubai|2014-04-19|2014-04-20|",
+"total": 440,
+"pages": 9
+},
+{
+"w": "dubai|2014-04-17|2014-04-18|",
+"total": 380,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-07|2014-05-07|",
+"total": 427,
+"pages": 9
+},
+{
+"w": "dubai|2014-04-25|2014-04-26|",
+"total": 95,
+"pages": 2
+},
+{
+"w": "dubai|2014-05-08|2014-05-08|",
+"total": 367,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-05|2014-05-05|",
+"total": 360,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-06|2014-05-06|",
+"total": 440,
+"pages": 9
+},
+{
+"w": "dubai|2014-05-03|2014-05-03|",
+"total": 78,
+"pages": 2
+},
+{
+"w": "dubai|2014-04-27|2014-04-27|",
+"total": 329,
+"pages": 7
+},
+{
+"w": "dubai|2014-04-28|2014-04-28|",
+"total": 360,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-04|2014-05-04|",
+"total": 429,
+"pages": 9
+},
+{
+"w": "dubai|2014-04-29|2014-04-29|",
+"total": 383,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-30|2014-04-30|",
+"total": 328,
+"pages": 7
+},
+{
+"w": "dubai|2014-04-13|2014-04-13|",
+"total": 358,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-14|2014-04-14|",
+"total": 372,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-15|2014-04-15|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2014-04-16|2014-04-16|",
+"total": 339,
+"pages": 7
+},
+{
+"w": "dubai|2014-04-21|2014-04-21|",
+"total": 371,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-22|2014-04-22|",
+"total": 324,
+"pages": 7
+},
+{
+"w": "dubai|2014-04-23|2014-04-23|",
+"total": 381,
+"pages": 8
+},
+{
+"w": "dubai|2014-04-24|2014-04-24|",
+"total": 290,
+"pages": 6
+},
+{
+"w": "dubai|2014-05-16|2014-05-17|",
+"total": 114,
+"pages": 3
+},
+{
+"w": "dubai|2014-05-12|2014-05-12|",
+"total": 524,
+"split": "location",
+"children_sum": 524
+},
+{
+"w": "dubai|2014-05-30|2014-05-31|",
+"total": 104,
+"pages": 3
+},
+{
+"w": "dubai|2014-05-22|2014-05-23|",
+"total": 328,
+"pages": 7
+},
+{
+"w": "dubai|2014-05-24|2014-05-25|",
+"total": 84,
+"pages": 2
+},
+{
+"w": "dubai|2014-06-05|2014-06-06|",
+"total": 282,
+"pages": 6
+},
+{
+"w": "dubai|2014-06-11|2014-06-11|",
+"total": 369,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-18|2014-05-18|",
+"total": 375,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-19|2014-05-19|",
+"total": 424,
+"pages": 9
+},
+{
+"w": "dubai|2014-05-14|2014-05-14|",
+"total": 390,
+"pages": 8
+},
+{
+"w": "international-city|2014-05-12|2014-05-12|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2014-05-12|2014-05-12|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "business-bay|2014-05-12|2014-05-12|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-quoz|2014-05-12|2014-05-12|",
+"total": 36,
+"pages": 1
+},
+{
+"w": "world-trade-center|2014-05-12|2014-05-12|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-qusais|2014-05-12|2014-05-12|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2014-05-12|2014-05-12|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-nahda|2014-05-12|2014-05-12|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-twar|2014-05-12|2014-05-12|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2014-05-12|2014-05-12|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "umm-ramool|2014-05-12|2014-05-12|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah|2014-05-12|2014-05-12|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-barsha|2014-05-12|2014-05-12|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2014-05-12|2014-05-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2014-05-12|2014-05-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2014-05-12|2014-05-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-badaa|2014-05-12|2014-05-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2014-05-12|2014-05-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2014-05-12|2014-05-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2014-05-12|2014-05-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2014-05-12|2014-05-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2014-05-12|2014-05-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2014-05-12|2014-05-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2014-05-12|2014-05-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-mizhar|2014-05-12|2014-05-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2014-05-12|2014-05-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2014-05-12|2014-05-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2014-05-12|2014-05-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2014-05-12|2014-05-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2014-05-12|2014-05-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2014-05-15|2014-05-15|",
+"total": 353,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-13|2014-05-13|",
+"total": 392,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-20|2014-05-20|",
+"total": 397,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-21|2014-05-21|",
+"total": 385,
+"pages": 8
+},
+{
+"w": "dubai|2014-05-28|2014-05-28|",
+"total": 427,
+"pages": 9
+},
+{
+"w": "dubai|2014-05-29|2014-05-29|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2014-05-27|2014-05-27|",
+"total": 413,
+"pages": 9
+},
+{
+"w": "dubai|2014-05-26|2014-05-26|",
+"total": 381,
+"pages": 8
+},
+{
+"w": "dubai|2014-06-01|2014-06-01|",
+"total": 357,
+"pages": 8
+},
+{
+"w": "dubai|2014-06-04|2014-06-04|",
+"total": 432,
+"pages": 9
+},
+{
+"w": "dubai|2014-06-03|2014-06-03|",
+"total": 412,
+"pages": 9
+},
+{
+"w": "dubai|2014-06-02|2014-06-02|",
+"total": 333,
+"pages": 7
+},
+{
+"w": "dubai|2014-06-07|2014-06-07|",
+"total": 113,
+"pages": 3
+},
+{
+"w": "dubai|2014-06-08|2014-06-08|",
+"total": 405,
+"pages": 9
+},
+{
+"w": "dubai|2014-06-09|2014-06-09|",
+"total": 407,
+"pages": 9
+},
+{
+"w": "dubai|2014-06-10|2014-06-10|",
+"total": 380,
+"pages": 8
+},
+{
+"w": "jebel-ali|2014-05-12|2014-05-12|",
+"total": 128,
+"pages": 3
+},
+{
+"w": "bur-dubai|2014-05-12|2014-05-12|",
+"total": 51,
+"pages": 2
+},
+{
+"w": "deira|2014-05-12|2014-05-12|",
+"total": 164,
+"pages": 4
+},
+{
+"w": "dubai|2014-07-10|2014-07-12|",
+"total": 387,
+"pages": 8
+},
+{
+"w": "dubai|2014-06-12|2014-06-13|",
+"total": 344,
+"pages": 7
+},
+{
+"w": "dubai|2014-06-20|2014-06-21|",
+"total": 92,
+"pages": 2
+},
+{
+"w": "dubai|2014-06-26|2014-06-27|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2014-06-28|2014-06-29|",
+"total": 373,
+"pages": 8
+},
+{
+"w": "dubai|2014-07-04|2014-07-05|",
+"total": 69,
+"pages": 2
+},
+{
+"w": "dubai|2014-06-14|2014-06-14|",
+"total": 102,
+"pages": 3
+},
+{
+"w": "dubai|2014-06-15|2014-06-15|",
+"total": 435,
+"pages": 9
+},
+{
+"w": "dubai|2014-06-22|2014-06-22|",
+"total": 358,
+"pages": 8
+},
+{
+"w": "dubai|2014-06-24|2014-06-24|",
+"total": 456,
+"pages": 10
+},
+{
+"w": "dubai|2014-06-23|2014-06-23|",
+"total": 394,
+"pages": 8
+},
+{
+"w": "dubai|2014-06-25|2014-06-25|",
+"total": 417,
+"pages": 9
+},
+{
+"w": "dubai|2014-06-18|2014-06-18|",
+"total": 402,
+"pages": 9
+},
+{
+"w": "dubai|2014-06-19|2014-06-19|",
+"total": 321,
+"pages": 7
+},
+{
+"w": "dubai|2014-06-30|2014-06-30|",
+"total": 332,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-01|2014-07-01|",
+"total": 306,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-03|2014-07-03|",
+"total": 326,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-02|2014-07-02|",
+"total": 308,
+"pages": 7
+},
+{
+"w": "dubai|2014-06-16|2014-06-16|",
+"total": 366,
+"pages": 8
+},
+{
+"w": "dubai|2014-06-17|2014-06-17|",
+"total": 403,
+"pages": 9
+},
+{
+"w": "dubai|2014-07-09|2014-07-09|",
+"total": 328,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-08|2014-07-08|",
+"total": 354,
+"pages": 8
+},
+{
+"w": "dubai|2014-07-07|2014-07-07|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2014-07-06|2014-07-06|",
+"total": 326,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-29|2014-08-01|",
+"total": 121,
+"pages": 3
+},
+{
+"w": "dubai|2014-08-08|2014-08-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2014-08-02|2014-08-03|",
+"total": 491,
+"pages": 10
+},
+{
+"w": "dubai|2014-07-25|2014-07-28|",
+"total": 134,
+"pages": 3
+},
+{
+"w": "dubai|2014-08-12|2014-08-12|",
+"total": 355,
+"pages": 8
+},
+{
+"w": "dubai|2014-07-17|2014-07-18|",
+"total": 278,
+"pages": 6
+},
+{
+"w": "dubai|2014-07-19|2014-07-20|",
+"total": 455,
+"pages": 10
+},
+{
+"w": "dubai|2014-08-04|2014-08-04|",
+"total": 397,
+"pages": 8
+},
+{
+"w": "dubai|2014-08-05|2014-08-05|",
+"total": 379,
+"pages": 8
+},
+{
+"w": "dubai|2014-08-06|2014-08-06|",
+"total": 349,
+"pages": 7
+},
+{
+"w": "dubai|2014-08-07|2014-08-07|",
+"total": 258,
+"pages": 6
+},
+{
+"w": "dubai|2014-08-10|2014-08-10|",
+"total": 458,
+"pages": 10
+},
+{
+"w": "dubai|2014-07-15|2014-07-15|",
+"total": 405,
+"pages": 9
+},
+{
+"w": "dubai|2014-08-11|2014-08-11|",
+"total": 384,
+"pages": 8
+},
+{
+"w": "dubai|2014-07-16|2014-07-16|",
+"total": 329,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-14|2014-07-14|",
+"total": 296,
+"pages": 6
+},
+{
+"w": "dubai|2014-07-13|2014-07-13|",
+"total": 347,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-21|2014-07-21|",
+"total": 333,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-22|2014-07-22|",
+"total": 305,
+"pages": 7
+},
+{
+"w": "dubai|2014-07-24|2014-07-24|",
+"total": 225,
+"pages": 5
+},
+{
+"w": "dubai|2014-07-23|2014-07-23|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2014-09-12|2014-09-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2014-08-15|2014-08-16|",
+"total": 70,
+"pages": 2
+},
+{
+"w": "dubai|2014-09-04|2014-09-05|",
+"total": 282,
+"pages": 6
+},
+{
+"w": "dubai|2014-08-21|2014-08-22|",
+"total": 255,
+"pages": 6
+},
+{
+"w": "dubai|2014-08-23|2014-08-24|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2014-08-29|2014-08-30|",
+"total": 87,
+"pages": 2
+},
+{
+"w": "dubai|2014-09-06|2014-09-07|",
+"total": 430,
+"pages": 9
+},
+{
+"w": "dubai|2014-08-13|2014-08-13|",
+"total": 351,
+"pages": 8
+},
+{
+"w": "dubai|2014-08-14|2014-08-14|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2014-09-03|2014-09-03|",
+"total": 358,
+"pages": 8
+},
+{
+"w": "dubai|2014-09-02|2014-09-02|",
+"total": 342,
+"pages": 7
+},
+{
+"w": "dubai|2014-08-19|2014-08-19|",
+"total": 368,
+"pages": 8
+},
+{
+"w": "dubai|2014-08-17|2014-08-17|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2014-08-20|2014-08-20|",
+"total": 319,
+"pages": 7
+},
+{
+"w": "dubai|2014-08-18|2014-08-18|",
+"total": 347,
+"pages": 7
+},
+{
+"w": "dubai|2014-09-08|2014-09-08|",
+"total": 266,
+"pages": 6
+},
+{
+"w": "dubai|2014-09-09|2014-09-09|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2014-09-01|2014-09-01|",
+"total": 319,
+"pages": 7
+},
+{
+"w": "dubai|2014-09-11|2014-09-11|",
+"total": 291,
+"pages": 6
+},
+{
+"w": "dubai|2014-08-31|2014-08-31|",
+"total": 309,
+"pages": 7
+},
+{
+"w": "dubai|2014-09-10|2014-09-10|",
+"total": 357,
+"pages": 8
+},
+{
+"w": "dubai|2014-08-26|2014-08-26|",
+"total": 310,
+"pages": 7
+},
+{
+"w": "dubai|2014-08-25|2014-08-25|",
+"total": 358,
+"pages": 8
+},
+{
+"w": "dubai|2014-08-27|2014-08-27|",
+"total": 342,
+"pages": 7
+},
+{
+"w": "dubai|2014-08-28|2014-08-28|",
+"total": 256,
+"pages": 6
+},
+{
+"w": "dubai|2014-10-03|2014-10-06|",
+"total": 68,
+"pages": 2
+},
+{
+"w": "dubai|2014-09-13|2014-09-14|",
+"total": 497,
+"pages": 10
+},
+{
+"w": "dubai|2014-10-13|2014-10-13|",
+"total": 416,
+"pages": 9
+},
+{
+"w": "dubai|2014-10-09|2014-10-10|",
+"total": 252,
+"pages": 6
+},
+{
+"w": "dubai|2014-09-25|2014-09-26|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2014-09-27|2014-09-28|",
+"total": 458,
+"pages": 10
+},
+{
+"w": "dubai|2014-09-29|2014-09-29|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "dubai|2014-09-19|2014-09-20|",
+"total": 92,
+"pages": 2
+},
+{
+"w": "dubai|2014-09-30|2014-09-30|",
+"total": 360,
+"pages": 8
+},
+{
+"w": "dubai|2014-10-01|2014-10-01|",
+"total": 309,
+"pages": 7
+},
+{
+"w": "dubai|2014-10-11|2014-10-11|",
+"total": 89,
+"pages": 2
+},
+{
+"w": "dubai|2014-10-02|2014-10-02|",
+"total": 281,
+"pages": 6
+},
+{
+"w": "dubai|2014-10-12|2014-10-12|",
+"total": 442,
+"pages": 9
+},
+{
+"w": "dubai|2014-09-16|2014-09-16|",
+"total": 390,
+"pages": 8
+},
+{
+"w": "dubai|2014-09-15|2014-09-15|",
+"total": 416,
+"pages": 9
+},
+{
+"w": "dubai|2014-10-07|2014-10-07|",
+"total": 281,
+"pages": 6
+},
+{
+"w": "dubai|2014-09-21|2014-09-21|",
+"total": 379,
+"pages": 8
+},
+{
+"w": "dubai|2014-10-08|2014-10-08|",
+"total": 311,
+"pages": 7
+},
+{
+"w": "dubai|2014-09-22|2014-09-22|",
+"total": 351,
+"pages": 8
+},
+{
+"w": "dubai|2014-09-23|2014-09-23|",
+"total": 372,
+"pages": 8
+},
+{
+"w": "dubai|2014-09-24|2014-09-24|",
+"total": 363,
+"pages": 8
+},
+{
+"w": "dubai|2014-09-17|2014-09-17|",
+"total": 295,
+"pages": 6
+},
+{
+"w": "dubai|2014-09-18|2014-09-18|",
+"total": 312,
+"pages": 7
+},
+{
+"w": "dubai|2014-10-24|2014-10-25|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai|2014-10-16|2014-10-17|",
+"total": 369,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-01|2014-11-02|",
+"total": 487,
+"pages": 10
+},
+{
+"w": "dubai|2014-10-30|2014-10-31|",
+"total": 335,
+"pages": 7
+},
+{
+"w": "dubai|2014-10-14|2014-10-14|",
+"total": 448,
+"pages": 9
+},
+{
+"w": "dubai|2014-10-15|2014-10-15|",
+"total": 353,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-13|2014-11-13|",
+"total": 321,
+"pages": 7
+},
+{
+"w": "dubai|2014-11-07|2014-11-08|",
+"total": 114,
+"pages": 3
+},
+{
+"w": "dubai|2014-10-18|2014-10-18|",
+"total": 81,
+"pages": 2
+},
+{
+"w": "dubai|2014-10-19|2014-10-19|",
+"total": 424,
+"pages": 9
+},
+{
+"w": "dubai|2014-10-22|2014-10-22|",
+"total": 442,
+"pages": 9
+},
+{
+"w": "dubai|2014-10-23|2014-10-23|",
+"total": 323,
+"pages": 7
+},
+{
+"w": "dubai|2014-10-26|2014-10-26|",
+"total": 426,
+"pages": 9
+},
+{
+"w": "dubai|2014-10-20|2014-10-20|",
+"total": 365,
+"pages": 8
+},
+{
+"w": "dubai|2014-10-27|2014-10-27|",
+"total": 405,
+"pages": 9
+},
+{
+"w": "dubai|2014-10-21|2014-10-21|",
+"total": 397,
+"pages": 8
+},
+{
+"w": "dubai|2014-10-28|2014-10-28|",
+"total": 375,
+"pages": 8
+},
+{
+"w": "dubai|2014-10-29|2014-10-29|",
+"total": 390,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-04|2014-11-04|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-03|2014-11-03|",
+"total": 395,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-05|2014-11-05|",
+"total": 416,
+"pages": 9
+},
+{
+"w": "dubai|2014-11-06|2014-11-06|",
+"total": 369,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-11|2014-11-11|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-12|2014-11-12|",
+"total": 421,
+"pages": 9
+},
+{
+"w": "dubai|2014-11-09|2014-11-09|",
+"total": 373,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-10|2014-11-10|",
+"total": 397,
+"pages": 8
+},
+{
+"w": "dubai|2014-12-12|2014-12-13|",
+"total": 150,
+"pages": 3
+},
+{
+"w": "dubai|2014-12-02|2014-12-03|",
+"total": 133,
+"pages": 3
+},
+{
+"w": "dubai|2014-12-14|2014-12-14|",
+"total": 445,
+"pages": 9
+},
+{
+"w": "dubai|2014-11-14|2014-11-15|",
+"total": 103,
+"pages": 3
+},
+{
+"w": "dubai|2014-11-20|2014-11-21|",
+"total": 296,
+"pages": 6
+},
+{
+"w": "dubai|2014-11-22|2014-11-23|",
+"total": 463,
+"pages": 10
+},
+{
+"w": "dubai|2014-11-28|2014-11-29|",
+"total": 93,
+"pages": 2
+},
+{
+"w": "dubai|2014-12-10|2014-12-10|",
+"total": 465,
+"pages": 10
+},
+{
+"w": "dubai|2014-12-11|2014-12-11|",
+"total": 442,
+"pages": 9
+},
+{
+"w": "dubai|2014-11-30|2014-11-30|",
+"total": 399,
+"pages": 8
+},
+{
+"w": "dubai|2014-12-08|2014-12-08|",
+"total": 441,
+"pages": 9
+},
+{
+"w": "dubai|2014-12-09|2014-12-09|",
+"total": 427,
+"pages": 9
+},
+{
+"w": "dubai|2014-11-16|2014-11-16|",
+"total": 362,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-18|2014-11-18|",
+"total": 384,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-19|2014-11-19|",
+"total": 402,
+"pages": 9
+},
+{
+"w": "dubai|2014-12-06|2014-12-06|",
+"total": 126,
+"pages": 3
+},
+{
+"w": "dubai|2014-12-07|2014-12-07|",
+"total": 385,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-24|2014-11-24|",
+"total": 352,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-26|2014-11-26|",
+"total": 400,
+"pages": 8
+},
+{
+"w": "dubai|2014-11-27|2014-11-27|",
+"total": 281,
+"pages": 6
+},
+{
+"w": "dubai|2014-11-25|2014-11-25|",
+"total": 408,
+"pages": 9
+},
+{
+"w": "dubai|2014-12-04|2014-12-05|",
+"total": 114,
+"pages": 3
+},
+{
+"w": "dubai|2014-12-01|2014-12-01|",
+"total": 299,
+"pages": 6
+},
+{
+"w": "dubai|2014-11-17|2014-11-17|",
+"total": 402,
+"pages": 9
+},
+{
+"w": "dubai|2014-12-31|2015-01-03|",
+"total": 458,
+"pages": 10
+},
+{
+"w": "dubai|2015-01-14|2015-01-14|",
+"total": 566,
+"split": "location",
+"children_sum": 566
+},
+{
+"w": "dubai|2014-12-16|2014-12-16|",
+"total": 523,
+"split": "location",
+"children_sum": 523
+},
+{
+"w": "dubai|2014-12-17|2014-12-17|",
+"total": 510,
+"split": "location",
+"children_sum": 510
+},
+{
+"w": "dubai|2014-12-19|2014-12-20|",
+"total": 151,
+"pages": 4
+},
+{
+"w": "dubai|2014-12-25|2014-12-26|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2014-12-22|2014-12-22|",
+"total": 517,
+"split": "location",
+"children_sum": 517
+},
+{
+"w": "dubai|2015-01-05|2015-01-05|",
+"total": 544,
+"split": "location",
+"children_sum": 544
+},
+{
+"w": "dubai|2015-01-06|2015-01-06|",
+"total": 570,
+"split": "location",
+"children_sum": 570
+},
+{
+"w": "dubai|2015-01-07|2015-01-07|",
+"total": 599,
+"split": "location",
+"children_sum": 599
+},
+{
+"w": "al-quoz|2015-01-14|2015-01-14|",
+"total": 35,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-14|2015-01-14|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-14|2015-01-14|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-14|2015-01-14|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-14|2015-01-14|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-14|2015-01-14|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-14|2015-01-14|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-14|2015-01-14|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-14|2015-01-14|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-14|2015-01-14|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-14|2015-01-14|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-14|2015-01-14|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-14|2015-01-14|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-14|2015-01-14|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-14|2015-01-14|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-14|2015-01-14|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-14|2015-01-14|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-14|2015-01-14|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-14|2015-01-14|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-14|2015-01-14|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-14|2015-01-14|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-14|2015-01-14|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-14|2015-01-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-01-14|2015-01-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-14|2015-01-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2015-01-14|2015-01-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-14|2015-01-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-14|2015-01-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-01-14|2015-01-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-14|2015-01-14|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-14|2015-01-14|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2015-01-14|2015-01-14|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-01-14|2015-01-14|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-01-14|2015-01-14|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-01-14|2015-01-14|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-01-14|2015-01-14|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2015-01-14|2015-01-14|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-13|2015-01-13|",
+"total": 586,
+"split": "location",
+"children_sum": 586
+},
+{
+"w": "dubai|2015-01-12|2015-01-12|",
+"total": 599,
+"split": "location",
+"children_sum": 599
+},
+{
+"w": "dubai|2014-12-15|2014-12-15|",
+"total": 478,
+"pages": 10
+},
+{
+"w": "bur-dubai|2014-12-16|2014-12-16|",
+"total": 49,
+"pages": 1
+},
+{
+"w": "al-quoz|2014-12-16|2014-12-16|",
+"total": 29,
+"pages": 1
+},
+{
+"w": "al-barsha|2014-12-16|2014-12-16|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "business-bay|2014-12-16|2014-12-16|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2014-12-16|2014-12-16|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "international-city|2014-12-16|2014-12-16|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-qusais|2014-12-16|2014-12-16|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-nahda|2014-12-16|2014-12-16|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2014-12-16|2014-12-16|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah|2014-12-16|2014-12-16|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "world-trade-center|2014-12-16|2014-12-16|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-badaa|2014-12-16|2014-12-16|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2014-12-16|2014-12-16|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-garhoud|2014-12-16|2014-12-16|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-twar|2014-12-16|2014-12-16|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "umm-ramool|2014-12-16|2014-12-16|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-satwa|2014-12-16|2014-12-16|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2014-12-16|2014-12-16|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jebel-ali|2014-12-16|2014-12-16|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2014-12-16|2014-12-16|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2014-12-16|2014-12-16|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2014-12-16|2014-12-16|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "arjan|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2014-12-16|2014-12-16|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "motor-city|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2014-12-16|2014-12-16|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-wasl|2014-12-16|2014-12-16|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2014-12-16|2014-12-16|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-manara|2014-12-16|2014-12-16|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2014-12-16|2014-12-16|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2014-12-16|2014-12-16|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2014-12-16|2014-12-16|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2014-12-17|2014-12-17|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "zabeel|2014-12-16|2014-12-16|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-qusais|2014-12-17|2014-12-17|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "business-bay|2014-12-17|2014-12-17|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2014-12-17|2014-12-17|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "world-trade-center|2014-12-17|2014-12-17|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2014-12-17|2014-12-17|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-barsha|2014-12-17|2014-12-17|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-garhoud|2014-12-17|2014-12-17|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "international-city|2014-12-17|2014-12-17|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-satwa|2014-12-17|2014-12-17|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-twar|2014-12-17|2014-12-17|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-badaa|2014-12-17|2014-12-17|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-nahda|2014-12-17|2014-12-17|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "umm-ramool|2014-12-17|2014-12-17|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jebel-ali|2014-12-17|2014-12-17|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-wasl|2014-12-17|2014-12-17|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2014-12-17|2014-12-17|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2014-12-17|2014-12-17|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2014-12-17|2014-12-17|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2014-12-17|2014-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2014-12-17|2014-12-17|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2014-12-17|2014-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2014-12-17|2014-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah|2014-12-17|2014-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "motor-city|2014-12-17|2014-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2014-12-17|2014-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-aweer|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "oud-al-muteena|2014-12-17|2014-12-17|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-08|2015-01-09|",
+"total": 482,
+"pages": 10
+},
+{
+"w": "dubai|2014-12-18|2014-12-18|",
+"total": 423,
+"pages": 9
+},
+{
+"w": "dubai|2015-01-11|2015-01-11|",
+"total": 601,
+"split": "location",
+"children_sum": 601
+},
+{
+"w": "dubai|2014-12-23|2014-12-23|",
+"total": 454,
+"pages": 10
+},
+{
+"w": "dubai|2014-12-21|2014-12-21|",
+"total": 498,
+"pages": 10
+},
+{
+"w": "dubai|2014-12-24|2014-12-24|",
+"total": 457,
+"pages": 10
+},
+{
+"w": "bur-dubai|2014-12-22|2014-12-22|",
+"total": 48,
+"pages": 1
+},
+{
+"w": "al-quoz|2014-12-22|2014-12-22|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-qusais|2014-12-22|2014-12-22|",
+"total": 25,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2014-12-22|2014-12-22|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2014-12-22|2014-12-22|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-satwa|2014-12-22|2014-12-22|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "international-city|2014-12-22|2014-12-22|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "world-trade-center|2014-12-22|2014-12-22|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-barsha|2014-12-22|2014-12-22|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-nahda|2014-12-22|2014-12-22|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-badaa|2014-12-22|2014-12-22|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "business-bay|2014-12-22|2014-12-22|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-wasl|2014-12-22|2014-12-22|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-garhoud|2014-12-22|2014-12-22|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2014-12-22|2014-12-22|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah|2014-12-22|2014-12-22|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-twar|2014-12-22|2014-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2014-12-22|2014-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2014-12-22|2014-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2014-12-22|2014-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-marina|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-ramool|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2014-12-22|2014-12-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2014-12-22|2014-12-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arabian-ranches|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2014-12-22|2014-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2014-12-27|2014-12-27|",
+"total": 151,
+"pages": 4
+},
+{
+"w": "dubai|2014-12-29|2014-12-29|",
+"total": 467,
+"pages": 10
+},
+{
+"w": "dubai|2014-12-28|2014-12-28|",
+"total": 480,
+"pages": 10
+},
+{
+"w": "al-qusais|2015-01-05|2015-01-05|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-01-05|2015-01-05|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-05|2015-01-05|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-05|2015-01-05|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-05|2015-01-05|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-05|2015-01-05|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-05|2015-01-05|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-05|2015-01-05|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-05|2015-01-05|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-05|2015-01-05|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-05|2015-01-05|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-05|2015-01-05|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-05|2015-01-05|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-05|2015-01-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-05|2015-01-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-05|2015-01-05|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-05|2015-01-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-05|2015-01-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-05|2015-01-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-05|2015-01-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-05|2015-01-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-05|2015-01-05|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-01-05|2015-01-05|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-manara|2015-01-05|2015-01-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2015-01-05|2015-01-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-01-05|2015-01-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-01-05|2015-01-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2015-01-05|2015-01-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2015-01-05|2015-01-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "majan|2015-01-05|2015-01-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-05|2015-01-05|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2014-12-30|2014-12-30|",
+"total": 493,
+"pages": 10
+},
+{
+"w": "dubai|2015-01-04|2015-01-04|",
+"total": 450,
+"pages": 9
+},
+{
+"w": "al-qusais|2015-01-06|2015-01-06|",
+"total": 25,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-01-06|2015-01-06|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-06|2015-01-06|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-06|2015-01-06|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-06|2015-01-06|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-06|2015-01-06|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-06|2015-01-06|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-06|2015-01-06|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-06|2015-01-06|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-06|2015-01-06|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-06|2015-01-06|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-06|2015-01-06|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-06|2015-01-06|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-06|2015-01-06|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-06|2015-01-06|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-06|2015-01-06|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-06|2015-01-06|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-06|2015-01-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-06|2015-01-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-06|2015-01-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2015-01-06|2015-01-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-06|2015-01-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-06|2015-01-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2015-01-06|2015-01-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-06|2015-01-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-manara|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arabian-ranches|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "emirates-golf-club|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "hatta|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-01-07|2015-01-07|",
+"total": 29,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-06|2015-01-06|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-07|2015-01-07|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-07|2015-01-07|",
+"total": 25,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-07|2015-01-07|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-07|2015-01-07|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-07|2015-01-07|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-07|2015-01-07|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-07|2015-01-07|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-07|2015-01-07|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-07|2015-01-07|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-07|2015-01-07|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-01-07|2015-01-07|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-07|2015-01-07|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-07|2015-01-07|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-07|2015-01-07|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-07|2015-01-07|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-07|2015-01-07|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-07|2015-01-07|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-safa|2015-01-07|2015-01-07|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-07|2015-01-07|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-01-07|2015-01-07|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-07|2015-01-07|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-01-07|2015-01-07|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "hatta|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2015-01-07|2015-01-07|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "deira|2015-01-14|2015-01-14|",
+"total": 240,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-01-14|2015-01-14|",
+"total": 75,
+"pages": 2
+},
+{
+"w": "al-quoz|2015-01-13|2015-01-13|",
+"total": 31,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-13|2015-01-13|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-13|2015-01-13|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-13|2015-01-13|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-13|2015-01-13|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-13|2015-01-13|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-13|2015-01-13|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-13|2015-01-13|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-13|2015-01-13|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-13|2015-01-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-13|2015-01-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-13|2015-01-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-01-13|2015-01-13|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-13|2015-01-13|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-13|2015-01-13|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-13|2015-01-13|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-13|2015-01-13|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-01-13|2015-01-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-13|2015-01-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-13|2015-01-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-13|2015-01-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-13|2015-01-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-13|2015-01-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2015-01-13|2015-01-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "arabian-ranches|2015-01-13|2015-01-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-13|2015-01-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "majan|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-13|2015-01-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-01-12|2015-01-12|",
+"total": 32,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-12|2015-01-12|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-12|2015-01-12|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-12|2015-01-12|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-12|2015-01-12|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-12|2015-01-12|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-01-12|2015-01-12|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-12|2015-01-12|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-12|2015-01-12|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-12|2015-01-12|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-12|2015-01-12|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-12|2015-01-12|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-12|2015-01-12|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-12|2015-01-12|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-12|2015-01-12|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-12|2015-01-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-12|2015-01-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-12|2015-01-12|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-12|2015-01-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-12|2015-01-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-12|2015-01-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-12|2015-01-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-12|2015-01-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-12|2015-01-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-12|2015-01-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-12|2015-01-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-12|2015-01-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-12|2015-01-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-12|2015-01-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-01-12|2015-01-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-01-12|2015-01-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-01-12|2015-01-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-12|2015-01-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-01-12|2015-01-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-12|2015-01-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2015-01-12|2015-01-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wadi-al-amardi|2015-01-12|2015-01-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "deira|2014-12-16|2014-12-16|",
+"total": 238,
+"pages": 5
+},
+{
+"w": "deira|2014-12-17|2014-12-17|",
+"total": 227,
+"pages": 5
+},
+{
+"w": "bur-dubai|2014-12-17|2014-12-17|",
+"total": 72,
+"pages": 2
+},
+{
+"w": "dubai|2015-01-10|2015-01-10|",
+"total": 204,
+"pages": 5
+},
+{
+"w": "al-quoz|2015-01-11|2015-01-11|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-11|2015-01-11|",
+"total": 27,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-11|2015-01-11|",
+"total": 21,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-11|2015-01-11|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-11|2015-01-11|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-01-11|2015-01-11|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-11|2015-01-11|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-11|2015-01-11|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-11|2015-01-11|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-11|2015-01-11|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-11|2015-01-11|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-11|2015-01-11|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-11|2015-01-11|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-11|2015-01-11|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-11|2015-01-11|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-11|2015-01-11|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-11|2015-01-11|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-11|2015-01-11|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-11|2015-01-11|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-11|2015-01-11|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-01-11|2015-01-11|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-11|2015-01-11|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-11|2015-01-11|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-11|2015-01-11|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-11|2015-01-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-11|2015-01-11|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-01-11|2015-01-11|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-11|2015-01-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-11|2015-01-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arjan|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "hatta|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2015-01-11|2015-01-11|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "deira|2014-12-22|2014-12-22|",
+"total": 231,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-01-05|2015-01-05|",
+"total": 85,
+"pages": 2
+},
+{
+"w": "deira|2015-01-05|2015-01-05|",
+"total": 276,
+"pages": 6
+},
+{
+"w": "deira|2015-01-06|2015-01-06|",
+"total": 292,
+"pages": 6
+},
+{
+"w": "bur-dubai|2015-01-06|2015-01-06|",
+"total": 91,
+"pages": 2
+},
+{
+"w": "deira|2015-01-07|2015-01-07|",
+"total": 289,
+"pages": 6
+},
+{
+"w": "bur-dubai|2015-01-07|2015-01-07|",
+"total": 98,
+"pages": 2
+},
+{
+"w": "deira|2015-01-13|2015-01-13|",
+"total": 271,
+"pages": 6
+},
+{
+"w": "bur-dubai|2015-01-12|2015-01-12|",
+"total": 79,
+"pages": 2
+},
+{
+"w": "bur-dubai|2015-01-13|2015-01-13|",
+"total": 91,
+"pages": 2
+},
+{
+"w": "deira|2015-01-12|2015-01-12|",
+"total": 277,
+"pages": 6
+},
+{
+"w": "bur-dubai|2015-01-11|2015-01-11|",
+"total": 82,
+"pages": 2
+},
+{
+"w": "deira|2015-01-11|2015-01-11|",
+"total": 272,
+"pages": 6
+},
+{
+"w": "dubai|2015-02-09|2015-02-09|",
+"total": 593,
+"split": "location",
+"children_sum": 593
+},
+{
+"w": "dubai|2015-02-10|2015-02-10|",
+"total": 560,
+"split": "location",
+"children_sum": 560
+},
+{
+"w": "dubai|2015-02-08|2015-02-08|",
+"total": 514,
+"split": "location",
+"children_sum": 514
+},
+{
+"w": "dubai|2015-02-12|2015-02-13|",
+"total": 436,
+"pages": 9
+},
+{
+"w": "dubai|2015-02-14|2015-02-14|",
+"total": 153,
+"pages": 4
+},
+{
+"w": "dubai|2015-01-19|2015-01-19|",
+"total": 516,
+"split": "location",
+"children_sum": 516
+},
+{
+"w": "dubai|2015-01-20|2015-01-20|",
+"total": 564,
+"split": "location",
+"children_sum": 564
+},
+{
+"w": "dubai|2015-01-21|2015-01-21|",
+"total": 574,
+"split": "location",
+"children_sum": 574
+},
+{
+"w": "dubai|2015-01-15|2015-01-16|",
+"total": 459,
+"pages": 10
+},
+{
+"w": "dubai|2015-01-18|2015-01-18|",
+"total": 520,
+"split": "location",
+"children_sum": 520
+},
+{
+"w": "dubai|2015-01-23|2015-01-24|",
+"total": 167,
+"pages": 4
+},
+{
+"w": "dubai|2015-01-27|2015-01-27|",
+"total": 554,
+"split": "location",
+"children_sum": 554
+},
+{
+"w": "dubai|2015-01-28|2015-01-28|",
+"total": 525,
+"split": "location",
+"children_sum": 525
+},
+{
+"w": "dubai|2015-01-29|2015-01-30|",
+"total": 417,
+"pages": 9
+},
+{
+"w": "dubai|2015-01-31|2015-01-31|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-01|2015-02-01|",
+"total": 616,
+"split": "location",
+"children_sum": 616
+},
+{
+"w": "dubai|2015-02-02|2015-02-02|",
+"total": 536,
+"split": "location",
+"children_sum": 536
+},
+{
+"w": "dubai|2015-02-04|2015-02-04|",
+"total": 518,
+"split": "location",
+"children_sum": 518
+},
+{
+"w": "dubai|2015-02-03|2015-02-03|",
+"total": 577,
+"split": "location",
+"children_sum": 577
+},
+{
+"w": "dubai|2015-02-06|2015-02-07|",
+"total": 185,
+"pages": 4
+},
+{
+"w": "al-quoz|2015-02-09|2015-02-09|",
+"total": 42,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-02-09|2015-02-09|",
+"total": 40,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-09|2015-02-09|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-09|2015-02-09|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-09|2015-02-09|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-09|2015-02-09|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-09|2015-02-09|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-09|2015-02-09|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-09|2015-02-09|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-09|2015-02-09|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-09|2015-02-09|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-09|2015-02-09|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-09|2015-02-09|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-09|2015-02-09|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-09|2015-02-09|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-02-09|2015-02-09|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-09|2015-02-09|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-09|2015-02-09|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-02-09|2015-02-09|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-09|2015-02-09|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-09|2015-02-09|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-09|2015-02-09|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-02-09|2015-02-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2015-02-09|2015-02-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-02-09|2015-02-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-02-09|2015-02-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-02-09|2015-02-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2015-02-09|2015-02-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-manara|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arjan|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-09|2015-02-09|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-11|2015-02-11|",
+"total": 484,
+"pages": 10
+},
+{
+"w": "bur-dubai|2015-02-10|2015-02-10|",
+"total": 50,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-02-10|2015-02-10|",
+"total": 41,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-02-10|2015-02-10|",
+"total": 35,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-10|2015-02-10|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-10|2015-02-10|",
+"total": 26,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-10|2015-02-10|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-10|2015-02-10|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-10|2015-02-10|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-10|2015-02-10|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-10|2015-02-10|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-10|2015-02-10|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-10|2015-02-10|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-10|2015-02-10|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-10|2015-02-10|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-02-10|2015-02-10|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-10|2015-02-10|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-02-10|2015-02-10|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-02-10|2015-02-10|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-10|2015-02-10|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-10|2015-02-10|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-manara|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-02-10|2015-02-10|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-10|2015-02-10|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2015-02-10|2015-02-10|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-10|2015-02-10|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-02-10|2015-02-10|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-10|2015-02-10|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2015-02-10|2015-02-10|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-02-10|2015-02-10|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wadi-al-amardi|2015-02-10|2015-02-10|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-02-08|2015-02-08|",
+"total": 39,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-08|2015-02-08|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-08|2015-02-08|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-08|2015-02-08|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-08|2015-02-08|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-08|2015-02-08|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-08|2015-02-08|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-08|2015-02-08|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-08|2015-02-08|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-08|2015-02-08|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-08|2015-02-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-08|2015-02-08|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-08|2015-02-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-08|2015-02-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-08|2015-02-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-02-08|2015-02-08|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-08|2015-02-08|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-08|2015-02-08|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-08|2015-02-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-02-08|2015-02-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-villa|2015-02-08|2015-02-08|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-01-19|2015-01-19|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-19|2015-01-19|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-19|2015-01-19|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-19|2015-01-19|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-19|2015-01-19|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-19|2015-01-19|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-19|2015-01-19|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-19|2015-01-19|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-19|2015-01-19|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-19|2015-01-19|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-19|2015-01-19|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-19|2015-01-19|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-19|2015-01-19|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-19|2015-01-19|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-19|2015-01-19|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-19|2015-01-19|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-19|2015-01-19|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-19|2015-01-19|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-19|2015-01-19|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-19|2015-01-19|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-01-19|2015-01-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-19|2015-01-19|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-01-19|2015-01-19|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-01-19|2015-01-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-19|2015-01-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2015-01-19|2015-01-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-19|2015-01-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-19|2015-01-19|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-19|2015-01-19|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-01-19|2015-01-19|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-19|2015-01-19|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2015-01-19|2015-01-19|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-19|2015-01-19|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-19|2015-01-19|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2015-01-19|2015-01-19|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-01-20|2015-01-20|",
+"total": 39,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-20|2015-01-20|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-20|2015-01-20|",
+"total": 27,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-20|2015-01-20|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-20|2015-01-20|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-20|2015-01-20|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-20|2015-01-20|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-20|2015-01-20|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-20|2015-01-20|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-20|2015-01-20|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-20|2015-01-20|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-20|2015-01-20|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-20|2015-01-20|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-20|2015-01-20|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-20|2015-01-20|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-20|2015-01-20|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-20|2015-01-20|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-20|2015-01-20|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-20|2015-01-20|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-01-20|2015-01-20|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-20|2015-01-20|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-20|2015-01-20|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-20|2015-01-20|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-20|2015-01-20|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "zabeel|2015-01-20|2015-01-20|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-20|2015-01-20|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-20|2015-01-20|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-20|2015-01-20|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2015-01-20|2015-01-20|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-20|2015-01-20|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-20|2015-01-20|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-01-20|2015-01-20|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-22|2015-01-22|",
+"total": 391,
+"pages": 8
+},
+{
+"w": "al-quoz|2015-01-21|2015-01-21|",
+"total": 31,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-21|2015-01-21|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-21|2015-01-21|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-21|2015-01-21|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-21|2015-01-21|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-21|2015-01-21|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-21|2015-01-21|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-21|2015-01-21|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-21|2015-01-21|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-21|2015-01-21|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-21|2015-01-21|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-21|2015-01-21|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-21|2015-01-21|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-21|2015-01-21|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-21|2015-01-21|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-21|2015-01-21|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-21|2015-01-21|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-01-21|2015-01-21|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-21|2015-01-21|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-21|2015-01-21|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-21|2015-01-21|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-21|2015-01-21|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-21|2015-01-21|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-safa|2015-01-21|2015-01-21|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-01-21|2015-01-21|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-lisaili|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "hatta|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-01-21|2015-01-21|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-17|2015-01-17|",
+"total": 215,
+"pages": 5
+},
+{
+"w": "world-trade-center|2015-01-18|2015-01-18|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-18|2015-01-18|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-01-18|2015-01-18|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-01-18|2015-01-18|",
+"total": 37,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-18|2015-01-18|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-18|2015-01-18|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-18|2015-01-18|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-18|2015-01-18|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-18|2015-01-18|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-18|2015-01-18|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-18|2015-01-18|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-18|2015-01-18|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-18|2015-01-18|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-01-18|2015-01-18|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-18|2015-01-18|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-18|2015-01-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-18|2015-01-18|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-18|2015-01-18|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-18|2015-01-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-18|2015-01-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-18|2015-01-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-01-18|2015-01-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-01-18|2015-01-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-01-18|2015-01-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-01-18|2015-01-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "greens|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2015-01-18|2015-01-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-26|2015-01-26|",
+"total": 488,
+"pages": 10
+},
+{
+"w": "al-qusais|2015-01-27|2015-01-27|",
+"total": 35,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-27|2015-01-27|",
+"total": 26,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-27|2015-01-27|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-27|2015-01-27|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-27|2015-01-27|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-27|2015-01-27|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-27|2015-01-27|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-27|2015-01-27|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-27|2015-01-27|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-27|2015-01-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-27|2015-01-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-27|2015-01-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-27|2015-01-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-27|2015-01-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-27|2015-01-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "oud-al-muteena|2015-01-27|2015-01-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-27|2015-01-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-27|2015-01-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-01-27|2015-01-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-27|2015-01-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "motor-city|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-lisaili|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-manara|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-lakes|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-01-27|2015-01-27|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-25|2015-01-25|",
+"total": 486,
+"pages": 10
+},
+{
+"w": "al-qusais|2015-01-28|2015-01-28|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-01-28|2015-01-28|",
+"total": 32,
+"pages": 1
+},
+{
+"w": "international-city|2015-01-28|2015-01-28|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-28|2015-01-28|",
+"total": 25,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-01-28|2015-01-28|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "business-bay|2015-01-28|2015-01-28|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-28|2015-01-28|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-01-28|2015-01-28|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-28|2015-01-28|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-01-28|2015-01-28|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-01-28|2015-01-28|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-01-28|2015-01-28|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-01-28|2015-01-28|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-28|2015-01-28|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-01-28|2015-01-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-01-28|2015-01-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-twar|2015-01-28|2015-01-28|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-01-28|2015-01-28|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-28|2015-01-28|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-01-28|2015-01-28|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2015-01-28|2015-01-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-01-28|2015-01-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-01-28|2015-01-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2015-01-28|2015-01-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "motor-city|2015-01-28|2015-01-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-01-28|2015-01-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "hatta|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-01-28|2015-01-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-01|2015-02-01|",
+"total": 37,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-02-01|2015-02-01|",
+"total": 29,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-01|2015-02-01|",
+"total": 32,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-01|2015-02-01|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-01|2015-02-01|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-01|2015-02-01|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-01|2015-02-01|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-01|2015-02-01|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-01|2015-02-01|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-01|2015-02-01|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-01|2015-02-01|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-01|2015-02-01|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-01|2015-02-01|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-01|2015-02-01|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-02-01|2015-02-01|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-01|2015-02-01|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-01|2015-02-01|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-01|2015-02-01|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-01|2015-02-01|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-02-01|2015-02-01|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-02-01|2015-02-01|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-02-01|2015-02-01|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-02-01|2015-02-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-01|2015-02-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-01|2015-02-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-01|2015-02-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "motor-city|2015-02-01|2015-02-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-02-01|2015-02-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "majan|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "meadows|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-02-01|2015-02-01|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-02-02|2015-02-02|",
+"total": 32,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-02|2015-02-02|",
+"total": 25,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-02|2015-02-02|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-02|2015-02-02|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-02|2015-02-02|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-02|2015-02-02|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-02|2015-02-02|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-02|2015-02-02|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-02|2015-02-02|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-02|2015-02-02|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-02|2015-02-02|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-02|2015-02-02|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-02|2015-02-02|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-02-02|2015-02-02|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-02|2015-02-02|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-02|2015-02-02|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-02|2015-02-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-02|2015-02-02|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-02|2015-02-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-02|2015-02-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-02|2015-02-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2015-02-02|2015-02-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-02-02|2015-02-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-02-02|2015-02-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-02|2015-02-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-02-02|2015-02-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-manara|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arjan|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "hatta|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-02|2015-02-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-02-04|2015-02-04|",
+"total": 45,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-04|2015-02-04|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-04|2015-02-04|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-04|2015-02-04|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-04|2015-02-04|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-04|2015-02-04|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-02-04|2015-02-04|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-04|2015-02-04|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-04|2015-02-04|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-04|2015-02-04|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-04|2015-02-04|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-04|2015-02-04|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-04|2015-02-04|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-04|2015-02-04|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-04|2015-02-04|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-04|2015-02-04|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-04|2015-02-04|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-safa|2015-02-04|2015-02-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-04|2015-02-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-04|2015-02-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-04|2015-02-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-04|2015-02-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-02-04|2015-02-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-02-04|2015-02-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-02-04|2015-02-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-manara|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arjan|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2015-02-04|2015-02-04|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-05|2015-02-05|",
+"total": 434,
+"pages": 9
+},
+{
+"w": "al-quoz|2015-02-03|2015-02-03|",
+"total": 37,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-03|2015-02-03|",
+"total": 33,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-03|2015-02-03|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-03|2015-02-03|",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-03|2015-02-03|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-03|2015-02-03|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-03|2015-02-03|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-03|2015-02-03|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-03|2015-02-03|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-03|2015-02-03|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-03|2015-02-03|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-03|2015-02-03|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-03|2015-02-03|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-03|2015-02-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-03|2015-02-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-03|2015-02-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-03|2015-02-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-02-03|2015-02-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-safa|2015-02-03|2015-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-02-03|2015-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-03|2015-02-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-02-03|2015-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-02-03|2015-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-03|2015-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-02-03|2015-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-03|2015-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "meadows|2015-02-03|2015-02-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-lisaili|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-manara|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arjan|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-02-09|2015-02-09|",
+"total": 67,
+"pages": 2
+},
+{
+"w": "wadi-al-amardi|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-02-03|2015-02-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "deira|2015-02-09|2015-02-09|",
+"total": 250,
+"pages": 5
+},
+{
+"w": "deira|2015-02-10|2015-02-10|",
+"total": 254,
+"pages": 6
+},
+{
+"w": "deira|2015-02-08|2015-02-08|",
+"total": 216,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-02-08|2015-02-08|",
+"total": 84,
+"pages": 2
+},
+{
+"w": "bur-dubai|2015-01-19|2015-01-19|",
+"total": 76,
+"pages": 2
+},
+{
+"w": "deira|2015-01-19|2015-01-19|",
+"total": 224,
+"pages": 5
+},
+{
+"w": "deira|2015-01-20|2015-01-20|",
+"total": 234,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-01-20|2015-01-20|",
+"total": 109,
+"pages": 3
+},
+{
+"w": "bur-dubai|2015-01-21|2015-01-21|",
+"total": 95,
+"pages": 2
+},
+{
+"w": "deira|2015-01-21|2015-01-21|",
+"total": 259,
+"pages": 6
+},
+{
+"w": "deira|2015-01-18|2015-01-18|",
+"total": 220,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-01-18|2015-01-18|",
+"total": 66,
+"pages": 2
+},
+{
+"w": "deira|2015-01-27|2015-01-27|",
+"total": 206,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-01-27|2015-01-27|",
+"total": 71,
+"pages": 2
+},
+{
+"w": "al-quoz|2015-01-27|2015-01-27|",
+"total": 62,
+"pages": 2
+},
+{
+"w": "deira|2015-01-28|2015-01-28|",
+"total": 202,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-01-28|2015-01-28|",
+"total": 89,
+"pages": 2
+},
+{
+"w": "deira|2015-02-01|2015-02-01|",
+"total": 243,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-02-01|2015-02-01|",
+"total": 106,
+"pages": 3
+},
+{
+"w": "bur-dubai|2015-02-02|2015-02-02|",
+"total": 70,
+"pages": 2
+},
+{
+"w": "deira|2015-02-02|2015-02-02|",
+"total": 214,
+"pages": 5
+},
+{
+"w": "bur-dubai|2015-02-04|2015-02-04|",
+"total": 70,
+"pages": 2
+},
+{
+"w": "deira|2015-02-04|2015-02-04|",
+"total": 201,
+"pages": 5
+},
+{
+"w": "deira|2015-02-03|2015-02-03|",
+"total": 279,
+"pages": 6
+},
+{
+"w": "bur-dubai|2015-02-03|2015-02-03|",
+"total": 73,
+"pages": 2
+},
+{
+"w": "dubai|2015-02-18|2015-02-18|",
+"total": 627,
+"split": "location",
+"children_sum": 627
+},
+{
+"w": "dubai|2015-03-05|2015-03-06|",
+"total": 388,
+"pages": 8
+},
+{
+"w": "dubai|2015-02-21|2015-02-21|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-22|2015-02-22|",
+"total": 523,
+"split": "location",
+"children_sum": 523
+},
+{
+"w": "dubai|2015-02-19|2015-02-20|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "dubai|2015-03-13|2015-03-14|",
+"total": 147,
+"pages": 3
+},
+{
+"w": "dubai|2015-03-17|2015-03-17|",
+"total": 486,
+"pages": 10
+},
+{
+"w": "dubai|2015-03-07|2015-03-07|",
+"total": 157,
+"pages": 4
+},
+{
+"w": "dubai|2015-03-08|2015-03-08|",
+"total": 463,
+"pages": 10
+},
+{
+"w": "dubai|2015-02-27|2015-02-28|",
+"total": 132,
+"pages": 3
+},
+{
+"w": "dubai|2015-03-02|2015-03-02|",
+"total": 509,
+"split": "location",
+"children_sum": 509
+},
+{
+"w": "dubai|2015-03-09|2015-03-09|",
+"total": 480,
+"pages": 10
+},
+{
+"w": "dubai|2015-03-10|2015-03-10|",
+"total": 476,
+"pages": 10
+},
+{
+"w": "dubai|2015-02-15|2015-02-15|",
+"total": 465,
+"pages": 10
+},
+{
+"w": "dubai|2015-02-16|2015-02-16|",
+"total": 490,
+"pages": 10
+},
+{
+"w": "international-city|2015-02-18|2015-02-18|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-17|2015-02-17|",
+"total": 485,
+"pages": 10
+},
+{
+"w": "ras-al-khor|2015-02-18|2015-02-18|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-18|2015-02-18|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-18|2015-02-18|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-18|2015-02-18|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-18|2015-02-18|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-18|2015-02-18|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-18|2015-02-18|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-18|2015-02-18|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-18|2015-02-18|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-18|2015-02-18|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-18|2015-02-18|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-18|2015-02-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-18|2015-02-18|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-18|2015-02-18|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-02-18|2015-02-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-18|2015-02-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-18|2015-02-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-18|2015-02-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-18|2015-02-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-02-18|2015-02-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-02-18|2015-02-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-02-18|2015-02-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-02-18|2015-02-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-02-18|2015-02-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-18|2015-02-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-18|2015-02-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-02-18|2015-02-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-02-18|2015-02-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-02-18|2015-02-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-02-18|2015-02-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-springs|2015-02-18|2015-02-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2015-02-18|2015-02-18|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-03-03|2015-03-03|",
+"total": 474,
+"pages": 10
+},
+{
+"w": "dubai|2015-03-04|2015-03-04|",
+"total": 461,
+"pages": 10
+},
+{
+"w": "al-quoz|2015-02-22|2015-02-22|",
+"total": 33,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-22|2015-02-22|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-22|2015-02-22|",
+"total": 21,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-22|2015-02-22|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "business-bay|2015-02-22|2015-02-22|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-22|2015-02-22|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-02-22|2015-02-22|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-22|2015-02-22|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-02-22|2015-02-22|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-02-22|2015-02-22|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-02-22|2015-02-22|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-22|2015-02-22|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-02-22|2015-02-22|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-22|2015-02-22|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-02-22|2015-02-22|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-22|2015-02-22|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-02-22|2015-02-22|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-twar|2015-02-22|2015-02-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-22|2015-02-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-02-22|2015-02-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-02-22|2015-02-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-02-22|2015-02-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2015-02-22|2015-02-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-02-22|2015-02-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-02-22|2015-02-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-03-11|2015-03-11|",
+"total": 438,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-12|2015-03-12|",
+"total": 353,
+"pages": 8
+},
+{
+"w": "dubai|2015-03-15|2015-03-15|",
+"total": 421,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-16|2015-03-16|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2015-02-23|2015-02-23|",
+"total": 473,
+"pages": 10
+},
+{
+"w": "dubai|2015-02-25|2015-02-25|",
+"total": 456,
+"pages": 10
+},
+{
+"w": "dubai|2015-02-26|2015-02-26|",
+"total": 399,
+"pages": 8
+},
+{
+"w": "dubai|2015-02-24|2015-02-24|",
+"total": 434,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-01|2015-03-01|",
+"total": 458,
+"pages": 10
+},
+{
+"w": "al-quoz|2015-03-02|2015-03-02|",
+"total": 38,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-03-02|2015-03-02|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-03-02|2015-03-02|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "business-bay|2015-03-02|2015-03-02|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-03-02|2015-03-02|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-03-02|2015-03-02|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-03-02|2015-03-02|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "international-city|2015-03-02|2015-03-02|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-03-02|2015-03-02|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-03-02|2015-03-02|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-03-02|2015-03-02|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-03-02|2015-03-02|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-03-02|2015-03-02|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-03-02|2015-03-02|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-03-02|2015-03-02|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-03-02|2015-03-02|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-03-02|2015-03-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "mirdif|2015-03-02|2015-03-02|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-manara|2015-03-02|2015-03-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-03-02|2015-03-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-03-02|2015-03-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-03-02|2015-03-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-03-02|2015-03-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-03-02|2015-03-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-03-02|2015-03-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rowaiyah-3|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-twar|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arjan|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-03-02|2015-03-02|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-02-18|2015-02-18|",
+"total": 225,
+"pages": 5
+},
+{
+"w": "deira|2015-02-18|2015-02-18|",
+"total": 179,
+"pages": 4
+},
+{
+"w": "bur-dubai|2015-02-18|2015-02-18|",
+"total": 72,
+"pages": 2
+},
+{
+"w": "bur-dubai|2015-02-22|2015-02-22|",
+"total": 65,
+"pages": 2
+},
+{
+"w": "bur-dubai|2015-03-02|2015-03-02|",
+"total": 64,
+"pages": 2
+},
+{
+"w": "deira|2015-02-22|2015-02-22|",
+"total": 211,
+"pages": 5
+},
+{
+"w": "deira|2015-03-02|2015-03-02|",
+"total": 235,
+"pages": 5
+},
+{
+"w": "dubai|2015-04-17|2015-04-17|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai|2015-03-20|2015-03-21|",
+"total": 125,
+"pages": 3
+},
+{
+"w": "dubai|2015-03-28|2015-03-29|",
+"total": 446,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-26|2015-03-27|",
+"total": 285,
+"pages": 6
+},
+{
+"w": "dubai|2015-04-03|2015-04-04|",
+"total": 126,
+"pages": 3
+},
+{
+"w": "dubai|2015-04-09|2015-04-10|",
+"total": 310,
+"pages": 7
+},
+{
+"w": "dubai|2015-03-19|2015-03-19|",
+"total": 401,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-18|2015-03-18|",
+"total": 423,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-23|2015-03-23|",
+"total": 475,
+"pages": 10
+},
+{
+"w": "dubai|2015-03-22|2015-03-22|",
+"total": 390,
+"pages": 8
+},
+{
+"w": "dubai|2015-03-24|2015-03-24|",
+"total": 425,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-25|2015-03-25|",
+"total": 432,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-30|2015-03-30|",
+"total": 410,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-31|2015-03-31|",
+"total": 393,
+"pages": 8
+},
+{
+"w": "dubai|2015-04-01|2015-04-01|",
+"total": 453,
+"pages": 10
+},
+{
+"w": "dubai|2015-04-14|2015-04-14|",
+"total": 434,
+"pages": 9
+},
+{
+"w": "dubai|2015-04-11|2015-04-11|",
+"total": 117,
+"pages": 3
+},
+{
+"w": "dubai|2015-04-02|2015-04-02|",
+"total": 330,
+"pages": 7
+},
+{
+"w": "dubai|2015-04-13|2015-04-13|",
+"total": 452,
+"pages": 10
+},
+{
+"w": "dubai|2015-04-12|2015-04-12|",
+"total": 428,
+"pages": 9
+},
+{
+"w": "dubai|2015-04-05|2015-04-05|",
+"total": 387,
+"pages": 8
+},
+{
+"w": "dubai|2015-04-08|2015-04-08|",
+"total": 414,
+"pages": 9
+},
+{
+"w": "dubai|2015-04-07|2015-04-07|",
+"total": 383,
+"pages": 8
+},
+{
+"w": "dubai|2015-04-06|2015-04-06|",
+"total": 399,
+"pages": 8
+},
+{
+"w": "dubai|2015-04-15|2015-04-15|",
+"total": 378,
+"pages": 8
+},
+{
+"w": "dubai|2015-04-16|2015-04-16|",
+"total": 331,
+"pages": 7
+},
+{
+"w": "dubai|2015-05-08|2015-05-09|",
+"total": 141,
+"pages": 3
+},
+{
+"w": "dubai|2015-04-18|2015-04-19|",
+"total": 500,
+"pages": 10
+},
+{
+"w": "dubai|2015-04-24|2015-04-25|",
+"total": 120,
+"pages": 3
+},
+{
+"w": "dubai|2015-05-14|2015-05-15|",
+"total": 403,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-16|2015-05-17|",
+"total": 376,
+"pages": 8
+},
+{
+"w": "dubai|2015-05-18|2015-05-18|",
+"total": 425,
+"pages": 9
+},
+{
+"w": "dubai|2015-04-30|2015-05-01|",
+"total": 294,
+"pages": 6
+},
+{
+"w": "dubai|2015-05-10|2015-05-10|",
+"total": 422,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-11|2015-05-11|",
+"total": 427,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-04|2015-05-04|",
+"total": 407,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-05|2015-05-05|",
+"total": 426,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-06|2015-05-06|",
+"total": 438,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-07|2015-05-07|",
+"total": 339,
+"pages": 7
+},
+{
+"w": "dubai|2015-04-21|2015-04-21|",
+"total": 432,
+"pages": 9
+},
+{
+"w": "dubai|2015-04-20|2015-04-20|",
+"total": 451,
+"pages": 10
+},
+{
+"w": "dubai|2015-04-22|2015-04-22|",
+"total": 387,
+"pages": 8
+},
+{
+"w": "dubai|2015-04-23|2015-04-23|",
+"total": 337,
+"pages": 7
+},
+{
+"w": "dubai|2015-05-13|2015-05-13|",
+"total": 460,
+"pages": 10
+},
+{
+"w": "dubai|2015-05-12|2015-05-12|",
+"total": 413,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-02|2015-05-02|",
+"total": 84,
+"pages": 2
+},
+{
+"w": "dubai|2015-04-28|2015-04-28|",
+"total": 364,
+"pages": 8
+},
+{
+"w": "dubai|2015-05-03|2015-05-03|",
+"total": 460,
+"pages": 10
+},
+{
+"w": "dubai|2015-04-27|2015-04-27|",
+"total": 452,
+"pages": 10
+},
+{
+"w": "dubai|2015-04-26|2015-04-26|",
+"total": 387,
+"pages": 8
+},
+{
+"w": "dubai|2015-04-29|2015-04-29|",
+"total": 396,
+"pages": 8
+},
+{
+"w": "dubai|2015-05-21|2015-05-22|",
+"total": 332,
+"pages": 7
+},
+{
+"w": "dubai|2015-05-29|2015-05-30|",
+"total": 120,
+"pages": 3
+},
+{
+"w": "dubai|2015-05-23|2015-05-24|",
+"total": 497,
+"pages": 10
+},
+{
+"w": "dubai|2015-06-04|2015-06-05|",
+"total": 315,
+"pages": 7
+},
+{
+"w": "dubai|2015-06-12|2015-06-13|",
+"total": 133,
+"pages": 3
+},
+{
+"w": "dubai|2015-06-18|2015-06-18|",
+"total": 296,
+"pages": 6
+},
+{
+"w": "dubai|2015-05-31|2015-05-31|",
+"total": 391,
+"pages": 8
+},
+{
+"w": "dubai|2015-06-01|2015-06-01|",
+"total": 371,
+"pages": 8
+},
+{
+"w": "dubai|2015-06-02|2015-06-02|",
+"total": 421,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-19|2015-05-19|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2015-06-03|2015-06-03|",
+"total": 414,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-20|2015-05-20|",
+"total": 434,
+"pages": 9
+},
+{
+"w": "dubai|2015-05-27|2015-05-27|",
+"total": 389,
+"pages": 8
+},
+{
+"w": "dubai|2015-05-28|2015-05-28|",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai|2015-05-26|2015-05-26|",
+"total": 376,
+"pages": 8
+},
+{
+"w": "dubai|2015-05-25|2015-05-25|",
+"total": 456,
+"pages": 10
+},
+{
+"w": "dubai|2015-06-08|2015-06-08|",
+"total": 438,
+"pages": 9
+},
+{
+"w": "dubai|2015-06-09|2015-06-09|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2015-06-10|2015-06-10|",
+"total": 396,
+"pages": 8
+},
+{
+"w": "dubai|2015-06-11|2015-06-11|",
+"total": 365,
+"pages": 8
+},
+{
+"w": "dubai|2015-06-06|2015-06-06|",
+"total": 145,
+"pages": 3
+},
+{
+"w": "dubai|2015-06-07|2015-06-07|",
+"total": 400,
+"pages": 8
+},
+{
+"w": "dubai|2015-06-14|2015-06-14|",
+"total": 409,
+"pages": 9
+},
+{
+"w": "dubai|2015-06-15|2015-06-15|",
+"total": 454,
+"pages": 10
+},
+{
+"w": "dubai|2015-06-16|2015-06-16|",
+"total": 447,
+"pages": 9
+},
+{
+"w": "dubai|2015-06-17|2015-06-17|",
+"total": 402,
+"pages": 9
+},
+{
+"w": "dubai|2015-07-17|2015-07-19|",
+"total": 43,
+"pages": 1
+},
+{
+"w": "dubai|2015-06-27|2015-06-28|",
+"total": 445,
+"pages": 9
+},
+{
+"w": "dubai|2015-07-09|2015-07-10|",
+"total": 333,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-11|2015-07-12|",
+"total": 471,
+"pages": 10
+},
+{
+"w": "dubai|2015-07-15|2015-07-16|",
+"total": 413,
+"pages": 9
+},
+{
+"w": "dubai|2015-07-03|2015-07-04|",
+"total": 139,
+"pages": 3
+},
+{
+"w": "dubai|2015-06-19|2015-06-20|",
+"total": 128,
+"pages": 3
+},
+{
+"w": "dubai|2015-06-25|2015-06-26|",
+"total": 272,
+"pages": 6
+},
+{
+"w": "dubai|2015-07-05|2015-07-05|",
+"total": 392,
+"pages": 8
+},
+{
+"w": "dubai|2015-07-06|2015-07-06|",
+"total": 379,
+"pages": 8
+},
+{
+"w": "dubai|2015-07-07|2015-07-07|",
+"total": 370,
+"pages": 8
+},
+{
+"w": "dubai|2015-07-08|2015-07-08|",
+"total": 356,
+"pages": 8
+},
+{
+"w": "dubai|2015-06-30|2015-06-30|",
+"total": 342,
+"pages": 7
+},
+{
+"w": "dubai|2015-06-29|2015-06-29|",
+"total": 386,
+"pages": 8
+},
+{
+"w": "dubai|2015-07-13|2015-07-13|",
+"total": 370,
+"pages": 8
+},
+{
+"w": "dubai|2015-07-14|2015-07-14|",
+"total": 306,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-02|2015-07-02|",
+"total": 300,
+"pages": 6
+},
+{
+"w": "dubai|2015-07-01|2015-07-01|",
+"total": 368,
+"pages": 8
+},
+{
+"w": "dubai|2015-06-21|2015-06-21|",
+"total": 335,
+"pages": 7
+},
+{
+"w": "dubai|2015-06-22|2015-06-22|",
+"total": 375,
+"pages": 8
+},
+{
+"w": "dubai|2015-06-23|2015-06-23|",
+"total": 338,
+"pages": 7
+},
+{
+"w": "dubai|2015-06-24|2015-06-24|",
+"total": 348,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-19|2015-08-19|",
+"total": 328,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-24|2015-07-25|",
+"total": 124,
+"pages": 3
+},
+{
+"w": "dubai|2015-08-07|2015-08-08|",
+"total": 93,
+"pages": 2
+},
+{
+"w": "dubai|2015-08-15|2015-08-16|",
+"total": 414,
+"pages": 9
+},
+{
+"w": "dubai|2015-08-13|2015-08-14|",
+"total": 280,
+"pages": 6
+},
+{
+"w": "dubai|2015-08-17|2015-08-17|",
+"total": 331,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-18|2015-08-18|",
+"total": 338,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-30|2015-07-31|",
+"total": 260,
+"pages": 6
+},
+{
+"w": "dubai|2015-07-22|2015-07-22|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2015-07-23|2015-07-23|",
+"total": 289,
+"pages": 6
+},
+{
+"w": "dubai|2015-07-26|2015-07-26|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-27|2015-07-27|",
+"total": 347,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-20|2015-07-20|",
+"total": 308,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-21|2015-07-21|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-05|2015-08-05|",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-09|2015-08-09|",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-06|2015-08-06|",
+"total": 288,
+"pages": 6
+},
+{
+"w": "dubai|2015-08-10|2015-08-10|",
+"total": 336,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-11|2015-08-11|",
+"total": 325,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-12|2015-08-12|",
+"total": 324,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-02|2015-08-02|",
+"total": 389,
+"pages": 8
+},
+{
+"w": "dubai|2015-08-01|2015-08-01|",
+"total": 128,
+"pages": 3
+},
+{
+"w": "dubai|2015-08-03|2015-08-03|",
+"total": 403,
+"pages": 9
+},
+{
+"w": "dubai|2015-08-04|2015-08-04|",
+"total": 331,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-29|2015-07-29|",
+"total": 302,
+"pages": 7
+},
+{
+"w": "dubai|2015-07-28|2015-07-28|",
+"total": 331,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-17|2015-09-19|",
+"total": 433,
+"pages": 9
+},
+{
+"w": "dubai|2015-08-28|2015-08-29|",
+"total": 92,
+"pages": 2
+},
+{
+"w": "dubai|2015-09-11|2015-09-12|",
+"total": 100,
+"pages": 2
+},
+{
+"w": "dubai|2015-09-05|2015-09-06|",
+"total": 441,
+"pages": 9
+},
+{
+"w": "dubai|2015-08-20|2015-08-21|",
+"total": 300,
+"pages": 6
+},
+{
+"w": "dubai|2015-09-03|2015-09-04|",
+"total": 303,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-13|2015-09-13|",
+"total": 380,
+"pages": 8
+},
+{
+"w": "dubai|2015-08-22|2015-08-23|",
+"total": 430,
+"pages": 9
+},
+{
+"w": "dubai|2015-09-14|2015-09-14|",
+"total": 404,
+"pages": 9
+},
+{
+"w": "dubai|2015-09-15|2015-09-15|",
+"total": 387,
+"pages": 8
+},
+{
+"w": "dubai|2015-09-16|2015-09-16|",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-09|2015-09-09|",
+"total": 337,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-10|2015-09-10|",
+"total": 353,
+"pages": 8
+},
+{
+"w": "dubai|2015-08-31|2015-08-31|",
+"total": 291,
+"pages": 6
+},
+{
+"w": "dubai|2015-08-30|2015-08-30|",
+"total": 270,
+"pages": 6
+},
+{
+"w": "dubai|2015-09-07|2015-09-07|",
+"total": 357,
+"pages": 8
+},
+{
+"w": "dubai|2015-09-08|2015-09-08|",
+"total": 348,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-01|2015-09-01|",
+"total": 309,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-02|2015-09-02|",
+"total": 324,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-26|2015-08-26|",
+"total": 281,
+"pages": 6
+},
+{
+"w": "dubai|2015-08-27|2015-08-27|",
+"total": 286,
+"pages": 6
+},
+{
+"w": "dubai|2015-08-25|2015-08-25|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2015-08-24|2015-08-24|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-14|2015-10-17|",
+"total": 489,
+"pages": 10
+},
+{
+"w": "dubai|2015-09-24|2015-09-27|",
+"total": 304,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-20|2015-10-20|",
+"total": 347,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-22|2015-09-23|",
+"total": 311,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-08|2015-10-09|",
+"total": 338,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-02|2015-10-03|",
+"total": 127,
+"pages": 3
+},
+{
+"w": "dubai|2015-10-18|2015-10-18|",
+"total": 369,
+"pages": 8
+},
+{
+"w": "dubai|2015-10-19|2015-10-19|",
+"total": 380,
+"pages": 8
+},
+{
+"w": "dubai|2015-09-20|2015-09-20|",
+"total": 351,
+"pages": 8
+},
+{
+"w": "dubai|2015-09-21|2015-09-21|",
+"total": 311,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-06|2015-10-06|",
+"total": 439,
+"pages": 9
+},
+{
+"w": "dubai|2015-10-07|2015-10-07|",
+"total": 378,
+"pages": 8
+},
+{
+"w": "dubai|2015-09-28|2015-09-28|",
+"total": 343,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-29|2015-09-29|",
+"total": 344,
+"pages": 7
+},
+{
+"w": "dubai|2015-09-30|2015-09-30|",
+"total": 289,
+"pages": 6
+},
+{
+"w": "dubai|2015-10-01|2015-10-01|",
+"total": 291,
+"pages": 6
+},
+{
+"w": "dubai|2015-10-10|2015-10-10|",
+"total": 117,
+"pages": 3
+},
+{
+"w": "dubai|2015-10-12|2015-10-12|",
+"total": 427,
+"pages": 9
+},
+{
+"w": "dubai|2015-10-11|2015-10-11|",
+"total": 387,
+"pages": 8
+},
+{
+"w": "dubai|2015-10-13|2015-10-13|",
+"total": 292,
+"pages": 6
+},
+{
+"w": "dubai|2015-10-04|2015-10-04|",
+"total": 347,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-05|2015-10-05|",
+"total": 349,
+"pages": 7
+},
+{
+"w": "dubai|2015-11-20|2015-11-20|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2015-11-14|2015-11-15|",
+"total": 488,
+"pages": 10
+},
+{
+"w": "dubai|2015-11-06|2015-11-07|",
+"total": 147,
+"pages": 3
+},
+{
+"w": "dubai|2015-11-12|2015-11-13|",
+"total": 318,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-29|2015-10-30|",
+"total": 333,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-23|2015-10-24|",
+"total": 103,
+"pages": 3
+},
+{
+"w": "dubai|2015-11-18|2015-11-18|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2015-11-19|2015-11-19|",
+"total": 293,
+"pages": 6
+},
+{
+"w": "dubai|2015-10-21|2015-10-21|",
+"total": 370,
+"pages": 8
+},
+{
+"w": "dubai|2015-10-22|2015-10-22|",
+"total": 314,
+"pages": 7
+},
+{
+"w": "dubai|2015-10-31|2015-10-31|",
+"total": 123,
+"pages": 3
+},
+{
+"w": "dubai|2015-10-25|2015-10-25|",
+"total": 385,
+"pages": 8
+},
+{
+"w": "dubai|2015-10-27|2015-10-27|",
+"total": 367,
+"pages": 8
+},
+{
+"w": "dubai|2015-10-28|2015-10-28|",
+"total": 375,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-03|2015-11-03|",
+"total": 352,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-04|2015-11-04|",
+"total": 400,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-16|2015-11-16|",
+"total": 373,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-17|2015-11-17|",
+"total": 398,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-09|2015-11-09|",
+"total": 388,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-11|2015-11-11|",
+"total": 381,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-10|2015-11-10|",
+"total": 368,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-01|2015-11-01|",
+"total": 459,
+"pages": 10
+},
+{
+"w": "dubai|2015-11-02|2015-11-02|",
+"total": 402,
+"pages": 9
+},
+{
+"w": "dubai|2015-11-05|2015-11-05|",
+"total": 315,
+"pages": 7
+},
+{
+"w": "dubai|2015-11-08|2015-11-08|",
+"total": 419,
+"pages": 9
+},
+{
+"w": "dubai|2015-10-26|2015-10-26|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2015-12-03|2015-12-06|",
+"total": 460,
+"pages": 10
+},
+{
+"w": "dubai|2015-11-27|2015-11-28|",
+"total": 130,
+"pages": 3
+},
+{
+"w": "dubai|2015-12-01|2015-12-02|",
+"total": 149,
+"pages": 3
+},
+{
+"w": "dubai|2015-12-17|2015-12-18|",
+"total": 412,
+"pages": 9
+},
+{
+"w": "dubai|2015-12-21|2015-12-21|",
+"total": 461,
+"pages": 10
+},
+{
+"w": "dubai|2015-12-13|2015-12-13|",
+"total": 526,
+"split": "location",
+"children_sum": 526
+},
+{
+"w": "dubai|2015-12-11|2015-12-12|",
+"total": 126,
+"pages": 3
+},
+{
+"w": "dubai|2015-11-23|2015-11-23|",
+"total": 415,
+"pages": 9
+},
+{
+"w": "dubai|2015-11-21|2015-11-21|",
+"total": 127,
+"pages": 3
+},
+{
+"w": "dubai|2015-11-22|2015-11-22|",
+"total": 428,
+"pages": 9
+},
+{
+"w": "dubai|2015-11-26|2015-11-26|",
+"total": 291,
+"pages": 6
+},
+{
+"w": "dubai|2015-11-29|2015-11-29|",
+"total": 363,
+"pages": 8
+},
+{
+"w": "dubai|2015-12-10|2015-12-10|",
+"total": 380,
+"pages": 8
+},
+{
+"w": "dubai|2015-12-19|2015-12-19|",
+"total": 144,
+"pages": 3
+},
+{
+"w": "dubai|2015-12-20|2015-12-20|",
+"total": 470,
+"pages": 10
+},
+{
+"w": "al-quoz|2015-12-13|2015-12-13|",
+"total": 45,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-12-13|2015-12-13|",
+"total": 42,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-12-13|2015-12-13|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-12-13|2015-12-13|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "business-bay|2015-12-13|2015-12-13|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "international-city|2015-12-13|2015-12-13|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-12-13|2015-12-13|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-12-13|2015-12-13|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-12-13|2015-12-13|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-12-13|2015-12-13|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-12-13|2015-12-13|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-12-13|2015-12-13|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-12-13|2015-12-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-12-13|2015-12-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-12-13|2015-12-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-12-13|2015-12-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-12-13|2015-12-13|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-12-13|2015-12-13|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-12-13|2015-12-13|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-twar|2015-12-13|2015-12-13|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-design-district|2015-12-13|2015-12-13|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-12-13|2015-12-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-12-13|2015-12-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "arjan|2015-12-13|2015-12-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-12-13|2015-12-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-12-13|2015-12-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-12-13|2015-12-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-12-13|2015-12-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mudon|2015-12-13|2015-12-13|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "majan|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-views|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2015-12-13|2015-12-13|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2015-12-14|2015-12-14|",
+"total": 444,
+"pages": 9
+},
+{
+"w": "dubai|2015-11-24|2015-11-24|",
+"total": 370,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-25|2015-11-25|",
+"total": 406,
+"pages": 9
+},
+{
+"w": "dubai|2015-11-30|2015-11-30|",
+"total": 308,
+"pages": 7
+},
+{
+"w": "dubai|2015-12-16|2015-12-16|",
+"total": 452,
+"pages": 10
+},
+{
+"w": "dubai|2015-12-07|2015-12-07|",
+"total": 417,
+"pages": 9
+},
+{
+"w": "deira|2015-12-13|2015-12-13|",
+"total": 180,
+"pages": 4
+},
+{
+"w": "bur-dubai|2015-12-13|2015-12-13|",
+"total": 52,
+"pages": 2
+},
+{
+"w": "dubai|2015-12-08|2015-12-08|",
+"total": 420,
+"pages": 9
+},
+{
+"w": "dubai|2015-12-09|2015-12-09|",
+"total": 436,
+"pages": 9
+},
+{
+"w": "dubai|2015-12-15|2015-12-15|",
+"total": 478,
+"pages": 10
+},
+{
+"w": "dubai|2015-12-24|2015-12-24|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai|2015-12-25|2015-12-26|",
+"total": 171,
+"pages": 4
+},
+{
+"w": "dubai|2015-12-30|2015-12-30|",
+"total": 458,
+"pages": 10
+},
+{
+"w": "dubai|2015-12-31|2015-12-31|",
+"total": 352,
+"pages": 8
+},
+{
+"w": "dubai|2015-12-29|2015-12-29|",
+"total": 478,
+"pages": 10
+},
+{
+"w": "dubai|2015-12-22|2015-12-22|",
+"total": 508,
+"split": "location",
+"children_sum": 508
+},
+{
+"w": "dubai|2015-12-28|2015-12-28|",
+"total": 525,
+"split": "location",
+"children_sum": 525
+},
+{
+"w": "dubai|2015-12-23|2015-12-23|",
+"total": 501,
+"split": "location",
+"children_sum": 501
+},
+{
+"w": "ras-al-khor|2015-12-22|2015-12-22|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-12-22|2015-12-22|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "business-bay|2015-12-22|2015-12-22|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-12-22|2015-12-22|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-12-22|2015-12-22|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-12-22|2015-12-22|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "international-city|2015-12-22|2015-12-22|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-twar|2015-12-22|2015-12-22|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-12-22|2015-12-22|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-12-22|2015-12-22|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-12-22|2015-12-22|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-12-22|2015-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-12-22|2015-12-22|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-12-22|2015-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-12-22|2015-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-12-22|2015-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-12-22|2015-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-12-22|2015-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arjan|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "madinat-hind-1|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2015-12-22|2015-12-22|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "business-bay|2015-12-28|2015-12-28|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-12-28|2015-12-28|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-12-28|2015-12-28|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-12-28|2015-12-28|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-12-28|2015-12-28|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-12-28|2015-12-28|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "international-city|2015-12-28|2015-12-28|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-twar|2015-12-28|2015-12-28|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-12-28|2015-12-28|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-12-28|2015-12-28|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-12-28|2015-12-28|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-12-28|2015-12-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-12-28|2015-12-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-12-28|2015-12-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-12-28|2015-12-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-12-28|2015-12-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-12-28|2015-12-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-12-28|2015-12-28|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-aweer|2015-12-28|2015-12-28|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-12-28|2015-12-28|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-12-28|2015-12-28|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-12-28|2015-12-28|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2015-12-28|2015-12-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-12-28|2015-12-28|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-12-28|2015-12-28|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-12-28|2015-12-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-12-28|2015-12-28|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2015-12-28|2015-12-28|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-12-23|2015-12-23|",
+"total": 34,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-12-23|2015-12-23|",
+"total": 26,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-12-23|2015-12-23|",
+"total": 33,
+"pages": 1
+},
+{
+"w": "international-city|2015-12-23|2015-12-23|",
+"total": 33,
+"pages": 1
+},
+{
+"w": "business-bay|2015-12-23|2015-12-23|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-12-23|2015-12-23|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-12-23|2015-12-23|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-12-23|2015-12-23|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-12-23|2015-12-23|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-12-23|2015-12-23|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-12-23|2015-12-23|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-12-23|2015-12-23|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-12-23|2015-12-23|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2015-12-23|2015-12-23|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "mudon|2015-12-23|2015-12-23|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-12-23|2015-12-23|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-nahda|2015-12-23|2015-12-23|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-twar|2015-12-23|2015-12-23|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-12-23|2015-12-23|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2015-12-23|2015-12-23|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2015-12-23|2015-12-23|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-12-23|2015-12-23|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-12-23|2015-12-23|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-12-23|2015-12-23|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-mizhar|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "arjan|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-12-23|2015-12-23|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2015-12-23|2015-12-23|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2015-12-23|2015-12-23|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-waha-villas|2015-12-23|2015-12-23|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2015-12-23|2015-12-23|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-12-22|2015-12-22|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "dubai|2015-12-27|2015-12-27|",
+"total": 491,
+"pages": 10
+},
+{
+"w": "al-quoz|2015-12-22|2015-12-22|",
+"total": 40,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-12-22|2015-12-22|",
+"total": 48,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-12-22|2015-12-22|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-12-23|2015-12-23|",
+"total": 55,
+"pages": 2
+},
+{
+"w": "deira|2015-12-23|2015-12-23|",
+"total": 185,
+"pages": 4
+},
+{
+"w": "deira|2015-12-22|2015-12-22|",
+"total": 194,
+"pages": 4
+},
+{
+"w": "bur-dubai|2015-12-28|2015-12-28|",
+"total": 77,
+"pages": 2
+},
+{
+"w": "deira|2015-12-28|2015-12-28|",
+"total": 230,
+"pages": 5
+}
+]
+}
