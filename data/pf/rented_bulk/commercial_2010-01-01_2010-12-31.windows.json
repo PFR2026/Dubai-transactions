@@ -3,11 +3,11 @@
 "usage": "commercial",
 "start": "2010-01-01",
 "end": "2010-12-31",
-"complete": false,
-"through": "2010-12-07",
-"rows": 50,
-"requests": 11,
-"seconds": 183,
+"complete": true,
+"through": "2010-12-31",
+"rows": 99,
+"requests": 12,
+"seconds": 186,
 "errors": [],
 "windows": [
 {
@@ -63,6 +63,11 @@
 {
 "w": "dubai|2010-11-07|2010-12-07|",
 "total": 29,
+"pages": 1
+},
+{
+"w": "dubai|2010-12-08|2010-12-31|",
+"total": 49,
 "pages": 1
 }
 ]
