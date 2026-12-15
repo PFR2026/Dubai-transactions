@@ -4,10 +4,10 @@
 "start": "2026-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2026-10-06",
-"rows": 33334,
-"requests": 867,
-"seconds": 533,
+"through": "2026-11-06",
+"rows": 37733,
+"requests": 1040,
+"seconds": 601,
 "errors": [],
 "windows": [
 {
@@ -819,6 +819,313 @@
 "w": "dubai|2026-09-22|2026-09-22|&t=45",
 "total": 359,
 "pages": 8
+},
+{
+"w": "dubai|2026-10-23|2026-10-26|",
+"total": 86,
+"pages": 2
+},
+{
+"w": "dubai|2026-10-31|2026-11-01|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2026-10-15|2026-10-18|",
+"total": 254,
+"pages": 6
+},
+{
+"w": "dubai|2026-10-19|2026-10-22|",
+"total": 329,
+"pages": 7
+},
+{
+"w": "dubai|2026-10-08|2026-10-08|",
+"total": 634,
+"split": "type"
+},
+{
+"w": "dubai|2026-10-09|2026-10-10|",
+"total": 110,
+"pages": 3
+},
+{
+"w": "dubai|2026-10-11|2026-10-12|",
+"total": 208,
+"pages": 5
+},
+{
+"w": "dubai|2026-10-13|2026-10-14|",
+"total": 364,
+"pages": 8
+},
+{
+"w": "dubai|2026-10-29|2026-10-30|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2026-10-27|2026-10-28|",
+"total": 367,
+"pages": 8
+},
+{
+"w": "dubai|2026-11-02|2026-11-02|",
+"total": 695,
+"split": "type"
+},
+{
+"w": "dubai|2026-11-06|2026-11-06|",
+"total": 69,
+"pages": 2
+},
+{
+"w": "dubai|2026-10-08|2026-10-08|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-10-08|2026-10-08|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-10-08|2026-10-08|&t=1",
+"total": 634,
+"split": "location",
+"children_sum": 634
+},
+{
+"w": "dubai|2026-10-08|2026-10-08|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-10-08|2026-10-08|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-10-08|2026-10-08|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-10-08|2026-10-08|&t=45",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-10-07|2026-10-07|",
+"total": 91,
+"pages": 2
+},
+{
+"w": "dubai|2026-11-04|2026-11-04|",
+"total": 227,
+"pages": 5
+},
+{
+"w": "dubai|2026-11-02|2026-11-02|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-11-02|2026-11-02|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-11-02|2026-11-02|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-11-02|2026-11-02|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-11-02|2026-11-02|&t=1",
+"total": 670,
+"split": "location",
+"children_sum": 670
+},
+{
+"w": "dubai|2026-11-02|2026-11-02|&t=45",
+"total": 25,
+"pages": 1
+},
+{
+"w": "dubai|2026-11-02|2026-11-02|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-11-05|2026-11-05|",
+"total": 450,
+"pages": 9
+},
+{
+"w": "dubai|2026-11-03|2026-11-03|",
+"total": 70,
+"pages": 2
+},
+{
+"w": "al-quoz|2026-10-08|2026-10-08|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2026-10-08|2026-10-08|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "international-city|2026-10-08|2026-10-08|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2026-10-08|2026-10-08|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jebel-ali|2026-10-08|2026-10-08|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1",
+"total": 641,
+"split": "price"
+},
+{
+"w": "dubai-silicon-oasis|2026-11-02|2026-11-02|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-nahda|2026-11-02|2026-11-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2026-10-08|2026-10-08|&t=1",
+"total": 306,
+"pages": 7
+},
+{
+"w": "bur-dubai|2026-10-08|2026-10-08|&t=1",
+"total": 256,
+"pages": 6
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=122071&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=61036&pt=122070",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=30518&pt=61035",
+"total": 19,
+"pages": 1
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pt=15258",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=22889&pt=30517",
+"total": 68,
+"pages": 2
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=19074&pt=22888",
+"total": 89,
+"pages": 2
+},
+{
+"w": "al-quoz|2026-11-02|2026-11-02|&t=1&pf=15259&pt=19073",
+"total": 465,
+"pages": 10
 }
 ]
 }
