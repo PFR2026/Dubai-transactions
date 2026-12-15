@@ -1,0 +1,19 @@
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2012-01-01",
+"end": "2012-12-31",
+"complete": false,
+"through": "2012-01-31",
+"rows": 51,
+"requests": 2,
+"seconds": 1,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2012-01-01|2012-01-31|",
+"total": 51,
+"pages": 2
+}
+]
+}
