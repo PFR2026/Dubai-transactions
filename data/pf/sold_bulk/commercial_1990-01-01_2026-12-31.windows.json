@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2022-10-05",
-"rows": 4837,
-"requests": 464,
-"seconds": 2267,
+"through": "2022-11-05",
+"rows": 4862,
+"requests": 465,
+"seconds": 2270,
 "errors": [],
 "windows": [
 {
@@ -1938,6 +1938,11 @@
 {
 "w": "dubai|2022-09-05|2022-10-05|",
 "total": 27,
+"pages": 1
+},
+{
+"w": "dubai|2022-10-06|2022-11-05|",
+"total": 25,
 "pages": 1
 }
 ]
