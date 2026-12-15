@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "1999-09-04",
+"through": "1999-10-05",
 "rows": 0,
-"requests": 129,
-"seconds": 817,
+"requests": 130,
+"seconds": 820,
 "errors": [],
 "windows": [
 {
@@ -577,6 +577,11 @@
 },
 {
 "w": "dubai|1999-08-05|1999-09-04|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1999-09-05|1999-10-05|",
 "total": null,
 "note": "no page"
 }
