@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2020-07-21",
-"rows": 14162,
-"requests": 599,
-"seconds": 2608,
+"through": "2020-08-21",
+"rows": 14187,
+"requests": 600,
+"seconds": 2610,
 "errors": [],
 "windows": [
 {
@@ -1818,6 +1818,11 @@
 {
 "w": "dubai|2020-06-21|2020-07-21|",
 "total": 17,
+"pages": 1
+},
+{
+"w": "dubai|2020-07-22|2020-08-21|",
+"total": 25,
 "pages": 1
 }
 ]
