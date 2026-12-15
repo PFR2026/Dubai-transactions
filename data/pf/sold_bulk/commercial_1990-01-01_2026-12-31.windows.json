@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2002-08-24",
+"through": "2002-09-24",
 "rows": 6,
-"requests": 168,
-"seconds": 981,
+"requests": 169,
+"seconds": 984,
 "errors": [],
 "windows": [
 {
@@ -752,6 +752,11 @@
 },
 {
 "w": "dubai|2002-07-25|2002-08-24|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2002-08-25|2002-09-24|",
 "total": null,
 "note": "no page"
 }
