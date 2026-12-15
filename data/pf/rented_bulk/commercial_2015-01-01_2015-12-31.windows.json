@@ -1,0 +1,180 @@
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2015-01-01",
+"end": "2015-12-31",
+"complete": false,
+"through": "2015-01-31",
+"rows": 5663,
+"requests": 153,
+"seconds": 31,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2015-01-01|2015-01-04|",
+"total": 237,
+"pages": 5
+},
+{
+"w": "dubai|2015-01-09|2015-01-10|",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-23|2015-01-24|",
+"total": 46,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-29|2015-01-31|",
+"total": 221,
+"pages": 5
+},
+{
+"w": "dubai|2015-01-05|2015-01-06|",
+"total": 283,
+"pages": 6
+},
+{
+"w": "dubai|2015-01-07|2015-01-08|",
+"total": 412,
+"pages": 9
+},
+{
+"w": "dubai|2015-01-11|2015-01-12|",
+"total": 479,
+"pages": 10
+},
+{
+"w": "dubai|2015-01-17|2015-01-18|",
+"total": 268,
+"pages": 6
+},
+{
+"w": "dubai|2015-01-15|2015-01-16|",
+"total": 174,
+"pages": 4
+},
+{
+"w": "dubai|2015-01-27|2015-01-27|",
+"total": 723,
+"split": "location",
+"children_sum": 723
+},
+{
+"w": "dubai|2015-01-25|2015-01-26|",
+"total": 405,
+"pages": 9
+},
+{
+"w": "dubai|2015-01-13|2015-01-13|",
+"total": 413,
+"pages": 9
+},
+{
+"w": "dubai|2015-01-14|2015-01-14|",
+"total": 187,
+"pages": 4
+},
+{
+"w": "dubai|2015-01-19|2015-01-19|",
+"total": 379,
+"pages": 8
+},
+{
+"w": "dubai|2015-01-20|2015-01-20|",
+"total": 203,
+"pages": 5
+},
+{
+"w": "dubai|2015-01-21|2015-01-21|",
+"total": 426,
+"pages": 9
+},
+{
+"w": "dubai|2015-01-22|2015-01-22|",
+"total": 467,
+"pages": 10
+},
+{
+"w": "deira|2015-01-27|2015-01-27|",
+"total": 27,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-01-27|2015-01-27|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-01-27|2015-01-27|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-01-27|2015-01-27|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2015-01-27|2015-01-27|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2015-01-27|2015-01-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-01-27|2015-01-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-barsha|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-01-27|2015-01-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2015-01-28|2015-01-28|",
+"total": 304,
+"pages": 7
+},
+{
+"w": "al-quoz|2015-01-27|2015-01-27|",
+"total": 308,
+"pages": 7
+},
+{
+"w": "dubai-investment-park-dip|2015-01-27|2015-01-27|",
+"total": 205,
+"pages": 5
+},
+{
+"w": "al-muhaisnah|2015-01-27|2015-01-27|",
+"total": 53,
+"pages": 2
+},
+{
+"w": "international-city|2015-01-27|2015-01-27|",
+"total": 57,
+"pages": 2
+}
+]
+}
