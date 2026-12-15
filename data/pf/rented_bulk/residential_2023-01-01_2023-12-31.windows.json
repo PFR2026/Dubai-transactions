@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2023-01-01",
 "end": "2023-12-31",
-"complete": false,
-"through": "2023-12-07",
-"rows": 27995,
-"requests": 739,
-"seconds": 622,
+"complete": true,
+"through": "2023-12-31",
+"rows": 29552,
+"requests": 778,
+"seconds": 632,
 "errors": [],
 "windows": [
 {
@@ -665,6 +665,36 @@
 {
 "w": "business-bay|2023-11-08|2023-11-08|&t=1",
 "total": 407,
+"pages": 9
+},
+{
+"w": "dubai|2023-12-26|2023-12-31|",
+"total": 279,
+"pages": 6
+},
+{
+"w": "dubai|2023-12-08|2023-12-13|",
+"total": 295,
+"pages": 6
+},
+{
+"w": "dubai|2023-12-20|2023-12-25|",
+"total": 243,
+"pages": 5
+},
+{
+"w": "dubai|2023-12-14|2023-12-16|",
+"total": 207,
+"pages": 5
+},
+{
+"w": "dubai|2023-12-17|2023-12-18|",
+"total": 108,
+"pages": 3
+},
+{
+"w": "dubai|2023-12-19|2023-12-19|",
+"total": 425,
 "pages": 9
 }
 ]
