@@ -1,0 +1,11874 @@
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2024-01-01",
+"end": "2024-03-31",
+"complete": false,
+"through": "2024-01-31",
+"rows": 55601,
+"requests": 2925,
+"seconds": 741,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2024-01-31|2024-01-31|",
+"total": 2571,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-30|2024-01-30|",
+"total": 2403,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-29|2024-01-29|",
+"total": 2470,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-31|2024-01-31|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-31|2024-01-31|&t=1",
+"total": 2299,
+"split": "location",
+"children_sum": 2299
+},
+{
+"w": "dubai|2024-01-31|2024-01-31|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-31|2024-01-31|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-31|2024-01-31|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-25|2024-01-25|",
+"total": 2204,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-31|2024-01-31|&t=45",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-26|2024-01-26|",
+"total": 1964,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-27|2024-01-27|",
+"total": 675,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-28|2024-01-28|",
+"total": 626,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-09|2024-01-09|",
+"total": 2448,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-11|2024-01-11|",
+"total": 2346,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-10|2024-01-10|",
+"total": 2410,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-12|2024-01-12|",
+"total": 1967,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-02|2024-01-02|",
+"total": 2114,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-13|2024-01-13|",
+"total": 760,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-14|2024-01-14|",
+"total": 658,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-03|2024-01-03|",
+"total": 2284,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-15|2024-01-15|",
+"total": 2331,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-04|2024-01-04|",
+"total": 2301,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-16|2024-01-16|",
+"total": 2425,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-06|2024-01-06|",
+"total": 834,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-05|2024-01-05|",
+"total": 1865,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-07|2024-01-07|",
+"total": 569,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-23|2024-01-23|",
+"total": 2295,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-21|2024-01-21|",
+"total": 627,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-24|2024-01-24|",
+"total": 2184,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-08|2024-01-08|",
+"total": 2493,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-22|2024-01-22|",
+"total": 2459,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-19|2024-01-19|",
+"total": 1937,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-17|2024-01-17|",
+"total": 2490,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-18|2024-01-18|",
+"total": 2197,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-20|2024-01-20|",
+"total": 607,
+"split": "type"
+},
+{
+"w": "dubai|2024-01-30|2024-01-30|&t=1",
+"total": 2174,
+"split": "location",
+"children_sum": 2174
+},
+{
+"w": "dubai|2024-01-30|2024-01-30|&t=10",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-30|2024-01-30|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-30|2024-01-30|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-30|2024-01-30|&t=45",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-30|2024-01-30|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-29|2024-01-29|&t=1",
+"total": 2230,
+"split": "location",
+"children_sum": 2230
+},
+{
+"w": "dubai|2024-01-29|2024-01-29|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-29|2024-01-29|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-29|2024-01-29|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-29|2024-01-29|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-29|2024-01-29|&t=45",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-31|2024-01-31|&t=35",
+"total": 257,
+"pages": 6
+},
+{
+"w": "arjan|2024-01-31|2024-01-31|&t=1",
+"total": 50,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-31|2024-01-31|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-31|2024-01-31|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-31|2024-01-31|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-31|2024-01-31|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-31|2024-01-31|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-31|2024-01-31|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-31|2024-01-31|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-31|2024-01-31|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-31|2024-01-31|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-31|2024-01-31|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-31|2024-01-31|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-31|2024-01-31|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-31|2024-01-31|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-31|2024-01-31|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-31|2024-01-31|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-31|2024-01-31|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-31|2024-01-31|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-31|2024-01-31|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-31|2024-01-31|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-31|2024-01-31|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-31|2024-01-31|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-31|2024-01-31|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-31|2024-01-31|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-31|2024-01-31|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-31|2024-01-31|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "majan|2024-01-31|2024-01-31|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-31|2024-01-31|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-31|2024-01-31|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-31|2024-01-31|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-31|2024-01-31|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-31|2024-01-31|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-31|2024-01-31|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-31|2024-01-31|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-31|2024-01-31|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-31|2024-01-31|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-31|2024-01-31|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-31|2024-01-31|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-31|2024-01-31|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-31|2024-01-31|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-31|2024-01-31|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-31|2024-01-31|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "greens|2024-01-31|2024-01-31|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2024-01-31|2024-01-31|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-31|2024-01-31|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-31|2024-01-31|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-31|2024-01-31|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-31|2024-01-31|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-31|2024-01-31|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-31|2024-01-31|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-31|2024-01-31|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-31|2024-01-31|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-31|2024-01-31|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-aweer|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-lisaili|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "hatta|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-waha-villas|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-31|2024-01-31|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bukadra|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2024-01-31|2024-01-31|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-25|2024-01-25|&t=1",
+"total": 2015,
+"split": "location",
+"children_sum": 2015
+},
+{
+"w": "dubai|2024-01-25|2024-01-25|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-25|2024-01-25|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-25|2024-01-25|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-25|2024-01-25|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-25|2024-01-25|&t=45",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-26|2024-01-26|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-26|2024-01-26|&t=1",
+"total": 1789,
+"split": "location",
+"children_sum": 1789
+},
+{
+"w": "dubai|2024-01-26|2024-01-26|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-26|2024-01-26|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-26|2024-01-26|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-26|2024-01-26|&t=45",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-27|2024-01-27|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-27|2024-01-27|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-27|2024-01-27|&t=35",
+"total": 43,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-27|2024-01-27|&t=1",
+"total": 631,
+"split": "location",
+"children_sum": 631
+},
+{
+"w": "dubai|2024-01-27|2024-01-27|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-27|2024-01-27|&t=45",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-27|2024-01-27|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-28|2024-01-28|&t=1",
+"total": 544,
+"split": "location",
+"children_sum": 544
+},
+{
+"w": "dubai|2024-01-28|2024-01-28|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-28|2024-01-28|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-28|2024-01-28|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-28|2024-01-28|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-28|2024-01-28|&t=45",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-09|2024-01-09|&t=1",
+"total": 2205,
+"split": "location",
+"children_sum": 2205
+},
+{
+"w": "dubai|2024-01-09|2024-01-09|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-09|2024-01-09|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-09|2024-01-09|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-09|2024-01-09|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-11|2024-01-11|&t=1",
+"total": 2149,
+"split": "location",
+"children_sum": 2149
+},
+{
+"w": "dubai|2024-01-11|2024-01-11|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-09|2024-01-09|&t=45",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-11|2024-01-11|&t=10",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-11|2024-01-11|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-11|2024-01-11|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-10|2024-01-10|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-11|2024-01-11|&t=45",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-10|2024-01-10|&t=1",
+"total": 2204,
+"split": "location",
+"children_sum": 2204
+},
+{
+"w": "dubai|2024-01-10|2024-01-10|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-10|2024-01-10|&t=10",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-10|2024-01-10|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-10|2024-01-10|&t=45",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-12|2024-01-12|&t=1",
+"total": 1773,
+"split": "location",
+"children_sum": 1773
+},
+{
+"w": "dubai|2024-01-12|2024-01-12|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-12|2024-01-12|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-12|2024-01-12|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-12|2024-01-12|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-12|2024-01-12|&t=45",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-02|2024-01-02|&t=1",
+"total": 1896,
+"split": "location",
+"children_sum": 1896
+},
+{
+"w": "dubai|2024-01-02|2024-01-02|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-02|2024-01-02|&t=10",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-02|2024-01-02|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-02|2024-01-02|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-01|2024-01-01|",
+"total": 87,
+"pages": 2
+},
+{
+"w": "dubai|2024-01-02|2024-01-02|&t=45",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-13|2024-01-13|&t=35",
+"total": 47,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-13|2024-01-13|&t=1",
+"total": 709,
+"split": "location",
+"children_sum": 709
+},
+{
+"w": "dubai|2024-01-13|2024-01-13|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-13|2024-01-13|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-13|2024-01-13|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-13|2024-01-13|&t=45",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-13|2024-01-13|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-14|2024-01-14|&t=1",
+"total": 601,
+"split": "location",
+"children_sum": 601
+},
+{
+"w": "dubai|2024-01-14|2024-01-14|&t=35",
+"total": 50,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-14|2024-01-14|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-14|2024-01-14|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-14|2024-01-14|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-14|2024-01-14|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-14|2024-01-14|&t=45",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-03|2024-01-03|&t=1",
+"total": 2081,
+"split": "location",
+"children_sum": 2081
+},
+{
+"w": "dubai|2024-01-03|2024-01-03|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-03|2024-01-03|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-03|2024-01-03|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-03|2024-01-03|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-03|2024-01-03|&t=45",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-15|2024-01-15|&t=1",
+"total": 2075,
+"split": "location",
+"children_sum": 2075
+},
+{
+"w": "dubai|2024-01-15|2024-01-15|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-15|2024-01-15|&t=20",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-15|2024-01-15|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-15|2024-01-15|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-15|2024-01-15|&t=45",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-04|2024-01-04|&t=1",
+"total": 2061,
+"split": "location",
+"children_sum": 2061
+},
+{
+"w": "dubai|2024-01-04|2024-01-04|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-04|2024-01-04|&t=10",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-04|2024-01-04|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-04|2024-01-04|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-04|2024-01-04|&t=45",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-16|2024-01-16|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-16|2024-01-16|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-16|2024-01-16|&t=1",
+"total": 2209,
+"split": "location",
+"children_sum": 2209
+},
+{
+"w": "dubai|2024-01-16|2024-01-16|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-06|2024-01-06|&t=1",
+"total": 780,
+"split": "location",
+"children_sum": 780
+},
+{
+"w": "dubai|2024-01-06|2024-01-06|&t=35",
+"total": 50,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-16|2024-01-16|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-16|2024-01-16|&t=45",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-06|2024-01-06|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-06|2024-01-06|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-06|2024-01-06|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-06|2024-01-06|&t=45",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-05|2024-01-05|&t=1",
+"total": 1694,
+"split": "location",
+"children_sum": 1694
+},
+{
+"w": "dubai|2024-01-06|2024-01-06|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-05|2024-01-05|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-05|2024-01-05|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-05|2024-01-05|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-05|2024-01-05|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-05|2024-01-05|&t=45",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-07|2024-01-07|&t=1",
+"total": 501,
+"split": "location",
+"children_sum": 501
+},
+{
+"w": "dubai|2024-01-07|2024-01-07|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-07|2024-01-07|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-07|2024-01-07|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-07|2024-01-07|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-23|2024-01-23|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-07|2024-01-07|&t=45",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-23|2024-01-23|&t=1",
+"total": 2075,
+"split": "location",
+"children_sum": 2075
+},
+{
+"w": "dubai|2024-01-23|2024-01-23|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-23|2024-01-23|&t=10",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-23|2024-01-23|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-23|2024-01-23|&t=45",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-21|2024-01-21|&t=1",
+"total": 554,
+"split": "location",
+"children_sum": 554
+},
+{
+"w": "dubai|2024-01-21|2024-01-21|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-21|2024-01-21|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-21|2024-01-21|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-21|2024-01-21|&t=45",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-21|2024-01-21|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-24|2024-01-24|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-24|2024-01-24|&t=1",
+"total": 1974,
+"split": "location",
+"children_sum": 1974
+},
+{
+"w": "dubai|2024-01-24|2024-01-24|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-24|2024-01-24|&t=10",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-24|2024-01-24|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-08|2024-01-08|&t=1",
+"total": 2256,
+"split": "location",
+"children_sum": 2256
+},
+{
+"w": "dubai|2024-01-24|2024-01-24|&t=45",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-08|2024-01-08|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-08|2024-01-08|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-08|2024-01-08|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-08|2024-01-08|&t=45",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-08|2024-01-08|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-22|2024-01-22|&t=1",
+"total": 2210,
+"split": "location",
+"children_sum": 2210
+},
+{
+"w": "dubai|2024-01-22|2024-01-22|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-22|2024-01-22|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-22|2024-01-22|&t=10",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-22|2024-01-22|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-22|2024-01-22|&t=45",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-19|2024-01-19|&t=1",
+"total": 1686,
+"split": "location",
+"children_sum": 1686
+},
+{
+"w": "dubai|2024-01-19|2024-01-19|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-19|2024-01-19|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-19|2024-01-19|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-17|2024-01-17|&t=1",
+"total": 2248,
+"split": "location",
+"children_sum": 2248
+},
+{
+"w": "dubai|2024-01-19|2024-01-19|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-17|2024-01-17|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-17|2024-01-17|&t=20",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-17|2024-01-17|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-17|2024-01-17|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-17|2024-01-17|&t=45",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-18|2024-01-18|&t=1",
+"total": 1955,
+"split": "location",
+"children_sum": 1955
+},
+{
+"w": "dubai|2024-01-18|2024-01-18|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-18|2024-01-18|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-18|2024-01-18|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-18|2024-01-18|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-18|2024-01-18|&t=45",
+"total": 37,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-20|2024-01-20|&t=35",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-20|2024-01-20|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-20|2024-01-20|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-20|2024-01-20|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-20|2024-01-20|&t=1",
+"total": 579,
+"split": "location",
+"children_sum": 579
+},
+{
+"w": "dubai|2024-01-20|2024-01-20|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-01-20|2024-01-20|&t=45",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-30|2024-01-30|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-30|2024-01-30|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-30|2024-01-30|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-30|2024-01-30|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-30|2024-01-30|&t=1",
+"total": 48,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-30|2024-01-30|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-30|2024-01-30|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-30|2024-01-30|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-30|2024-01-30|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-30|2024-01-30|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "majan|2024-01-30|2024-01-30|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-30|2024-01-30|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-30|2024-01-30|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-30|2024-01-30|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-30|2024-01-30|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-30|2024-01-30|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-30|2024-01-30|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-30|2024-01-30|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-30|2024-01-30|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-30|2024-01-30|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-30|2024-01-30|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-30|2024-01-30|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-30|2024-01-30|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-30|2024-01-30|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-30|2024-01-30|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-30|2024-01-30|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-30|2024-01-30|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-30|2024-01-30|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-30|2024-01-30|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-30|2024-01-30|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-30|2024-01-30|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-30|2024-01-30|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-30|2024-01-30|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-30|2024-01-30|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-30|2024-01-30|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-30|2024-01-30|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-30|2024-01-30|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-30|2024-01-30|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-30|2024-01-30|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "greens|2024-01-30|2024-01-30|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-30|2024-01-30|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-30|2024-01-30|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-30|2024-01-30|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-30|2024-01-30|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-30|2024-01-30|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-30|2024-01-30|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-30|2024-01-30|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-30|2024-01-30|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-30|2024-01-30|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-30|2024-01-30|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-30|2024-01-30|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "bukadra|2024-01-30|2024-01-30|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-30|2024-01-30|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-30|2024-01-30|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-30|2024-01-30|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2024-01-30|2024-01-30|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-30|2024-01-30|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-30|2024-01-30|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-30|2024-01-30|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-30|2024-01-30|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2024-01-30|2024-01-30|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-30|2024-01-30|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-30|2024-01-30|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-30|2024-01-30|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-30|2024-01-30|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-30|2024-01-30|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-30|2024-01-30|&t=35",
+"total": 210,
+"pages": 5
+},
+{
+"w": "al-barsha|2024-01-29|2024-01-29|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-29|2024-01-29|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-29|2024-01-29|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-29|2024-01-29|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-29|2024-01-29|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-29|2024-01-29|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-29|2024-01-29|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-29|2024-01-29|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-29|2024-01-29|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-29|2024-01-29|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-29|2024-01-29|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-29|2024-01-29|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-29|2024-01-29|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-29|2024-01-29|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-29|2024-01-29|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-29|2024-01-29|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-29|2024-01-29|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-29|2024-01-29|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-29|2024-01-29|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-29|2024-01-29|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "majan|2024-01-29|2024-01-29|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-29|2024-01-29|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-29|2024-01-29|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-29|2024-01-29|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-29|2024-01-29|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-29|2024-01-29|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-29|2024-01-29|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-29|2024-01-29|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-29|2024-01-29|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-29|2024-01-29|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-29|2024-01-29|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-29|2024-01-29|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-29|2024-01-29|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-29|2024-01-29|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-29|2024-01-29|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-29|2024-01-29|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-29|2024-01-29|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-29|2024-01-29|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-29|2024-01-29|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "greens|2024-01-29|2024-01-29|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-29|2024-01-29|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-29|2024-01-29|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-29|2024-01-29|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-29|2024-01-29|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-29|2024-01-29|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-29|2024-01-29|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-29|2024-01-29|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-29|2024-01-29|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-29|2024-01-29|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-29|2024-01-29|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-waha-villas|2024-01-29|2024-01-29|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-29|2024-01-29|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-29|2024-01-29|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-29|2024-01-29|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-29|2024-01-29|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-29|2024-01-29|&t=35",
+"total": 229,
+"pages": 5
+},
+{
+"w": "deira|2024-01-31|2024-01-31|&t=1",
+"total": 243,
+"pages": 5
+},
+{
+"w": "international-city|2024-01-31|2024-01-31|&t=1",
+"total": 117,
+"pages": 3
+},
+{
+"w": "bur-dubai|2024-01-31|2024-01-31|&t=1",
+"total": 283,
+"pages": 6
+},
+{
+"w": "al-nahda|2024-01-31|2024-01-31|&t=1",
+"total": 115,
+"pages": 3
+},
+{
+"w": "al-qusais|2024-01-31|2024-01-31|&t=1",
+"total": 97,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-31|2024-01-31|&t=1",
+"total": 89,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-31|2024-01-31|&t=1",
+"total": 65,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-31|2024-01-31|&t=1",
+"total": 67,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-31|2024-01-31|&t=1",
+"total": 83,
+"pages": 2
+},
+{
+"w": "al-barsha|2024-01-25|2024-01-25|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-25|2024-01-25|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-25|2024-01-25|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-25|2024-01-25|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-25|2024-01-25|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-25|2024-01-25|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-25|2024-01-25|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-25|2024-01-25|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-25|2024-01-25|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-25|2024-01-25|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-25|2024-01-25|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-25|2024-01-25|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-25|2024-01-25|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-25|2024-01-25|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-25|2024-01-25|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-25|2024-01-25|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-25|2024-01-25|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-25|2024-01-25|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-25|2024-01-25|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-25|2024-01-25|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-25|2024-01-25|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-25|2024-01-25|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-25|2024-01-25|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "majan|2024-01-25|2024-01-25|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-25|2024-01-25|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-25|2024-01-25|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-25|2024-01-25|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-25|2024-01-25|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-25|2024-01-25|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-25|2024-01-25|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-25|2024-01-25|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-25|2024-01-25|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-25|2024-01-25|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-25|2024-01-25|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-25|2024-01-25|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-25|2024-01-25|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-25|2024-01-25|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-25|2024-01-25|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-25|2024-01-25|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-25|2024-01-25|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-25|2024-01-25|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-25|2024-01-25|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-25|2024-01-25|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-25|2024-01-25|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-25|2024-01-25|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-25|2024-01-25|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-25|2024-01-25|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-25|2024-01-25|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-25|2024-01-25|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-25|2024-01-25|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-25|2024-01-25|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-25|2024-01-25|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "greens|2024-01-25|2024-01-25|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-25|2024-01-25|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-25|2024-01-25|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-25|2024-01-25|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-25|2024-01-25|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-25|2024-01-25|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-25|2024-01-25|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-25|2024-01-25|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-rowaiyah-3|2024-01-25|2024-01-25|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-lisaili|2024-01-25|2024-01-25|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-waha-villas|2024-01-25|2024-01-25|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-25|2024-01-25|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-25|2024-01-25|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-sustainable-city|2024-01-25|2024-01-25|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "layan-community|2024-01-25|2024-01-25|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-25|2024-01-25|&t=35",
+"total": 180,
+"pages": 4
+},
+{
+"w": "dubai|2024-01-26|2024-01-26|&t=35",
+"total": 168,
+"pages": 4
+},
+{
+"w": "al-quoz|2024-01-26|2024-01-26|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-26|2024-01-26|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-26|2024-01-26|&t=1",
+"total": 48,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-26|2024-01-26|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-26|2024-01-26|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-26|2024-01-26|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-26|2024-01-26|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-26|2024-01-26|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-26|2024-01-26|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-26|2024-01-26|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-26|2024-01-26|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-26|2024-01-26|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-26|2024-01-26|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-26|2024-01-26|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-26|2024-01-26|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-26|2024-01-26|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-26|2024-01-26|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-26|2024-01-26|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-26|2024-01-26|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-26|2024-01-26|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-26|2024-01-26|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-26|2024-01-26|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "majan|2024-01-26|2024-01-26|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-26|2024-01-26|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-26|2024-01-26|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-26|2024-01-26|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-26|2024-01-26|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-26|2024-01-26|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-26|2024-01-26|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-26|2024-01-26|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-26|2024-01-26|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-26|2024-01-26|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-26|2024-01-26|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-26|2024-01-26|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-26|2024-01-26|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-26|2024-01-26|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-26|2024-01-26|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-26|2024-01-26|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-26|2024-01-26|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-26|2024-01-26|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "greens|2024-01-26|2024-01-26|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-26|2024-01-26|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-26|2024-01-26|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-26|2024-01-26|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-26|2024-01-26|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-26|2024-01-26|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "the-sustainable-city|2024-01-26|2024-01-26|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-26|2024-01-26|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-26|2024-01-26|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-26|2024-01-26|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-26|2024-01-26|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-26|2024-01-26|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-26|2024-01-26|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-26|2024-01-26|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-26|2024-01-26|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-waha-villas|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-lisaili|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "layan-community|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2024-01-26|2024-01-26|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2024-01-27|2024-01-27|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "al-nahda|2024-01-27|2024-01-27|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-27|2024-01-27|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-27|2024-01-27|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-27|2024-01-27|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-qusais|2024-01-27|2024-01-27|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-27|2024-01-27|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-27|2024-01-27|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-27|2024-01-27|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-27|2024-01-27|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-27|2024-01-27|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-27|2024-01-27|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-27|2024-01-27|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-27|2024-01-27|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-27|2024-01-27|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-27|2024-01-27|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-27|2024-01-27|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-27|2024-01-27|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-27|2024-01-27|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-27|2024-01-27|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-27|2024-01-27|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "majan|2024-01-27|2024-01-27|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-27|2024-01-27|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-27|2024-01-27|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-27|2024-01-27|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-27|2024-01-27|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-27|2024-01-27|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-27|2024-01-27|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-27|2024-01-27|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-27|2024-01-27|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-27|2024-01-27|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-27|2024-01-27|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-27|2024-01-27|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-27|2024-01-27|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-27|2024-01-27|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-27|2024-01-27|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-27|2024-01-27|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-27|2024-01-27|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-27|2024-01-27|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-27|2024-01-27|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-27|2024-01-27|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-27|2024-01-27|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-27|2024-01-27|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-27|2024-01-27|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-nahda|2024-01-28|2024-01-28|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-28|2024-01-28|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-28|2024-01-28|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "al-qusais|2024-01-28|2024-01-28|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-28|2024-01-28|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-28|2024-01-28|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-28|2024-01-28|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-28|2024-01-28|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "international-city|2024-01-28|2024-01-28|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2024-01-28|2024-01-28|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-28|2024-01-28|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-28|2024-01-28|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-28|2024-01-28|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-28|2024-01-28|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-28|2024-01-28|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-28|2024-01-28|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-28|2024-01-28|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-28|2024-01-28|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-28|2024-01-28|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-28|2024-01-28|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-28|2024-01-28|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-28|2024-01-28|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-28|2024-01-28|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-28|2024-01-28|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-28|2024-01-28|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-28|2024-01-28|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-28|2024-01-28|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-28|2024-01-28|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-28|2024-01-28|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-28|2024-01-28|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-28|2024-01-28|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "greens|2024-01-28|2024-01-28|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-28|2024-01-28|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-28|2024-01-28|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-28|2024-01-28|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-28|2024-01-28|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-28|2024-01-28|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-28|2024-01-28|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "majan|2024-01-28|2024-01-28|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-28|2024-01-28|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-28|2024-01-28|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-28|2024-01-28|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-28|2024-01-28|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-28|2024-01-28|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-28|2024-01-28|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-28|2024-01-28|&t=35",
+"total": 74,
+"pages": 2
+},
+{
+"w": "al-warqa-a|2024-01-09|2024-01-09|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-09|2024-01-09|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-09|2024-01-09|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-09|2024-01-09|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-09|2024-01-09|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-09|2024-01-09|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-09|2024-01-09|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-09|2024-01-09|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-09|2024-01-09|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-09|2024-01-09|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-09|2024-01-09|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-09|2024-01-09|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-09|2024-01-09|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-09|2024-01-09|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-09|2024-01-09|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-09|2024-01-09|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-09|2024-01-09|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-09|2024-01-09|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-09|2024-01-09|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-09|2024-01-09|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-09|2024-01-09|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-09|2024-01-09|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-09|2024-01-09|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-09|2024-01-09|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-09|2024-01-09|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-09|2024-01-09|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-09|2024-01-09|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-09|2024-01-09|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-09|2024-01-09|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-09|2024-01-09|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-09|2024-01-09|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-09|2024-01-09|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-09|2024-01-09|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-09|2024-01-09|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-09|2024-01-09|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-09|2024-01-09|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-09|2024-01-09|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "majan|2024-01-09|2024-01-09|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-09|2024-01-09|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-09|2024-01-09|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-09|2024-01-09|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-09|2024-01-09|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-09|2024-01-09|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-09|2024-01-09|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-09|2024-01-09|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "greens|2024-01-09|2024-01-09|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-09|2024-01-09|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-09|2024-01-09|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-09|2024-01-09|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-09|2024-01-09|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-aweer|2024-01-09|2024-01-09|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-09|2024-01-09|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-09|2024-01-09|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-09|2024-01-09|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-09|2024-01-09|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-09|2024-01-09|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-09|2024-01-09|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-09|2024-01-09|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-09|2024-01-09|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "layan-community|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mudon|2024-01-09|2024-01-09|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-09|2024-01-09|&t=35",
+"total": 229,
+"pages": 5
+},
+{
+"w": "al-warqa-a|2024-01-11|2024-01-11|&t=1",
+"total": 50,
+"pages": 1
+},
+{
+"w": "majan|2024-01-11|2024-01-11|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-11|2024-01-11|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-11|2024-01-11|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-11|2024-01-11|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-11|2024-01-11|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-11|2024-01-11|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-11|2024-01-11|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-11|2024-01-11|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-11|2024-01-11|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-11|2024-01-11|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-11|2024-01-11|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-11|2024-01-11|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-11|2024-01-11|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-11|2024-01-11|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-11|2024-01-11|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-11|2024-01-11|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-11|2024-01-11|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-11|2024-01-11|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-11|2024-01-11|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-11|2024-01-11|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-11|2024-01-11|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-11|2024-01-11|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-11|2024-01-11|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-11|2024-01-11|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-11|2024-01-11|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-11|2024-01-11|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-11|2024-01-11|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-11|2024-01-11|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-11|2024-01-11|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-11|2024-01-11|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-11|2024-01-11|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-11|2024-01-11|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-11|2024-01-11|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "greens|2024-01-11|2024-01-11|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-11|2024-01-11|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-11|2024-01-11|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-11|2024-01-11|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-11|2024-01-11|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-11|2024-01-11|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-11|2024-01-11|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-11|2024-01-11|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-11|2024-01-11|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-11|2024-01-11|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-11|2024-01-11|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-11|2024-01-11|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-11|2024-01-11|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-11|2024-01-11|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-11|2024-01-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-11|2024-01-11|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-11|2024-01-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-11|2024-01-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-11|2024-01-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-11|2024-01-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-11|2024-01-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-11|2024-01-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rowaiyah-3|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "layan-community|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-sustainable-city|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-11|2024-01-11|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-11|2024-01-11|&t=35",
+"total": 186,
+"pages": 4
+},
+{
+"w": "dubai|2024-01-10|2024-01-10|&t=35",
+"total": 192,
+"pages": 4
+},
+{
+"w": "jumeirah-village-circle|2024-01-10|2024-01-10|&t=1",
+"total": 50,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-10|2024-01-10|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-10|2024-01-10|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-10|2024-01-10|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-10|2024-01-10|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-10|2024-01-10|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-10|2024-01-10|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-10|2024-01-10|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-10|2024-01-10|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-10|2024-01-10|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-10|2024-01-10|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-10|2024-01-10|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-10|2024-01-10|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-10|2024-01-10|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-10|2024-01-10|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-10|2024-01-10|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-10|2024-01-10|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-10|2024-01-10|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-10|2024-01-10|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-10|2024-01-10|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-10|2024-01-10|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-10|2024-01-10|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "majan|2024-01-10|2024-01-10|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-10|2024-01-10|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-10|2024-01-10|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-10|2024-01-10|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-10|2024-01-10|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-10|2024-01-10|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-10|2024-01-10|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-10|2024-01-10|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-10|2024-01-10|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-10|2024-01-10|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "greens|2024-01-10|2024-01-10|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-10|2024-01-10|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-10|2024-01-10|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-10|2024-01-10|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-10|2024-01-10|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-10|2024-01-10|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-10|2024-01-10|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-10|2024-01-10|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-10|2024-01-10|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-10|2024-01-10|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-10|2024-01-10|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-10|2024-01-10|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2024-01-10|2024-01-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-10|2024-01-10|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-10|2024-01-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-10|2024-01-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-10|2024-01-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-10|2024-01-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-10|2024-01-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-10|2024-01-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-10|2024-01-10|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-10|2024-01-10|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-12|2024-01-12|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-12|2024-01-12|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-12|2024-01-12|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-12|2024-01-12|&t=1",
+"total": 48,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-12|2024-01-12|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-12|2024-01-12|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-12|2024-01-12|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-12|2024-01-12|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-12|2024-01-12|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-12|2024-01-12|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-12|2024-01-12|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-12|2024-01-12|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-12|2024-01-12|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-12|2024-01-12|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-12|2024-01-12|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-12|2024-01-12|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-12|2024-01-12|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-12|2024-01-12|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-12|2024-01-12|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-12|2024-01-12|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-12|2024-01-12|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-12|2024-01-12|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-12|2024-01-12|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-12|2024-01-12|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-12|2024-01-12|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-12|2024-01-12|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-12|2024-01-12|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-12|2024-01-12|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-12|2024-01-12|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-12|2024-01-12|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-12|2024-01-12|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-12|2024-01-12|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-12|2024-01-12|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "greens|2024-01-12|2024-01-12|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-12|2024-01-12|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-12|2024-01-12|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-12|2024-01-12|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-12|2024-01-12|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-12|2024-01-12|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-12|2024-01-12|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-12|2024-01-12|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-12|2024-01-12|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-12|2024-01-12|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "majan|2024-01-12|2024-01-12|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-12|2024-01-12|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-12|2024-01-12|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-12|2024-01-12|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-12|2024-01-12|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-12|2024-01-12|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-12|2024-01-12|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-12|2024-01-12|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-12|2024-01-12|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-12|2024-01-12|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-12|2024-01-12|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-12|2024-01-12|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-12|2024-01-12|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-12|2024-01-12|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-12|2024-01-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-12|2024-01-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "layan-community|2024-01-12|2024-01-12|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-12|2024-01-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-12|2024-01-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-12|2024-01-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-12|2024-01-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2024-01-12|2024-01-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-12|2024-01-12|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-12|2024-01-12|&t=35",
+"total": 184,
+"pages": 4
+},
+{
+"w": "al-warqa-a|2024-01-02|2024-01-02|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-02|2024-01-02|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-02|2024-01-02|&t=1",
+"total": 42,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-02|2024-01-02|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-02|2024-01-02|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-02|2024-01-02|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-02|2024-01-02|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-02|2024-01-02|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-02|2024-01-02|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-02|2024-01-02|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-02|2024-01-02|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-02|2024-01-02|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-02|2024-01-02|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-02|2024-01-02|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-02|2024-01-02|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-02|2024-01-02|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-02|2024-01-02|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-02|2024-01-02|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-02|2024-01-02|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-02|2024-01-02|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-02|2024-01-02|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "majan|2024-01-02|2024-01-02|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-02|2024-01-02|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-02|2024-01-02|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "greens|2024-01-02|2024-01-02|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-02|2024-01-02|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-02|2024-01-02|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-02|2024-01-02|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-02|2024-01-02|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-02|2024-01-02|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-02|2024-01-02|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-02|2024-01-02|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-02|2024-01-02|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-02|2024-01-02|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-02|2024-01-02|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-02|2024-01-02|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-02|2024-01-02|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-02|2024-01-02|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-02|2024-01-02|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-02|2024-01-02|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-02|2024-01-02|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-02|2024-01-02|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-02|2024-01-02|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-02|2024-01-02|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-02|2024-01-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-02|2024-01-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-02|2024-01-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-02|2024-01-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-02|2024-01-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-02|2024-01-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-02|2024-01-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-02|2024-01-02|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-02|2024-01-02|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-02|2024-01-02|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-lisaili|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-sustainable-city|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-02|2024-01-02|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-02|2024-01-02|&t=35",
+"total": 203,
+"pages": 5
+},
+{
+"w": "al-qusais|2024-01-13|2024-01-13|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "international-city|2024-01-13|2024-01-13|&t=1",
+"total": 50,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-13|2024-01-13|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-13|2024-01-13|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-13|2024-01-13|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-13|2024-01-13|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-13|2024-01-13|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-13|2024-01-13|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2024-01-13|2024-01-13|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-13|2024-01-13|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-13|2024-01-13|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-13|2024-01-13|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-13|2024-01-13|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-13|2024-01-13|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-13|2024-01-13|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-13|2024-01-13|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-13|2024-01-13|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-13|2024-01-13|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-13|2024-01-13|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-13|2024-01-13|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-13|2024-01-13|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-13|2024-01-13|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-13|2024-01-13|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-13|2024-01-13|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-13|2024-01-13|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-13|2024-01-13|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-13|2024-01-13|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-13|2024-01-13|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-13|2024-01-13|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-13|2024-01-13|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "majan|2024-01-13|2024-01-13|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-13|2024-01-13|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-13|2024-01-13|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-13|2024-01-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-13|2024-01-13|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-14|2024-01-14|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-14|2024-01-14|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-14|2024-01-14|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-14|2024-01-14|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2024-01-14|2024-01-14|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-qusais|2024-01-14|2024-01-14|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-14|2024-01-14|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "international-city|2024-01-14|2024-01-14|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-14|2024-01-14|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-14|2024-01-14|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-14|2024-01-14|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-14|2024-01-14|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-14|2024-01-14|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-14|2024-01-14|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-14|2024-01-14|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-14|2024-01-14|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-14|2024-01-14|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-14|2024-01-14|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-14|2024-01-14|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-14|2024-01-14|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-14|2024-01-14|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-14|2024-01-14|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-14|2024-01-14|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-14|2024-01-14|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-14|2024-01-14|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-14|2024-01-14|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-14|2024-01-14|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-14|2024-01-14|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-14|2024-01-14|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-14|2024-01-14|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "greens|2024-01-14|2024-01-14|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-14|2024-01-14|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "majan|2024-01-14|2024-01-14|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-14|2024-01-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-14|2024-01-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-14|2024-01-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-14|2024-01-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-14|2024-01-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-14|2024-01-14|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-14|2024-01-14|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-14|2024-01-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-14|2024-01-14|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-14|2024-01-14|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-14|2024-01-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-14|2024-01-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-14|2024-01-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-14|2024-01-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-14|2024-01-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-14|2024-01-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-14|2024-01-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-03|2024-01-03|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-03|2024-01-03|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-03|2024-01-03|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-03|2024-01-03|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-03|2024-01-03|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-03|2024-01-03|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-03|2024-01-03|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-03|2024-01-03|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-03|2024-01-03|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-03|2024-01-03|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-03|2024-01-03|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-03|2024-01-03|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-03|2024-01-03|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-03|2024-01-03|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-03|2024-01-03|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-03|2024-01-03|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-03|2024-01-03|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-03|2024-01-03|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-03|2024-01-03|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-03|2024-01-03|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-03|2024-01-03|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-03|2024-01-03|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-03|2024-01-03|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-03|2024-01-03|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-03|2024-01-03|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-03|2024-01-03|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-03|2024-01-03|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-03|2024-01-03|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-03|2024-01-03|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-03|2024-01-03|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-03|2024-01-03|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-03|2024-01-03|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-03|2024-01-03|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-03|2024-01-03|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-03|2024-01-03|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "majan|2024-01-03|2024-01-03|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-03|2024-01-03|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-03|2024-01-03|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-03|2024-01-03|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-03|2024-01-03|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-03|2024-01-03|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-03|2024-01-03|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-03|2024-01-03|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-03|2024-01-03|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-03|2024-01-03|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-03|2024-01-03|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-03|2024-01-03|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-03|2024-01-03|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-03|2024-01-03|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "greens|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-sustainable-city|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-03|2024-01-03|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-lisaili|2024-01-03|2024-01-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-waha-villas|2024-01-03|2024-01-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-03|2024-01-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-03|2024-01-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-03|2024-01-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-03|2024-01-03|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-03|2024-01-03|&t=35",
+"total": 198,
+"pages": 4
+},
+{
+"w": "al-quoz|2024-01-15|2024-01-15|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-15|2024-01-15|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-15|2024-01-15|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-15|2024-01-15|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-15|2024-01-15|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-15|2024-01-15|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-15|2024-01-15|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-15|2024-01-15|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-15|2024-01-15|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-15|2024-01-15|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-15|2024-01-15|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-15|2024-01-15|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-15|2024-01-15|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-15|2024-01-15|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-15|2024-01-15|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-15|2024-01-15|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-15|2024-01-15|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-15|2024-01-15|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-15|2024-01-15|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-15|2024-01-15|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-15|2024-01-15|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-15|2024-01-15|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-15|2024-01-15|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-15|2024-01-15|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-15|2024-01-15|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-15|2024-01-15|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-15|2024-01-15|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-15|2024-01-15|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-15|2024-01-15|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-15|2024-01-15|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-15|2024-01-15|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "majan|2024-01-15|2024-01-15|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-15|2024-01-15|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-15|2024-01-15|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-15|2024-01-15|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "greens|2024-01-15|2024-01-15|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-15|2024-01-15|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-15|2024-01-15|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-15|2024-01-15|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-15|2024-01-15|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-15|2024-01-15|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-15|2024-01-15|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-15|2024-01-15|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-15|2024-01-15|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-15|2024-01-15|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-15|2024-01-15|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-15|2024-01-15|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-15|2024-01-15|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-15|2024-01-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2024-01-15|2024-01-15|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-15|2024-01-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-15|2024-01-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-15|2024-01-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-15|2024-01-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-15|2024-01-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-15|2024-01-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-15|2024-01-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-15|2024-01-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-15|2024-01-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-15|2024-01-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-15|2024-01-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-15|2024-01-15|&t=35",
+"total": 246,
+"pages": 5
+},
+{
+"w": "al-barsha|2024-01-04|2024-01-04|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-04|2024-01-04|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-04|2024-01-04|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-04|2024-01-04|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-04|2024-01-04|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-04|2024-01-04|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-04|2024-01-04|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-04|2024-01-04|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-04|2024-01-04|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-04|2024-01-04|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-04|2024-01-04|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-04|2024-01-04|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-04|2024-01-04|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-04|2024-01-04|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-04|2024-01-04|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-04|2024-01-04|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-04|2024-01-04|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-04|2024-01-04|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-04|2024-01-04|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-04|2024-01-04|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-04|2024-01-04|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-04|2024-01-04|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-04|2024-01-04|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-04|2024-01-04|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-04|2024-01-04|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-04|2024-01-04|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-04|2024-01-04|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-04|2024-01-04|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-04|2024-01-04|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-04|2024-01-04|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-04|2024-01-04|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-04|2024-01-04|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "majan|2024-01-04|2024-01-04|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-04|2024-01-04|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-04|2024-01-04|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-04|2024-01-04|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-04|2024-01-04|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-04|2024-01-04|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-04|2024-01-04|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-04|2024-01-04|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-04|2024-01-04|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-04|2024-01-04|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-04|2024-01-04|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2024-01-04|2024-01-04|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-04|2024-01-04|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "greens|2024-01-04|2024-01-04|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-04|2024-01-04|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-04|2024-01-04|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-04|2024-01-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-04|2024-01-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-04|2024-01-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-04|2024-01-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-04|2024-01-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-04|2024-01-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-04|2024-01-04|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-waha-villas|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "bukadra|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mudon|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2024-01-04|2024-01-04|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-04|2024-01-04|&t=35",
+"total": 226,
+"pages": 5
+},
+{
+"w": "al-quoz|2024-01-16|2024-01-16|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-16|2024-01-16|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-16|2024-01-16|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-16|2024-01-16|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-16|2024-01-16|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-16|2024-01-16|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-16|2024-01-16|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-16|2024-01-16|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-16|2024-01-16|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-16|2024-01-16|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-16|2024-01-16|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-16|2024-01-16|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-16|2024-01-16|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-16|2024-01-16|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-16|2024-01-16|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-16|2024-01-16|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-16|2024-01-16|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-16|2024-01-16|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-16|2024-01-16|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "majan|2024-01-16|2024-01-16|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-16|2024-01-16|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-16|2024-01-16|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-16|2024-01-16|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-16|2024-01-16|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-16|2024-01-16|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-16|2024-01-16|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-16|2024-01-16|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-16|2024-01-16|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-16|2024-01-16|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-16|2024-01-16|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-16|2024-01-16|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-16|2024-01-16|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-16|2024-01-16|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-16|2024-01-16|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-16|2024-01-16|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-16|2024-01-16|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-16|2024-01-16|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-16|2024-01-16|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-16|2024-01-16|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-16|2024-01-16|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-16|2024-01-16|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-16|2024-01-16|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-16|2024-01-16|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-16|2024-01-16|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-16|2024-01-16|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-16|2024-01-16|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-16|2024-01-16|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2024-01-16|2024-01-16|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-16|2024-01-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-16|2024-01-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-16|2024-01-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-16|2024-01-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-16|2024-01-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "greens|2024-01-16|2024-01-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-16|2024-01-16|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-16|2024-01-16|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-16|2024-01-16|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-16|2024-01-16|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-16|2024-01-16|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-16|2024-01-16|&t=35",
+"total": 206,
+"pages": 5
+},
+{
+"w": "discovery-gardens|2024-01-06|2024-01-06|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-nahda|2024-01-06|2024-01-06|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "al-qusais|2024-01-06|2024-01-06|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-06|2024-01-06|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-06|2024-01-06|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-06|2024-01-06|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-06|2024-01-06|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-06|2024-01-06|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-06|2024-01-06|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2024-01-06|2024-01-06|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-06|2024-01-06|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-06|2024-01-06|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-06|2024-01-06|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-06|2024-01-06|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-06|2024-01-06|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-06|2024-01-06|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-06|2024-01-06|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-06|2024-01-06|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-06|2024-01-06|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-06|2024-01-06|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-06|2024-01-06|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-06|2024-01-06|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-06|2024-01-06|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-06|2024-01-06|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-06|2024-01-06|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-06|2024-01-06|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-06|2024-01-06|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-06|2024-01-06|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-06|2024-01-06|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-06|2024-01-06|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-06|2024-01-06|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-06|2024-01-06|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-06|2024-01-06|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-06|2024-01-06|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-06|2024-01-06|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-06|2024-01-06|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "greens|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "majan|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-06|2024-01-06|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-05|2024-01-05|&t=1",
+"total": 45,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-05|2024-01-05|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-05|2024-01-05|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-05|2024-01-05|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-05|2024-01-05|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-05|2024-01-05|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-05|2024-01-05|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-05|2024-01-05|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-05|2024-01-05|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-05|2024-01-05|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-05|2024-01-05|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-05|2024-01-05|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-05|2024-01-05|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-05|2024-01-05|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-05|2024-01-05|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-05|2024-01-05|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-05|2024-01-05|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-05|2024-01-05|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-05|2024-01-05|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-05|2024-01-05|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-05|2024-01-05|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-05|2024-01-05|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-05|2024-01-05|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-05|2024-01-05|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-05|2024-01-05|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "greens|2024-01-05|2024-01-05|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-05|2024-01-05|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-05|2024-01-05|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-05|2024-01-05|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-05|2024-01-05|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-05|2024-01-05|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-05|2024-01-05|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-05|2024-01-05|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "majan|2024-01-05|2024-01-05|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-05|2024-01-05|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-05|2024-01-05|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-05|2024-01-05|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-05|2024-01-05|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-05|2024-01-05|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-05|2024-01-05|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-05|2024-01-05|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-05|2024-01-05|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-05|2024-01-05|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-05|2024-01-05|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-05|2024-01-05|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-05|2024-01-05|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-05|2024-01-05|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-05|2024-01-05|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-05|2024-01-05|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-05|2024-01-05|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-05|2024-01-05|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-05|2024-01-05|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-05|2024-01-05|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-05|2024-01-05|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-05|2024-01-05|&t=35",
+"total": 162,
+"pages": 4
+},
+{
+"w": "bur-dubai|2024-01-07|2024-01-07|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-nahda|2024-01-07|2024-01-07|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-07|2024-01-07|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-07|2024-01-07|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-07|2024-01-07|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "international-city|2024-01-07|2024-01-07|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2024-01-07|2024-01-07|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-07|2024-01-07|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-07|2024-01-07|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-07|2024-01-07|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-07|2024-01-07|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-07|2024-01-07|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-07|2024-01-07|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-07|2024-01-07|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-07|2024-01-07|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-qusais|2024-01-07|2024-01-07|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-07|2024-01-07|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-07|2024-01-07|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-07|2024-01-07|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-07|2024-01-07|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-07|2024-01-07|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-07|2024-01-07|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-07|2024-01-07|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-07|2024-01-07|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-07|2024-01-07|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-07|2024-01-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-07|2024-01-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-07|2024-01-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-07|2024-01-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-07|2024-01-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-07|2024-01-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-07|2024-01-07|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-07|2024-01-07|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-07|2024-01-07|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "greens|2024-01-07|2024-01-07|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-07|2024-01-07|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-07|2024-01-07|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-07|2024-01-07|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "majan|2024-01-07|2024-01-07|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-07|2024-01-07|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-07|2024-01-07|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-07|2024-01-07|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-07|2024-01-07|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-07|2024-01-07|&t=35",
+"total": 65,
+"pages": 2
+},
+{
+"w": "umm-suqeim|2024-01-07|2024-01-07|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-23|2024-01-23|&t=1",
+"total": 50,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-23|2024-01-23|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-23|2024-01-23|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-23|2024-01-23|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-23|2024-01-23|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-23|2024-01-23|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-23|2024-01-23|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-23|2024-01-23|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-23|2024-01-23|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-23|2024-01-23|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-23|2024-01-23|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-23|2024-01-23|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-23|2024-01-23|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-23|2024-01-23|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-23|2024-01-23|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-23|2024-01-23|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-23|2024-01-23|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-23|2024-01-23|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-23|2024-01-23|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-23|2024-01-23|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-23|2024-01-23|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "majan|2024-01-23|2024-01-23|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-23|2024-01-23|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-23|2024-01-23|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-23|2024-01-23|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-23|2024-01-23|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-23|2024-01-23|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-23|2024-01-23|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-23|2024-01-23|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-23|2024-01-23|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-23|2024-01-23|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-23|2024-01-23|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-23|2024-01-23|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-23|2024-01-23|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-23|2024-01-23|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-23|2024-01-23|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-23|2024-01-23|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-23|2024-01-23|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-23|2024-01-23|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-23|2024-01-23|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-23|2024-01-23|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "greens|2024-01-23|2024-01-23|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-23|2024-01-23|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-23|2024-01-23|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-23|2024-01-23|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-23|2024-01-23|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-23|2024-01-23|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-23|2024-01-23|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-23|2024-01-23|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-23|2024-01-23|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-23|2024-01-23|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-23|2024-01-23|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-23|2024-01-23|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-23|2024-01-23|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-waha-villas|2024-01-23|2024-01-23|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-23|2024-01-23|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-23|2024-01-23|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-23|2024-01-23|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-23|2024-01-23|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-23|2024-01-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-23|2024-01-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-23|2024-01-23|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-23|2024-01-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-23|2024-01-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-23|2024-01-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2024-01-23|2024-01-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-23|2024-01-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-23|2024-01-23|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-21|2024-01-21|&t=35",
+"total": 70,
+"pages": 2
+},
+{
+"w": "dubai|2024-01-23|2024-01-23|&t=35",
+"total": 210,
+"pages": 5
+},
+{
+"w": "al-nahda|2024-01-21|2024-01-21|&t=1",
+"total": 32,
+"pages": 1
+},
+{
+"w": "bur-dubai|2024-01-21|2024-01-21|&t=1",
+"total": 48,
+"pages": 1
+},
+{
+"w": "international-city|2024-01-21|2024-01-21|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-21|2024-01-21|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-21|2024-01-21|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "al-qusais|2024-01-21|2024-01-21|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-21|2024-01-21|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-21|2024-01-21|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2024-01-21|2024-01-21|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-21|2024-01-21|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-21|2024-01-21|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-21|2024-01-21|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-21|2024-01-21|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-21|2024-01-21|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-21|2024-01-21|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-21|2024-01-21|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-21|2024-01-21|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-21|2024-01-21|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-21|2024-01-21|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-21|2024-01-21|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-21|2024-01-21|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-21|2024-01-21|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-21|2024-01-21|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-21|2024-01-21|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-21|2024-01-21|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-21|2024-01-21|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-21|2024-01-21|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-21|2024-01-21|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-21|2024-01-21|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-21|2024-01-21|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-21|2024-01-21|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-21|2024-01-21|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "greens|2024-01-21|2024-01-21|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-21|2024-01-21|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-21|2024-01-21|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-21|2024-01-21|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-21|2024-01-21|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-21|2024-01-21|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-21|2024-01-21|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-21|2024-01-21|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-21|2024-01-21|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-21|2024-01-21|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "majan|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-21|2024-01-21|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-24|2024-01-24|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-24|2024-01-24|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-24|2024-01-24|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-24|2024-01-24|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-24|2024-01-24|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-24|2024-01-24|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-24|2024-01-24|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-24|2024-01-24|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-24|2024-01-24|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-24|2024-01-24|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-24|2024-01-24|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-24|2024-01-24|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-24|2024-01-24|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-24|2024-01-24|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-24|2024-01-24|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-24|2024-01-24|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-24|2024-01-24|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-24|2024-01-24|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-24|2024-01-24|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-24|2024-01-24|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-24|2024-01-24|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "majan|2024-01-24|2024-01-24|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-24|2024-01-24|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-24|2024-01-24|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-24|2024-01-24|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-24|2024-01-24|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-24|2024-01-24|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-24|2024-01-24|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-24|2024-01-24|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-24|2024-01-24|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-24|2024-01-24|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-24|2024-01-24|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-24|2024-01-24|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-24|2024-01-24|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-24|2024-01-24|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-24|2024-01-24|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-24|2024-01-24|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-24|2024-01-24|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-24|2024-01-24|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-24|2024-01-24|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-24|2024-01-24|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-24|2024-01-24|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-24|2024-01-24|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-24|2024-01-24|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-24|2024-01-24|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-24|2024-01-24|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "greens|2024-01-24|2024-01-24|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-24|2024-01-24|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-24|2024-01-24|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-lisaili|2024-01-24|2024-01-24|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-24|2024-01-24|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-24|2024-01-24|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-24|2024-01-24|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-24|2024-01-24|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-24|2024-01-24|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-24|2024-01-24|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "mudon|2024-01-24|2024-01-24|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-24|2024-01-24|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-24|2024-01-24|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-24|2024-01-24|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-24|2024-01-24|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-24|2024-01-24|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2024-01-24|2024-01-24|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-24|2024-01-24|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-24|2024-01-24|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-24|2024-01-24|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-24|2024-01-24|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-24|2024-01-24|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-24|2024-01-24|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-24|2024-01-24|&t=35",
+"total": 193,
+"pages": 4
+},
+{
+"w": "al-barsha|2024-01-08|2024-01-08|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-08|2024-01-08|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-08|2024-01-08|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-08|2024-01-08|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-08|2024-01-08|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-08|2024-01-08|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-08|2024-01-08|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-08|2024-01-08|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-08|2024-01-08|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-08|2024-01-08|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-08|2024-01-08|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-08|2024-01-08|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-08|2024-01-08|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-08|2024-01-08|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-08|2024-01-08|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-08|2024-01-08|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-08|2024-01-08|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-08|2024-01-08|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-08|2024-01-08|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-08|2024-01-08|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-08|2024-01-08|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-08|2024-01-08|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-08|2024-01-08|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-08|2024-01-08|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-08|2024-01-08|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-08|2024-01-08|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-08|2024-01-08|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-08|2024-01-08|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-08|2024-01-08|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-08|2024-01-08|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-08|2024-01-08|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "majan|2024-01-08|2024-01-08|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "greens|2024-01-08|2024-01-08|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-08|2024-01-08|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-08|2024-01-08|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-08|2024-01-08|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-08|2024-01-08|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-08|2024-01-08|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-08|2024-01-08|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-08|2024-01-08|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-08|2024-01-08|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-08|2024-01-08|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-08|2024-01-08|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-08|2024-01-08|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-08|2024-01-08|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-08|2024-01-08|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-08|2024-01-08|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-08|2024-01-08|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-08|2024-01-08|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-08|2024-01-08|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-08|2024-01-08|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-08|2024-01-08|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-08|2024-01-08|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-08|2024-01-08|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-08|2024-01-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-08|2024-01-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-08|2024-01-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-08|2024-01-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2024-01-08|2024-01-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-08|2024-01-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2024-01-08|2024-01-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-08|2024-01-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-08|2024-01-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2024-01-08|2024-01-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "layan-community|2024-01-08|2024-01-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-08|2024-01-08|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-08|2024-01-08|&t=35",
+"total": 232,
+"pages": 5
+},
+{
+"w": "al-warqa-a|2024-01-22|2024-01-22|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-22|2024-01-22|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-22|2024-01-22|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-22|2024-01-22|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-22|2024-01-22|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-22|2024-01-22|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-22|2024-01-22|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-22|2024-01-22|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-22|2024-01-22|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-22|2024-01-22|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-22|2024-01-22|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-22|2024-01-22|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-22|2024-01-22|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-22|2024-01-22|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-22|2024-01-22|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-22|2024-01-22|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-22|2024-01-22|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-22|2024-01-22|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-22|2024-01-22|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-22|2024-01-22|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-22|2024-01-22|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-22|2024-01-22|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-22|2024-01-22|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-22|2024-01-22|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-22|2024-01-22|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-22|2024-01-22|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "majan|2024-01-22|2024-01-22|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-22|2024-01-22|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-22|2024-01-22|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-22|2024-01-22|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-22|2024-01-22|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-22|2024-01-22|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-22|2024-01-22|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-22|2024-01-22|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "greens|2024-01-22|2024-01-22|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-22|2024-01-22|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-22|2024-01-22|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-22|2024-01-22|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-22|2024-01-22|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-22|2024-01-22|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-22|2024-01-22|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-22|2024-01-22|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-22|2024-01-22|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-22|2024-01-22|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-22|2024-01-22|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-22|2024-01-22|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-22|2024-01-22|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-22|2024-01-22|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-22|2024-01-22|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-22|2024-01-22|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-22|2024-01-22|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-22|2024-01-22|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-22|2024-01-22|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-22|2024-01-22|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barari|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "layan-community|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-22|2024-01-22|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-22|2024-01-22|&t=35",
+"total": 233,
+"pages": 5
+},
+{
+"w": "discovery-gardens|2024-01-19|2024-01-19|&t=1",
+"total": 49,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-19|2024-01-19|&t=1",
+"total": 50,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-19|2024-01-19|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-19|2024-01-19|&t=1",
+"total": 47,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-19|2024-01-19|&t=1",
+"total": 31,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-19|2024-01-19|&t=1",
+"total": 30,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-19|2024-01-19|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-19|2024-01-19|&t=1",
+"total": 33,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-19|2024-01-19|&t=1",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-19|2024-01-19|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-19|2024-01-19|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-19|2024-01-19|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-19|2024-01-19|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-19|2024-01-19|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-19|2024-01-19|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-19|2024-01-19|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-19|2024-01-19|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-19|2024-01-19|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-19|2024-01-19|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-19|2024-01-19|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-19|2024-01-19|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-19|2024-01-19|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-19|2024-01-19|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-19|2024-01-19|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-19|2024-01-19|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-19|2024-01-19|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-19|2024-01-19|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-19|2024-01-19|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-19|2024-01-19|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-19|2024-01-19|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-19|2024-01-19|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-19|2024-01-19|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-19|2024-01-19|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "greens|2024-01-19|2024-01-19|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-19|2024-01-19|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-19|2024-01-19|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-19|2024-01-19|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-19|2024-01-19|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-19|2024-01-19|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-19|2024-01-19|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-19|2024-01-19|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-19|2024-01-19|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "majan|2024-01-19|2024-01-19|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-19|2024-01-19|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-19|2024-01-19|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-19|2024-01-19|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-19|2024-01-19|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-19|2024-01-19|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-19|2024-01-19|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-19|2024-01-19|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-19|2024-01-19|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-19|2024-01-19|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-19|2024-01-19|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-19|2024-01-19|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-19|2024-01-19|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-19|2024-01-19|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-islands|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "living-legends|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "the-sustainable-city|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-19|2024-01-19|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-19|2024-01-19|&t=35",
+"total": 122,
+"pages": 3
+},
+{
+"w": "discovery-gardens|2024-01-17|2024-01-17|&t=1",
+"total": 48,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-17|2024-01-17|&t=1",
+"total": 48,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-17|2024-01-17|&t=1",
+"total": 46,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-17|2024-01-17|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-17|2024-01-17|&t=1",
+"total": 44,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-17|2024-01-17|&t=1",
+"total": 38,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-17|2024-01-17|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-17|2024-01-17|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-17|2024-01-17|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-17|2024-01-17|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-17|2024-01-17|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-17|2024-01-17|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-17|2024-01-17|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-17|2024-01-17|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-17|2024-01-17|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-17|2024-01-17|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-17|2024-01-17|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-17|2024-01-17|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-17|2024-01-17|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-17|2024-01-17|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-17|2024-01-17|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-17|2024-01-17|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-17|2024-01-17|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-17|2024-01-17|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-17|2024-01-17|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-17|2024-01-17|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-17|2024-01-17|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-17|2024-01-17|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-17|2024-01-17|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-17|2024-01-17|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-17|2024-01-17|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-17|2024-01-17|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-17|2024-01-17|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-17|2024-01-17|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-17|2024-01-17|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-17|2024-01-17|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-17|2024-01-17|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-17|2024-01-17|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "majan|2024-01-17|2024-01-17|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "greens|2024-01-17|2024-01-17|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-17|2024-01-17|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-17|2024-01-17|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-17|2024-01-17|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-17|2024-01-17|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-17|2024-01-17|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-17|2024-01-17|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-17|2024-01-17|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-17|2024-01-17|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-17|2024-01-17|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-17|2024-01-17|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-17|2024-01-17|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-17|2024-01-17|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-17|2024-01-17|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-17|2024-01-17|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mudon|2024-01-17|2024-01-17|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-17|2024-01-17|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-hills|2024-01-17|2024-01-17|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-aweer|2024-01-17|2024-01-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-17|2024-01-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-17|2024-01-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-17|2024-01-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2024-01-17|2024-01-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "maritime-city|2024-01-17|2024-01-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-ramool|2024-01-17|2024-01-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-17|2024-01-17|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-17|2024-01-17|&t=35",
+"total": 230,
+"pages": 5
+},
+{
+"w": "dubai|2024-01-19|2024-01-19|&t=45",
+"total": 129,
+"pages": 3
+},
+{
+"w": "dubai-land-residence-complex|2024-01-18|2024-01-18|&t=1",
+"total": 50,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-18|2024-01-18|&t=1",
+"total": 43,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-18|2024-01-18|&t=1",
+"total": 48,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-18|2024-01-18|&t=1",
+"total": 41,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-18|2024-01-18|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-18|2024-01-18|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-18|2024-01-18|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-18|2024-01-18|&t=1",
+"total": 35,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-18|2024-01-18|&t=1",
+"total": 37,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-18|2024-01-18|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-18|2024-01-18|&t=1",
+"total": 26,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-18|2024-01-18|&t=1",
+"total": 34,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-18|2024-01-18|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-18|2024-01-18|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-18|2024-01-18|&t=1",
+"total": 25,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-18|2024-01-18|&t=1",
+"total": 24,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-18|2024-01-18|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-18|2024-01-18|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-18|2024-01-18|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-18|2024-01-18|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-18|2024-01-18|&t=1",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-18|2024-01-18|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "town-square|2024-01-18|2024-01-18|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-18|2024-01-18|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-18|2024-01-18|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-18|2024-01-18|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-18|2024-01-18|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-18|2024-01-18|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-18|2024-01-18|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-18|2024-01-18|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-18|2024-01-18|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "mohammed-bin-rashid-city|2024-01-18|2024-01-18|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-18|2024-01-18|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-18|2024-01-18|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-18|2024-01-18|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-18|2024-01-18|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-18|2024-01-18|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-18|2024-01-18|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-18|2024-01-18|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-wasl|2024-01-18|2024-01-18|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "expo-city|2024-01-18|2024-01-18|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-18|2024-01-18|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "majan|2024-01-18|2024-01-18|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-18|2024-01-18|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-18|2024-01-18|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-safa|2024-01-18|2024-01-18|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-18|2024-01-18|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-sufouh|2024-01-18|2024-01-18|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "bukadra|2024-01-18|2024-01-18|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2024-01-18|2024-01-18|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "greens|2024-01-18|2024-01-18|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-18|2024-01-18|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "bluewaters|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan-2|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2024-01-18|2024-01-18|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-lisaili|2024-01-18|2024-01-18|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2024-01-18|2024-01-18|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2024-01-18|2024-01-18|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "damac-hills-2|2024-01-18|2024-01-18|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-18|2024-01-18|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-studio-city|2024-01-18|2024-01-18|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-waterfront|2024-01-18|2024-01-18|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-18|2024-01-18|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2024-01-18|2024-01-18|&t=35",
+"total": 205,
+"pages": 5
+},
+{
+"w": "international-city|2024-01-20|2024-01-20|&t=1",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-nahda|2024-01-20|2024-01-20|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "business-bay|2024-01-20|2024-01-20|&t=1",
+"total": 29,
+"pages": 1
+},
+{
+"w": "al-qusais|2024-01-20|2024-01-20|&t=1",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2024-01-20|2024-01-20|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2024-01-20|2024-01-20|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-20|2024-01-20|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "the-gardens|2024-01-20|2024-01-20|&t=1",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2024-01-20|2024-01-20|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2024-01-20|2024-01-20|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "al-barsha|2024-01-20|2024-01-20|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2024-01-20|2024-01-20|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2024-01-20|2024-01-20|&t=1",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-marina|2024-01-20|2024-01-20|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-land-residence-complex|2024-01-20|2024-01-20|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "arjan|2024-01-20|2024-01-20|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2024-01-20|2024-01-20|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2024-01-20|2024-01-20|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2024-01-20|2024-01-20|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2024-01-20|2024-01-20|&t=1",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-twar|2024-01-20|2024-01-20|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-furjan|2024-01-20|2024-01-20|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-badaa|2024-01-20|2024-01-20|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2024-01-20|2024-01-20|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2024-01-20|2024-01-20|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2024-01-20|2024-01-20|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2024-01-20|2024-01-20|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2024-01-20|2024-01-20|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2024-01-20|2024-01-20|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "world-trade-center|2024-01-20|2024-01-20|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-satwa|2024-01-20|2024-01-20|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-creek-harbour-the-lagoons|2024-01-20|2024-01-20|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "greens|2024-01-20|2024-01-20|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "damac-hills|2024-01-20|2024-01-20|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2024-01-20|2024-01-20|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "wasl-gate|2024-01-20|2024-01-20|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "culture-village|2024-01-20|2024-01-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-science-park|2024-01-20|2024-01-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "liwan|2024-01-20|2024-01-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah|2024-01-20|2024-01-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-01-20|2024-01-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "majan|2024-01-20|2024-01-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2024-01-20|2024-01-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-garhoud|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2024-01-20|2024-01-20|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-quoz|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-aweer|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-harbour|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "meydan|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "motor-city|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "remraam|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "zabeel|2024-01-20|2024-01-20|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "bur-dubai|2024-01-30|2024-01-30|&t=1",
+"total": 289,
+"pages": 6
+},
+{
+"w": "al-qusais|2024-01-30|2024-01-30|&t=1",
+"total": 94,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-30|2024-01-30|&t=1",
+"total": 105,
+"pages": 3
+},
+{
+"w": "deira|2024-01-30|2024-01-30|&t=1",
+"total": 287,
+"pages": 6
+},
+{
+"w": "jumeirah-village-circle|2024-01-30|2024-01-30|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-30|2024-01-30|&t=1",
+"total": 65,
+"pages": 2
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-30|2024-01-30|&t=1",
+"total": 63,
+"pages": 2
+},
+{
+"w": "discovery-gardens|2024-01-30|2024-01-30|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-30|2024-01-30|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "the-gardens|2024-01-30|2024-01-30|&t=1",
+"total": 58,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-30|2024-01-30|&t=1",
+"total": 59,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-30|2024-01-30|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-29|2024-01-29|&t=1",
+"total": 317,
+"pages": 7
+},
+{
+"w": "al-nahda|2024-01-29|2024-01-29|&t=1",
+"total": 95,
+"pages": 2
+},
+{
+"w": "deira|2024-01-29|2024-01-29|&t=1",
+"total": 272,
+"pages": 6
+},
+{
+"w": "international-city|2024-01-29|2024-01-29|&t=1",
+"total": 110,
+"pages": 3
+},
+{
+"w": "al-qusais|2024-01-29|2024-01-29|&t=1",
+"total": 95,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-29|2024-01-29|&t=1",
+"total": 90,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-29|2024-01-29|&t=1",
+"total": 65,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2024-01-29|2024-01-29|&t=1",
+"total": 58,
+"pages": 2
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2024-01-29|2024-01-29|&t=1",
+"total": 62,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-29|2024-01-29|&t=1",
+"total": 84,
+"pages": 2
+},
+{
+"w": "dubai-sports-city|2024-01-29|2024-01-29|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "downtown-dubai|2024-01-29|2024-01-29|&t=1",
+"total": 52,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-29|2024-01-29|&t=1",
+"total": 51,
+"pages": 2
+},
+{
+"w": "deira|2024-01-25|2024-01-25|&t=1",
+"total": 262,
+"pages": 6
+},
+{
+"w": "bur-dubai|2024-01-25|2024-01-25|&t=1",
+"total": 266,
+"pages": 6
+},
+{
+"w": "al-nahda|2024-01-25|2024-01-25|&t=1",
+"total": 88,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-25|2024-01-25|&t=1",
+"total": 120,
+"pages": 3
+},
+{
+"w": "business-bay|2024-01-25|2024-01-25|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-25|2024-01-25|&t=1",
+"total": 67,
+"pages": 2
+},
+{
+"w": "al-qusais|2024-01-25|2024-01-25|&t=1",
+"total": 76,
+"pages": 2
+},
+{
+"w": "discovery-gardens|2024-01-25|2024-01-25|&t=1",
+"total": 65,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-25|2024-01-25|&t=1",
+"total": 58,
+"pages": 2
+},
+{
+"w": "deira|2024-01-26|2024-01-26|&t=1",
+"total": 162,
+"pages": 4
+},
+{
+"w": "bur-dubai|2024-01-26|2024-01-26|&t=1",
+"total": 202,
+"pages": 5
+},
+{
+"w": "business-bay|2024-01-26|2024-01-26|&t=1",
+"total": 82,
+"pages": 2
+},
+{
+"w": "al-qusais|2024-01-26|2024-01-26|&t=1",
+"total": 78,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-26|2024-01-26|&t=1",
+"total": 74,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-26|2024-01-26|&t=1",
+"total": 69,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-26|2024-01-26|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-27|2024-01-27|&t=1",
+"total": 103,
+"pages": 3
+},
+{
+"w": "jumeirah-village-circle|2024-01-26|2024-01-26|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-27|2024-01-27|&t=1",
+"total": 52,
+"pages": 2
+},
+{
+"w": "deira|2024-01-27|2024-01-27|&t=1",
+"total": 86,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-28|2024-01-28|&t=1",
+"total": 61,
+"pages": 2
+},
+{
+"w": "deira|2024-01-28|2024-01-28|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "deira|2024-01-09|2024-01-09|&t=1",
+"total": 270,
+"pages": 6
+},
+{
+"w": "al-nahda|2024-01-09|2024-01-09|&t=1",
+"total": 120,
+"pages": 3
+},
+{
+"w": "bur-dubai|2024-01-09|2024-01-09|&t=1",
+"total": 299,
+"pages": 6
+},
+{
+"w": "jumeirah-village-circle|2024-01-09|2024-01-09|&t=1",
+"total": 90,
+"pages": 2
+},
+{
+"w": "discovery-gardens|2024-01-09|2024-01-09|&t=1",
+"total": 88,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-09|2024-01-09|&t=1",
+"total": 103,
+"pages": 3
+},
+{
+"w": "al-qusais|2024-01-09|2024-01-09|&t=1",
+"total": 89,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-09|2024-01-09|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-09|2024-01-09|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-09|2024-01-09|&t=1",
+"total": 51,
+"pages": 2
+},
+{
+"w": "al-quoz|2024-01-09|2024-01-09|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "deira|2024-01-11|2024-01-11|&t=1",
+"total": 243,
+"pages": 5
+},
+{
+"w": "bur-dubai|2024-01-11|2024-01-11|&t=1",
+"total": 258,
+"pages": 6
+},
+{
+"w": "international-city|2024-01-11|2024-01-11|&t=1",
+"total": 111,
+"pages": 3
+},
+{
+"w": "discovery-gardens|2024-01-11|2024-01-11|&t=1",
+"total": 79,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-11|2024-01-11|&t=1",
+"total": 110,
+"pages": 3
+},
+{
+"w": "dubai-marina|2024-01-11|2024-01-11|&t=1",
+"total": 78,
+"pages": 2
+},
+{
+"w": "al-qusais|2024-01-11|2024-01-11|&t=1",
+"total": 103,
+"pages": 3
+},
+{
+"w": "dubai-silicon-oasis|2024-01-11|2024-01-11|&t=1",
+"total": 76,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-11|2024-01-11|&t=1",
+"total": 71,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-11|2024-01-11|&t=1",
+"total": 69,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-10|2024-01-10|&t=1",
+"total": 290,
+"pages": 6
+},
+{
+"w": "deira|2024-01-10|2024-01-10|&t=1",
+"total": 257,
+"pages": 6
+},
+{
+"w": "al-nahda|2024-01-10|2024-01-10|&t=1",
+"total": 138,
+"pages": 3
+},
+{
+"w": "dubai-silicon-oasis|2024-01-10|2024-01-10|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-10|2024-01-10|&t=1",
+"total": 177,
+"pages": 4
+},
+{
+"w": "al-qusais|2024-01-10|2024-01-10|&t=1",
+"total": 104,
+"pages": 3
+},
+{
+"w": "al-warqa-a|2024-01-10|2024-01-10|&t=1",
+"total": 59,
+"pages": 2
+},
+{
+"w": "al-barsha|2024-01-10|2024-01-10|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-10|2024-01-10|&t=1",
+"total": 66,
+"pages": 2
+},
+{
+"w": "al-quoz|2024-01-10|2024-01-10|&t=1",
+"total": 55,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2024-01-10|2024-01-10|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-10|2024-01-10|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "deira|2024-01-12|2024-01-12|&t=1",
+"total": 166,
+"pages": 4
+},
+{
+"w": "bur-dubai|2024-01-12|2024-01-12|&t=1",
+"total": 210,
+"pages": 5
+},
+{
+"w": "international-city|2024-01-12|2024-01-12|&t=1",
+"total": 82,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-12|2024-01-12|&t=1",
+"total": 70,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-12|2024-01-12|&t=1",
+"total": 74,
+"pages": 2
+},
+{
+"w": "al-qusais|2024-01-12|2024-01-12|&t=1",
+"total": 68,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-12|2024-01-12|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-12|2024-01-12|&t=1",
+"total": 81,
+"pages": 2
+},
+{
+"w": "al-quoz|2024-01-12|2024-01-12|&t=1",
+"total": 51,
+"pages": 2
+},
+{
+"w": "deira|2024-01-02|2024-01-02|&t=1",
+"total": 267,
+"pages": 6
+},
+{
+"w": "bur-dubai|2024-01-02|2024-01-02|&t=1",
+"total": 223,
+"pages": 5
+},
+{
+"w": "al-nahda|2024-01-02|2024-01-02|&t=1",
+"total": 77,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2024-01-02|2024-01-02|&t=1",
+"total": 121,
+"pages": 3
+},
+{
+"w": "al-qusais|2024-01-02|2024-01-02|&t=1",
+"total": 164,
+"pages": 4
+},
+{
+"w": "jumeirah-village-circle|2024-01-02|2024-01-02|&t=1",
+"total": 63,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-02|2024-01-02|&t=1",
+"total": 67,
+"pages": 2
+},
+{
+"w": "discovery-gardens|2024-01-02|2024-01-02|&t=1",
+"total": 64,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-02|2024-01-02|&t=1",
+"total": 61,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-13|2024-01-13|&t=1",
+"total": 53,
+"pages": 2
+},
+{
+"w": "deira|2024-01-13|2024-01-13|&t=1",
+"total": 107,
+"pages": 3
+},
+{
+"w": "al-nahda|2024-01-14|2024-01-14|&t=1",
+"total": 55,
+"pages": 2
+},
+{
+"w": "deira|2024-01-14|2024-01-14|&t=1",
+"total": 73,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-14|2024-01-14|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-13|2024-01-13|&t=1",
+"total": 103,
+"pages": 3
+},
+{
+"w": "bur-dubai|2024-01-03|2024-01-03|&t=1",
+"total": 270,
+"pages": 6
+},
+{
+"w": "al-nahda|2024-01-03|2024-01-03|&t=1",
+"total": 104,
+"pages": 3
+},
+{
+"w": "al-qusais|2024-01-03|2024-01-03|&t=1",
+"total": 123,
+"pages": 3
+},
+{
+"w": "deira|2024-01-03|2024-01-03|&t=1",
+"total": 255,
+"pages": 6
+},
+{
+"w": "al-muhaisnah|2024-01-03|2024-01-03|&t=1",
+"total": 71,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-03|2024-01-03|&t=1",
+"total": 82,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-03|2024-01-03|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-03|2024-01-03|&t=1",
+"total": 65,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-03|2024-01-03|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-03|2024-01-03|&t=1",
+"total": 55,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-15|2024-01-15|&t=1",
+"total": 249,
+"pages": 5
+},
+{
+"w": "deira|2024-01-15|2024-01-15|&t=1",
+"total": 253,
+"pages": 6
+},
+{
+"w": "international-city|2024-01-15|2024-01-15|&t=1",
+"total": 92,
+"pages": 2
+},
+{
+"w": "al-qusais|2024-01-15|2024-01-15|&t=1",
+"total": 110,
+"pages": 3
+},
+{
+"w": "al-nahda|2024-01-15|2024-01-15|&t=1",
+"total": 104,
+"pages": 3
+},
+{
+"w": "jumeirah-village-circle|2024-01-15|2024-01-15|&t=1",
+"total": 80,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-15|2024-01-15|&t=1",
+"total": 74,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2024-01-15|2024-01-15|&t=1",
+"total": 58,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-15|2024-01-15|&t=1",
+"total": 67,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-15|2024-01-15|&t=1",
+"total": 58,
+"pages": 2
+},
+{
+"w": "al-barsha|2024-01-15|2024-01-15|&t=1",
+"total": 53,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-04|2024-01-04|&t=1",
+"total": 263,
+"pages": 6
+},
+{
+"w": "deira|2024-01-04|2024-01-04|&t=1",
+"total": 263,
+"pages": 6
+},
+{
+"w": "al-nahda|2024-01-04|2024-01-04|&t=1",
+"total": 100,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2024-01-04|2024-01-04|&t=1",
+"total": 110,
+"pages": 3
+},
+{
+"w": "al-qusais|2024-01-04|2024-01-04|&t=1",
+"total": 122,
+"pages": 3
+},
+{
+"w": "international-city|2024-01-04|2024-01-04|&t=1",
+"total": 94,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-04|2024-01-04|&t=1",
+"total": 69,
+"pages": 2
+},
+{
+"w": "discovery-gardens|2024-01-04|2024-01-04|&t=1",
+"total": 75,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-04|2024-01-04|&t=1",
+"total": 68,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-16|2024-01-16|&t=1",
+"total": 264,
+"pages": 6
+},
+{
+"w": "deira|2024-01-16|2024-01-16|&t=1",
+"total": 263,
+"pages": 6
+},
+{
+"w": "al-nahda|2024-01-16|2024-01-16|&t=1",
+"total": 133,
+"pages": 3
+},
+{
+"w": "dubai-marina|2024-01-16|2024-01-16|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "al-qusais|2024-01-16|2024-01-16|&t=1",
+"total": 118,
+"pages": 3
+},
+{
+"w": "international-city|2024-01-16|2024-01-16|&t=1",
+"total": 120,
+"pages": 3
+},
+{
+"w": "business-bay|2024-01-16|2024-01-16|&t=1",
+"total": 67,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-16|2024-01-16|&t=1",
+"total": 55,
+"pages": 2
+},
+{
+"w": "al-barsha|2024-01-16|2024-01-16|&t=1",
+"total": 66,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-16|2024-01-16|&t=1",
+"total": 62,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2024-01-16|2024-01-16|&t=1",
+"total": 54,
+"pages": 2
+},
+{
+"w": "world-trade-center|2024-01-16|2024-01-16|&t=1",
+"total": 54,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-06|2024-01-06|&t=1",
+"total": 140,
+"pages": 3
+},
+{
+"w": "international-city|2024-01-06|2024-01-06|&t=1",
+"total": 51,
+"pages": 2
+},
+{
+"w": "deira|2024-01-06|2024-01-06|&t=1",
+"total": 134,
+"pages": 3
+},
+{
+"w": "discovery-gardens|2024-01-05|2024-01-05|&t=1",
+"total": 93,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-05|2024-01-05|&t=1",
+"total": 211,
+"pages": 5
+},
+{
+"w": "deira|2024-01-05|2024-01-05|&t=1",
+"total": 202,
+"pages": 5
+},
+{
+"w": "al-nahda|2024-01-05|2024-01-05|&t=1",
+"total": 78,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-05|2024-01-05|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "al-qusais|2024-01-05|2024-01-05|&t=1",
+"total": 78,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-05|2024-01-05|&t=1",
+"total": 67,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2024-01-05|2024-01-05|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-05|2024-01-05|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-05|2024-01-05|&t=1",
+"total": 54,
+"pages": 2
+},
+{
+"w": "deira|2024-01-07|2024-01-07|&t=1",
+"total": 73,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-05|2024-01-05|&t=1",
+"total": 52,
+"pages": 2
+},
+{
+"w": "deira|2024-01-23|2024-01-23|&t=1",
+"total": 287,
+"pages": 6
+},
+{
+"w": "bur-dubai|2024-01-23|2024-01-23|&t=1",
+"total": 280,
+"pages": 6
+},
+{
+"w": "international-city|2024-01-23|2024-01-23|&t=1",
+"total": 103,
+"pages": 3
+},
+{
+"w": "al-qusais|2024-01-23|2024-01-23|&t=1",
+"total": 117,
+"pages": 3
+},
+{
+"w": "jumeirah-village-circle|2024-01-23|2024-01-23|&t=1",
+"total": 69,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-23|2024-01-23|&t=1",
+"total": 55,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-23|2024-01-23|&t=1",
+"total": 53,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-23|2024-01-23|&t=1",
+"total": 93,
+"pages": 2
+},
+{
+"w": "deira|2024-01-21|2024-01-21|&t=1",
+"total": 74,
+"pages": 2
+},
+{
+"w": "deira|2024-01-24|2024-01-24|&t=1",
+"total": 287,
+"pages": 6
+},
+{
+"w": "bur-dubai|2024-01-24|2024-01-24|&t=1",
+"total": 267,
+"pages": 6
+},
+{
+"w": "business-bay|2024-01-24|2024-01-24|&t=1",
+"total": 75,
+"pages": 2
+},
+{
+"w": "al-qusais|2024-01-24|2024-01-24|&t=1",
+"total": 102,
+"pages": 3
+},
+{
+"w": "al-nahda|2024-01-24|2024-01-24|&t=1",
+"total": 75,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-24|2024-01-24|&t=1",
+"total": 64,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-24|2024-01-24|&t=1",
+"total": 54,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-24|2024-01-24|&t=1",
+"total": 66,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-24|2024-01-24|&t=1",
+"total": 97,
+"pages": 2
+},
+{
+"w": "deira|2024-01-08|2024-01-08|&t=1",
+"total": 286,
+"pages": 6
+},
+{
+"w": "bur-dubai|2024-01-08|2024-01-08|&t=1",
+"total": 311,
+"pages": 7
+},
+{
+"w": "international-city|2024-01-08|2024-01-08|&t=1",
+"total": 129,
+"pages": 3
+},
+{
+"w": "al-qusais|2024-01-08|2024-01-08|&t=1",
+"total": 104,
+"pages": 3
+},
+{
+"w": "jumeirah-village-circle|2024-01-08|2024-01-08|&t=1",
+"total": 92,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-08|2024-01-08|&t=1",
+"total": 103,
+"pages": 3
+},
+{
+"w": "dubai-silicon-oasis|2024-01-08|2024-01-08|&t=1",
+"total": 66,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-08|2024-01-08|&t=1",
+"total": 52,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-08|2024-01-08|&t=1",
+"total": 67,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-22|2024-01-22|&t=1",
+"total": 274,
+"pages": 6
+},
+{
+"w": "deira|2024-01-22|2024-01-22|&t=1",
+"total": 291,
+"pages": 6
+},
+{
+"w": "al-qusais|2024-01-22|2024-01-22|&t=1",
+"total": 96,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-22|2024-01-22|&t=1",
+"total": 73,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-22|2024-01-22|&t=1",
+"total": 113,
+"pages": 3
+},
+{
+"w": "dubai-marina|2024-01-22|2024-01-22|&t=1",
+"total": 79,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-22|2024-01-22|&t=1",
+"total": 63,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-22|2024-01-22|&t=1",
+"total": 112,
+"pages": 3
+},
+{
+"w": "business-bay|2024-01-22|2024-01-22|&t=1",
+"total": 65,
+"pages": 2
+},
+{
+"w": "dubai-land-residence-complex|2024-01-22|2024-01-22|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "al-quoz|2024-01-22|2024-01-22|&t=1",
+"total": 51,
+"pages": 2
+},
+{
+"w": "bur-dubai|2024-01-19|2024-01-19|&t=1",
+"total": 211,
+"pages": 5
+},
+{
+"w": "international-city|2024-01-19|2024-01-19|&t=1",
+"total": 88,
+"pages": 2
+},
+{
+"w": "deira|2024-01-19|2024-01-19|&t=1",
+"total": 194,
+"pages": 4
+},
+{
+"w": "al-qusais|2024-01-19|2024-01-19|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "business-bay|2024-01-19|2024-01-19|&t=1",
+"total": 72,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-19|2024-01-19|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-19|2024-01-19|&t=1",
+"total": 55,
+"pages": 2
+},
+{
+"w": "al-quoz|2024-01-19|2024-01-19|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-19|2024-01-19|&t=1",
+"total": 53,
+"pages": 2
+},
+{
+"w": "deira|2024-01-17|2024-01-17|&t=1",
+"total": 288,
+"pages": 6
+},
+{
+"w": "bur-dubai|2024-01-17|2024-01-17|&t=1",
+"total": 308,
+"pages": 7
+},
+{
+"w": "al-qusais|2024-01-17|2024-01-17|&t=1",
+"total": 105,
+"pages": 3
+},
+{
+"w": "al-nahda|2024-01-17|2024-01-17|&t=1",
+"total": 144,
+"pages": 3
+},
+{
+"w": "al-warqa-a|2024-01-17|2024-01-17|&t=1",
+"total": 64,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-17|2024-01-17|&t=1",
+"total": 93,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-17|2024-01-17|&t=1",
+"total": 63,
+"pages": 2
+},
+{
+"w": "international-city|2024-01-17|2024-01-17|&t=1",
+"total": 126,
+"pages": 3
+},
+{
+"w": "al-barsha|2024-01-17|2024-01-17|&t=1",
+"total": 56,
+"pages": 2
+},
+{
+"w": "dubai-marina|2024-01-17|2024-01-17|&t=1",
+"total": 63,
+"pages": 2
+},
+{
+"w": "deira|2024-01-18|2024-01-18|&t=1",
+"total": 263,
+"pages": 6
+},
+{
+"w": "international-city|2024-01-18|2024-01-18|&t=1",
+"total": 123,
+"pages": 3
+},
+{
+"w": "bur-dubai|2024-01-18|2024-01-18|&t=1",
+"total": 242,
+"pages": 5
+},
+{
+"w": "al-qusais|2024-01-18|2024-01-18|&t=1",
+"total": 90,
+"pages": 2
+},
+{
+"w": "al-nahda|2024-01-18|2024-01-18|&t=1",
+"total": 75,
+"pages": 2
+},
+{
+"w": "al-barsha|2024-01-18|2024-01-18|&t=1",
+"total": 57,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2024-01-18|2024-01-18|&t=1",
+"total": 66,
+"pages": 2
+},
+{
+"w": "jumeirah-village-circle|2024-01-18|2024-01-18|&t=1",
+"total": 71,
+"pages": 2
+},
+{
+"w": "deira|2024-01-20|2024-01-20|&t=1",
+"total": 103,
+"pages": 3
+},
+{
+"w": "bur-dubai|2024-01-20|2024-01-20|&t=1",
+"total": 78,
+"pages": 2
+}
+]
+}
