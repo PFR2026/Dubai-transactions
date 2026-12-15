@@ -3,11 +3,11 @@
 "usage": "commercial",
 "start": "2013-01-01",
 "end": "2013-12-31",
-"complete": false,
-"through": "2013-12-07",
-"rows": 19168,
-"requests": 462,
-"seconds": 717,
+"complete": true,
+"through": "2013-12-31",
+"rows": 21206,
+"requests": 512,
+"seconds": 733,
 "errors": [],
 "windows": [
 {
@@ -309,6 +309,36 @@
 "w": "dubai|2013-11-11|2013-11-14|",
 "total": 396,
 "pages": 8
+},
+{
+"w": "dubai|2013-12-08|2013-12-13|",
+"total": 417,
+"pages": 9
+},
+{
+"w": "dubai|2013-12-26|2013-12-31|",
+"total": 357,
+"pages": 8
+},
+{
+"w": "dubai|2013-12-23|2013-12-25|",
+"total": 301,
+"pages": 7
+},
+{
+"w": "dubai|2013-12-20|2013-12-22|",
+"total": 217,
+"pages": 5
+},
+{
+"w": "dubai|2013-12-14|2013-12-16|",
+"total": 262,
+"pages": 6
+},
+{
+"w": "dubai|2013-12-17|2013-12-19|",
+"total": 484,
+"pages": 10
 }
 ]
 }
