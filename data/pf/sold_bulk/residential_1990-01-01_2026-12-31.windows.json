@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "1998-03-26",
+"through": "1998-04-26",
 "rows": 6,
-"requests": 97,
-"seconds": 222,
+"requests": 98,
+"seconds": 224,
 "errors": [],
 "windows": [
 {
@@ -494,6 +494,11 @@
 "w": "dubai|1998-02-24|1998-03-26|",
 "total": 6,
 "pages": 1
+},
+{
+"w": "dubai|1998-03-27|1998-04-26|",
+"total": null,
+"note": "no page"
 }
 ]
 }
