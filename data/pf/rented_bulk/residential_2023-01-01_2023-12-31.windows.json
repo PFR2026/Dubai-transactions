@@ -4,10 +4,10 @@
 "start": "2023-01-01",
 "end": "2023-12-31",
 "complete": false,
-"through": "2023-11-06",
-"rows": 25193,
-"requests": 659,
-"seconds": 488,
+"through": "2023-12-07",
+"rows": 27995,
+"requests": 739,
+"seconds": 622,
 "errors": [],
 "windows": [
 {
@@ -560,6 +560,112 @@
 "w": "bur-dubai|2023-10-12|2023-10-12|&t=1&pt=244140",
 "total": 58,
 "pages": 2
+},
+{
+"w": "dubai|2023-12-01|2023-12-07|",
+"total": 299,
+"pages": 6
+},
+{
+"w": "dubai|2023-11-15|2023-11-22|",
+"total": 482,
+"pages": 10
+},
+{
+"w": "dubai|2023-11-23|2023-11-26|",
+"total": 169,
+"pages": 4
+},
+{
+"w": "dubai|2023-11-27|2023-11-28|",
+"total": 118,
+"pages": 3
+},
+{
+"w": "dubai|2023-11-09|2023-11-10|",
+"total": 80,
+"pages": 2
+},
+{
+"w": "dubai|2023-11-11|2023-11-14|",
+"total": 430,
+"pages": 9
+},
+{
+"w": "dubai|2023-11-08|2023-11-08|",
+"total": 593,
+"split": "type"
+},
+{
+"w": "dubai|2023-11-29|2023-11-29|",
+"total": 99,
+"pages": 2
+},
+{
+"w": "dubai|2023-11-30|2023-11-30|",
+"total": 403,
+"pages": 9
+},
+{
+"w": "dubai|2023-11-07|2023-11-07|",
+"total": 129,
+"pages": 3
+},
+{
+"w": "dubai|2023-11-08|2023-11-08|&t=1",
+"total": 542,
+"split": "location",
+"children_sum": 542
+},
+{
+"w": "dubai|2023-11-08|2023-11-08|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2023-11-08|2023-11-08|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2023-11-08|2023-11-08|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2023-11-08|2023-11-08|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2023-11-08|2023-11-08|&t=45",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-investment-park-dip|2023-11-08|2023-11-08|&t=1",
+"total": 21,
+"pages": 1
+},
+{
+"w": "deira|2023-11-08|2023-11-08|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2023-11-08|2023-11-08|&t=35",
+"total": 51,
+"pages": 2
+},
+{
+"w": "jebel-ali|2023-11-08|2023-11-08|&t=1",
+"total": 112,
+"pages": 3
+},
+{
+"w": "business-bay|2023-11-08|2023-11-08|&t=1",
+"total": 407,
+"pages": 9
 }
 ]
 }
