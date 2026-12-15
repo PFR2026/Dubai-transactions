@@ -4,10 +4,10 @@
 "start": "2019-01-01",
 "end": "2019-12-31",
 "complete": false,
-"through": "2019-06-04",
-"rows": 53354,
-"requests": 2059,
-"seconds": 636,
+"through": "2019-07-05",
+"rows": 62423,
+"requests": 2430,
+"seconds": 722,
 "errors": [],
 "windows": [
 {
@@ -4789,6 +4789,842 @@
 "w": "dubai-industrial-city|2019-05-26|2019-05-26|&pf=80762&pt=80763&af=249&at=258",
 "total": null,
 "note": "no page"
+},
+{
+"w": "dubai|2019-06-05|2019-06-08|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai|2019-07-05|2019-07-05|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2019-06-21|2019-06-22|",
+"total": 50,
+"pages": 1
+},
+{
+"w": "dubai|2019-07-04|2019-07-04|",
+"total": 630,
+"split": "location",
+"children_sum": 630
+},
+{
+"w": "dubai|2019-06-28|2019-06-28|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2019-06-27|2019-06-27|",
+"total": 910,
+"split": "location",
+"children_sum": 910
+},
+{
+"w": "dubai|2019-06-25|2019-06-25|",
+"total": 626,
+"split": "location",
+"children_sum": 626
+},
+{
+"w": "dubai|2019-06-13|2019-06-14|",
+"total": 286,
+"pages": 6
+},
+{
+"w": "dubai|2019-06-15|2019-06-16|",
+"total": 378,
+"pages": 8
+},
+{
+"w": "dubai|2019-06-19|2019-06-19|",
+"total": 542,
+"split": "location",
+"children_sum": 542
+},
+{
+"w": "dubai|2019-06-11|2019-06-11|",
+"total": 530,
+"split": "location",
+"children_sum": 530
+},
+{
+"w": "dubai|2019-06-09|2019-06-09|",
+"total": 722,
+"split": "location",
+"children_sum": 722
+},
+{
+"w": "dubai|2019-07-03|2019-07-03|",
+"total": 283,
+"pages": 6
+},
+{
+"w": "jebel-ali|2019-07-04|2019-07-04|",
+"total": 38,
+"pages": 1
+},
+{
+"w": "al-quoz|2019-07-04|2019-07-04|",
+"total": 37,
+"pages": 1
+},
+{
+"w": "bur-dubai|2019-07-04|2019-07-04|",
+"total": 29,
+"pages": 1
+},
+{
+"w": "international-city|2019-07-04|2019-07-04|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "deira|2019-07-04|2019-07-04|",
+"total": 21,
+"pages": 1
+},
+{
+"w": "al-safa|2019-07-04|2019-07-04|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2019-07-04|2019-07-04|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "business-bay|2019-07-04|2019-07-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rowaiyah-3|2019-07-04|2019-07-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2019-07-04|2019-07-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-garhoud|2019-07-04|2019-07-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-qusais|2019-07-04|2019-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2019-07-04|2019-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2019-07-04|2019-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2019-07-04|2019-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2019-07-04|2019-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2019-07-04|2019-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2019-06-29|2019-06-29|",
+"total": 83,
+"pages": 2
+},
+{
+"w": "dubai|2019-07-01|2019-07-01|",
+"total": 384,
+"pages": 8
+},
+{
+"w": "dubai|2019-06-30|2019-06-30|",
+"total": 458,
+"pages": 10
+},
+{
+"w": "dubai|2019-07-02|2019-07-02|",
+"total": 221,
+"pages": 5
+},
+{
+"w": "dubai|2019-06-26|2019-06-26|",
+"total": 388,
+"pages": 8
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|",
+"total": 510,
+"split": "price"
+},
+{
+"w": "jumeirah-lake-towers|2019-06-27|2019-06-27|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "deira|2019-06-27|2019-06-27|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2019-06-27|2019-06-27|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "al-badaa|2019-06-27|2019-06-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "bur-dubai|2019-06-27|2019-06-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "umm-ramool|2019-06-27|2019-06-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "world-trade-center|2019-06-27|2019-06-27|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "business-bay|2019-06-27|2019-06-27|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-satwa|2019-06-27|2019-06-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2019-06-27|2019-06-27|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-barsha|2019-06-27|2019-06-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "international-city|2019-06-27|2019-06-27|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-furjan|2019-06-27|2019-06-27|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-quoz|2019-06-25|2019-06-25|",
+"total": 40,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2019-06-25|2019-06-25|",
+"total": 47,
+"pages": 1
+},
+{
+"w": "business-bay|2019-06-25|2019-06-25|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "bur-dubai|2019-06-25|2019-06-25|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2019-06-25|2019-06-25|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-barsha|2019-06-25|2019-06-25|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "international-city|2019-06-25|2019-06-25|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "umm-ramool|2019-06-25|2019-06-25|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-qusais|2019-06-25|2019-06-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2019-06-25|2019-06-25|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2019-06-25|2019-06-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2019-06-23|2019-06-23|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2019-06-24|2019-06-24|",
+"total": 326,
+"pages": 7
+},
+{
+"w": "al-quoz|2019-06-19|2019-06-19|",
+"total": 35,
+"pages": 1
+},
+{
+"w": "deira|2019-06-19|2019-06-19|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "bur-dubai|2019-06-19|2019-06-19|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "jebel-ali|2019-06-19|2019-06-19|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-marina|2019-06-19|2019-06-19|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2019-06-19|2019-06-19|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-barsha|2019-06-19|2019-06-19|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "international-city|2019-06-19|2019-06-19|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2019-06-19|2019-06-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2019-06-19|2019-06-19|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-garhoud|2019-06-19|2019-06-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-qusais|2019-06-19|2019-06-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2019-06-19|2019-06-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2019-06-19|2019-06-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2019-06-19|2019-06-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nadd-al-hammar|2019-06-19|2019-06-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2019-06-19|2019-06-19|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2019-06-20|2019-06-20|",
+"total": 383,
+"pages": 8
+},
+{
+"w": "dubai|2019-06-17|2019-06-17|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "international-city|2019-06-11|2019-06-11|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "bur-dubai|2019-06-11|2019-06-11|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "al-satwa|2019-06-11|2019-06-11|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "deira|2019-06-11|2019-06-11|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "mirdif|2019-06-11|2019-06-11|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2019-06-11|2019-06-11|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "arjan|2019-06-11|2019-06-11|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2019-06-11|2019-06-11|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-ramool|2019-06-11|2019-06-11|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-barsha|2019-06-11|2019-06-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-qusais|2019-06-11|2019-06-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2019-06-11|2019-06-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-design-district|2019-06-11|2019-06-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2019-06-11|2019-06-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2019-06-11|2019-06-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2019-06-18|2019-06-18|",
+"total": 435,
+"pages": 9
+},
+{
+"w": "dubai|2019-06-12|2019-06-12|",
+"total": 420,
+"pages": 9
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|",
+"total": 550,
+"split": "price"
+},
+{
+"w": "al-muhaisnah|2019-06-09|2019-06-09|",
+"total": 26,
+"pages": 1
+},
+{
+"w": "deira|2019-06-09|2019-06-09|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "jumeirah|2019-06-09|2019-06-09|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "bur-dubai|2019-06-09|2019-06-09|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "international-city|2019-06-09|2019-06-09|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2019-06-09|2019-06-09|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-barsha|2019-06-09|2019-06-09|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "business-bay|2019-06-09|2019-06-09|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2019-06-09|2019-06-09|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-mizhar|2019-06-09|2019-06-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-qusais|2019-06-09|2019-06-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-sufouh|2019-06-09|2019-06-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2019-06-09|2019-06-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2019-06-09|2019-06-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2019-06-09|2019-06-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2019-06-10|2019-06-10|",
+"total": 266,
+"pages": 6
+},
+{
+"w": "al-muhaisnah|2019-07-04|2019-07-04|",
+"total": 298,
+"pages": 6
+},
+{
+"w": "dubai-investment-park-dip|2019-07-04|2019-07-04|",
+"total": 142,
+"pages": 3
+},
+{
+"w": "jebel-ali|2019-06-27|2019-06-27|",
+"total": 121,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2019-06-27|2019-06-27|",
+"total": 191,
+"pages": 4
+},
+{
+"w": "jebel-ali|2019-06-25|2019-06-25|",
+"total": 284,
+"pages": 6
+},
+{
+"w": "al-muhaisnah|2019-06-25|2019-06-25|",
+"total": 91,
+"pages": 2
+},
+{
+"w": "deira|2019-06-25|2019-06-25|",
+"total": 102,
+"pages": 3
+},
+{
+"w": "dubai-investment-park-dip|2019-06-19|2019-06-19|",
+"total": 234,
+"pages": 5
+},
+{
+"w": "al-muhaisnah|2019-06-19|2019-06-19|",
+"total": 149,
+"pages": 3
+},
+{
+"w": "dubai-industrial-city|2019-06-19|2019-06-19|",
+"total": 54,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2019-06-11|2019-06-11|",
+"total": 146,
+"pages": 3
+},
+{
+"w": "al-khawaneej|2019-06-11|2019-06-11|",
+"total": 167,
+"pages": 4
+},
+{
+"w": "al-quoz|2019-06-11|2019-06-11|",
+"total": 128,
+"pages": 3
+},
+{
+"w": "al-quoz|2019-06-09|2019-06-09|",
+"total": 66,
+"pages": 2
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=1953126&pt=3906250",
+"total": 1,
+"pages": 1
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=488282&pt=976562",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=122071&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=122071&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=61036&pt=122070",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=61036&pt=122070",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pt=30517",
+"total": 23,
+"pages": 1
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=30518&pt=61035",
+"total": 43,
+"pages": 1
+},
+{
+"w": "al-quoz|2019-06-27|2019-06-27|&pf=30518&pt=61035",
+"total": 484,
+"pages": 10
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pf=15259&pt=30517",
+"total": 71,
+"pages": 2
+},
+{
+"w": "jebel-ali|2019-06-09|2019-06-09|&pt=15258",
+"total": 436,
+"pages": 9
 }
 ]
 }
