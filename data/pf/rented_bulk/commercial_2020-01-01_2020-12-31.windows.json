@@ -4,10 +4,10 @@
 "start": "2020-01-01",
 "end": "2020-12-31",
 "complete": false,
-"through": "2020-03-02",
-"rows": 20772,
-"requests": 776,
-"seconds": 198,
+"through": "2020-04-02",
+"rows": 28504,
+"requests": 1018,
+"seconds": 247,
 "errors": [],
 "windows": [
 {
@@ -1915,6 +1915,460 @@
 "w": "al-quoz|2020-02-17|2020-02-17|",
 "total": 273,
 "pages": 6
+},
+{
+"w": "dubai|2020-03-27|2020-04-02|",
+"total": 434,
+"pages": 9
+},
+{
+"w": "dubai|2020-03-13|2020-03-14|",
+"total": 48,
+"pages": 1
+},
+{
+"w": "dubai|2020-03-07|2020-03-08|",
+"total": 437,
+"pages": 9
+},
+{
+"w": "dubai|2020-03-09|2020-03-09|",
+"total": 574,
+"split": "location",
+"children_sum": 574
+},
+{
+"w": "dubai|2020-03-19|2020-03-20|",
+"total": 302,
+"pages": 7
+},
+{
+"w": "dubai|2020-03-21|2020-03-22|",
+"total": 310,
+"pages": 7
+},
+{
+"w": "dubai|2020-03-03|2020-03-03|",
+"total": 938,
+"split": "location",
+"children_sum": 938
+},
+{
+"w": "dubai|2020-03-05|2020-03-06|",
+"total": 223,
+"pages": 5
+},
+{
+"w": "dubai|2020-03-15|2020-03-15|",
+"total": 504,
+"split": "location",
+"children_sum": 504
+},
+{
+"w": "dubai|2020-03-12|2020-03-12|",
+"total": 650,
+"split": "location",
+"children_sum": 650
+},
+{
+"w": "dubai-investment-park-dip|2020-03-09|2020-03-09|",
+"total": 39,
+"pages": 1
+},
+{
+"w": "deira|2020-03-09|2020-03-09|",
+"total": 29,
+"pages": 1
+},
+{
+"w": "bur-dubai|2020-03-09|2020-03-09|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2020-03-09|2020-03-09|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2020-03-09|2020-03-09|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2020-03-09|2020-03-09|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-lisaili|2020-03-09|2020-03-09|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "business-bay|2020-03-09|2020-03-09|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2020-03-09|2020-03-09|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2020-03-09|2020-03-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barsha|2020-03-09|2020-03-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-nahda|2020-03-09|2020-03-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "global-village|2020-03-09|2020-03-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2020-03-09|2020-03-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2020-03-09|2020-03-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "remraam|2020-03-09|2020-03-09|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2020-03-10|2020-03-10|",
+"total": 351,
+"pages": 8
+},
+{
+"w": "deira|2020-03-03|2020-03-03|",
+"total": 35,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2020-03-03|2020-03-03|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "bur-dubai|2020-03-03|2020-03-03|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "al-barsha|2020-03-03|2020-03-03|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "business-bay|2020-03-03|2020-03-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "umm-ramool|2020-03-03|2020-03-03|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "academic-city|2020-03-03|2020-03-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2020-03-03|2020-03-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-safa|2020-03-03|2020-03-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-wasl|2020-03-03|2020-03-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2020-03-03|2020-03-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "hatta|2020-03-03|2020-03-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2020-03-03|2020-03-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2020-03-04|2020-03-04|",
+"total": 311,
+"pages": 7
+},
+{
+"w": "dubai|2020-03-24|2020-03-24|",
+"total": 258,
+"pages": 6
+},
+{
+"w": "dubai|2020-03-23|2020-03-23|",
+"total": 321,
+"pages": 7
+},
+{
+"w": "dubai|2020-03-25|2020-03-25|",
+"total": 311,
+"pages": 7
+},
+{
+"w": "dubai|2020-03-26|2020-03-26|",
+"total": 330,
+"pages": 7
+},
+{
+"w": "dubai|2020-03-11|2020-03-11|",
+"total": 358,
+"pages": 8
+},
+{
+"w": "deira|2020-03-15|2020-03-15|",
+"total": 21,
+"pages": 1
+},
+{
+"w": "bur-dubai|2020-03-15|2020-03-15|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "business-bay|2020-03-15|2020-03-15|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2020-03-15|2020-03-15|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2020-03-15|2020-03-15|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "jumeirah|2020-03-15|2020-03-15|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-garhoud|2020-03-15|2020-03-15|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-nahda|2020-03-15|2020-03-15|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "international-city|2020-03-15|2020-03-15|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "greens|2020-03-15|2020-03-15|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "world-trade-center|2020-03-15|2020-03-15|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-barsha|2020-03-15|2020-03-15|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-sufouh|2020-03-15|2020-03-15|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-twar|2020-03-15|2020-03-15|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2020-03-12|2020-03-12|",
+"total": 36,
+"pages": 1
+},
+{
+"w": "bur-dubai|2020-03-12|2020-03-12|",
+"total": 26,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2020-03-12|2020-03-12|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "jebel-ali|2020-03-12|2020-03-12|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "deira|2020-03-12|2020-03-12|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2020-03-12|2020-03-12|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2020-03-12|2020-03-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2020-03-12|2020-03-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "international-city|2020-03-12|2020-03-12|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2020-03-12|2020-03-12|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2020-03-12|2020-03-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2020-03-12|2020-03-12|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2020-03-12|2020-03-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2020-03-12|2020-03-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2020-03-12|2020-03-12|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "world-trade-center|2020-03-12|2020-03-12|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2020-03-16|2020-03-16|",
+"total": 221,
+"pages": 5
+},
+{
+"w": "al-muhaisnah|2020-03-09|2020-03-09|",
+"total": 91,
+"pages": 2
+},
+{
+"w": "dubai|2020-03-17|2020-03-17|",
+"total": 457,
+"pages": 10
+},
+{
+"w": "jebel-ali|2020-03-09|2020-03-09|",
+"total": 279,
+"pages": 6
+},
+{
+"w": "dubai|2020-03-18|2020-03-18|",
+"total": 394,
+"pages": 8
+},
+{
+"w": "al-quoz|2020-03-09|2020-03-09|",
+"total": 72,
+"pages": 2
+},
+{
+"w": "dubai-investment-park-dip|2020-03-03|2020-03-03|",
+"total": 417,
+"pages": 9
+},
+{
+"w": "al-muhaisnah|2020-03-03|2020-03-03|",
+"total": 234,
+"pages": 5
+},
+{
+"w": "al-quoz|2020-03-03|2020-03-03|",
+"total": 66,
+"pages": 2
+},
+{
+"w": "jebel-ali|2020-03-03|2020-03-03|",
+"total": 135,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2020-03-15|2020-03-15|",
+"total": 208,
+"pages": 5
+},
+{
+"w": "al-quoz|2020-03-15|2020-03-15|",
+"total": 119,
+"pages": 3
+},
+{
+"w": "jebel-ali|2020-03-15|2020-03-15|",
+"total": 64,
+"pages": 2
+},
+{
+"w": "al-quoz|2020-03-12|2020-03-12|",
+"total": 491,
+"pages": 10
 }
 ]
 }
