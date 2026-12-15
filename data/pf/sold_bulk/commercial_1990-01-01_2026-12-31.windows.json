@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2018-06-07",
-"rows": 3845,
-"requests": 410,
-"seconds": 2092,
+"through": "2018-07-08",
+"rows": 3848,
+"requests": 411,
+"seconds": 2095,
 "errors": [],
 "windows": [
 {
@@ -1684,6 +1684,11 @@
 "w": "dubai|2018-05-08|2018-06-07|",
 "total": null,
 "note": "no page"
+},
+{
+"w": "dubai|2018-06-08|2018-07-08|",
+"total": 3,
+"pages": 1
 }
 ]
 }
