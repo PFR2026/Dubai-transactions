@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2025-12-26",
-"rows": 19666,
-"requests": 746,
-"seconds": 2887,
+"through": "2026-01-26",
+"rows": 19759,
+"requests": 748,
+"seconds": 2891,
 "errors": [],
 "windows": [
 {
@@ -2139,6 +2139,11 @@
 "w": "dubai|2025-11-26|2025-12-26|",
 "total": 170,
 "pages": 4
+},
+{
+"w": "dubai|2025-12-27|2026-01-26|",
+"total": 93,
+"pages": 2
 }
 ]
 }
