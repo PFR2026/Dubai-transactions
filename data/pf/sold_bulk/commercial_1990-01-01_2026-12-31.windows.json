@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2013-11-06",
-"rows": 2021,
-"requests": 339,
-"seconds": 1884,
+"through": "2013-12-07",
+"rows": 2037,
+"requests": 340,
+"seconds": 1887,
 "errors": [],
 "windows": [
 {
@@ -1413,6 +1413,11 @@
 {
 "w": "dubai|2013-10-07|2013-11-06|",
 "total": 31,
+"pages": 1
+},
+{
+"w": "dubai|2013-11-07|2013-12-07|",
+"total": 16,
 "pages": 1
 }
 ]
