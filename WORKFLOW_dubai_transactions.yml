@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       stage:
-        description: "probe, probe2..probe5, pf (Property Finder pull) or pfredo (re-pull busy days of an earlier pf run)"
+        description: "probe, probe2..probe5, pf (Property Finder pull) or pfredo (re-pull busy days of an earlier pf run), pfcap (re-pull over-cap days), pftotals"
         required: true
         default: probe
       cat:
@@ -63,11 +63,14 @@ jobs:
       - name: Probe 6
         if: ${{ inputs.stage == 'probe6' }}
         run: python probe6.py
+      - name: Property Finder totals per year
+        if: ${{ inputs.stage == 'pftotals' }}
+        run: python pf_totals.py
       - name: Probe Bayut
         if: ${{ inputs.stage == 'probe_bayut' }}
         run: python probe_bayut.py
       - name: Property Finder pull
-        if: ${{ inputs.stage == 'pf' || inputs.stage == 'pfredo' }}
+        if: ${{ inputs.stage == 'pf' || inputs.stage == 'pfredo' || inputs.stage == 'pfcap' }}
         env:
           STAGE: ${{ inputs.stage }}
           CAT: ${{ inputs.cat }}
@@ -75,7 +78,7 @@ jobs:
           START: ${{ inputs.start }}
           END: ${{ inputs.end }}
           CONC: ${{ inputs.conc }}
-        run: python pf_pull.py --cat "$CAT" --usage "$USAGE" --start "$START" --end "$END" --conc "$CONC" $( [ "$STAGE" = pfredo ] && echo --redo )
+        run: python pf_pull.py --cat "$CAT" --usage "$USAGE" --start "$START" --end "$END" --conc "$CONC" $( [ "$STAGE" = pfredo ] && echo --redo ) $( [ "$STAGE" = pfcap ] && echo --redo-cap )
       - name: Save results to repo
         if: always()
         run: |

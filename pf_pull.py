@@ -17,6 +17,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 SITE = "https://www.propertyfinder.ae"
 CAP, SIZE = 500, 50
+PRICE_MAX = 4_000_000_000  # AED; top of the price bisection
+AREA_MAX = 5_000_000  # sqft; top of the area bisection
 TYPES = ["1", "35", "22", "20", "10", "5", "45"]  # apt, villa, townhouse, penthouse, building, land, hotel
 
 
@@ -102,12 +104,39 @@ class Puller:
             self.windows.append({"w": label, "total": total, "split": "location", "children_sum": got})
             await asyncio.gather(*[self.window(s, e, c["slugEn"], extra, depth + 1) for c in kids])
             return
-        # still over 500 for one day, one place, one type: take newest and oldest 500
+        # still over 500 for one day, one place, one type: split by price (pf/pt, checked by probe6)
+        if "&pt=" not in extra:
+            self.windows.append({"w": label, "total": total, "split": "price"})
+            await self.range_split(s, e, slug, extra, "pf", "pt", 0, PRICE_MAX)
+            return
+        if "&at=" not in extra:  # one price still over 500: split by area (af/at, checked by probe6)
+            self.windows.append({"w": label, "total": total, "split": "area"})
+            await self.range_split(s, e, slug, extra, "af", "at", 0, AREA_MAX)
+            return
+        # one price and one area still over 500: take newest and oldest 500
         await self.leaf(slug, s, e, total, pp, extra, label + "|td")
         pp2 = await self.get(self.url(slug, s, e, 1, extra + "&sort=ta"))
         if pp2:
             await self.leaf(slug, s, e, total, pp2, extra + "&sort=ta", label + "|ta")
         self.windows.append({"w": label, "total": total, "note": "over cap, first and last 500 only"})
+
+    async def range_split(self, s, e, slug, extra, plo, phi, lo, hi):
+        band = (f"&{plo}={lo}" if lo > 0 else "") + f"&{phi}={hi}"
+        if hi - lo <= 1:  # cannot split further; window() falls back to first/last 500
+            await self.window(s, e, slug, extra + band); return
+        ex = extra + band
+        pp = await self.get(self.url(slug, s, e, 1, ex))
+        label = f"{slug}|{s}|{e}|{ex}"
+        if pp is None:
+            self.windows.append({"w": label, "total": None, "note": "no page"}); return
+        total = ((pp.get("list") or {}).get("totalTransactionCount")) or 0
+        if total == 0:
+            self.windows.append({"w": label, "total": 0}); return
+        if total <= CAP:
+            await self.leaf(slug, s, e, total, pp, ex, label); return
+        mid = (lo + hi) // 2
+        await asyncio.gather(self.range_split(s, e, slug, extra, plo, phi, lo, mid),
+                             self.range_split(s, e, slug, extra, plo, phi, mid + 1, hi))
 
 
 async def main():
@@ -119,6 +148,8 @@ async def main():
     ap.add_argument("--chunk-days", type=int, default=31)
     ap.add_argument("--redo", action="store_true",
                     help="re-pull only the busy days that an earlier run split by community, into <stem>_repair")
+    ap.add_argument("--redo-cap", action="store_true",
+                    help="re-pull only windows an earlier run or repair left over the cap, into <stem>_cap")
     a = ap.parse_args()
     out = pathlib.Path("data/pf") / a.cat; out.mkdir(parents=True, exist_ok=True)
     stem = f"{a.usage}_{a.start}_{a.end}"
@@ -127,6 +158,12 @@ async def main():
         old = json.loads((out / f"{stem}.windows.json").read_text())
         redo = [x["w"].split("|") for x in old["windows"] if x.get("split") == "location" and x["w"].startswith("dubai|")]
         stem += "_repair"
+    if a.redo_cap:
+        for f in (f"{stem}.windows.json", f"{stem}_repair.windows.json"):
+            if (out / f).exists():
+                redo += [x["w"].split("|")[:4] for x in json.loads((out / f).read_text())["windows"]
+                         if "over cap" in str(x.get("note", ""))]
+        stem += "_cap"
     async with async_playwright() as p:
         br = await p.chromium.launch(headless=True)
         ctx = await br.new_context(user_agent=UA, locale="en-US")
@@ -135,8 +172,8 @@ async def main():
         await asyncio.sleep(5)
         P = Puller(ctx.request, a.cat, a.conc, a.usage)
         d = date.fromisoformat(a.start); end = date.fromisoformat(a.end)
-        if a.redo:
-            await asyncio.gather(*[P.window(ws, we, "dubai", ex) for _, ws, we, ex in redo])
+        if a.redo or a.redo_cap:
+            await asyncio.gather(*[P.window(ws, we, sl, ex) for sl, ws, we, ex in redo])
             print(f"redo {len(redo)} windows rows={len(P.rows)} requests={P.n_req} errors={len(P.errors)}", flush=True)
             d = end + timedelta(days=1)
         while d <= end:  # month-sized starting windows keep each query light
