@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2007-07-27",
+"through": "2007-08-27",
 "rows": 34,
-"requests": 234,
-"seconds": 1279,
+"requests": 235,
+"seconds": 1282,
 "errors": [],
 "windows": [
 {
@@ -1042,6 +1042,11 @@
 },
 {
 "w": "dubai|2007-06-27|2007-07-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2007-07-28|2007-08-27|",
 "total": null,
 "note": "no page"
 }
