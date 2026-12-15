@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "1991-10-13",
+"through": "1991-11-13",
 "rows": 0,
-"requests": 21,
-"seconds": 50,
+"requests": 22,
+"seconds": 52,
 "errors": [],
 "windows": [
 {
@@ -112,6 +112,11 @@
 },
 {
 "w": "dubai|1991-09-13|1991-10-13|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1991-10-14|1991-11-13|",
 "total": null,
 "note": "no page"
 }
