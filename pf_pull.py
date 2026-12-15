@@ -22,6 +22,9 @@ AREA_MAX = 5_000_000  # sqft; top of the area bisection
 TYPES = ["1", "35", "22", "20", "10", "5", "45"]  # apt, villa, townhouse, penthouse, building, land, hotel
 
 
+BULK = __import__("os").environ.get("BULK") == "1"
+
+
 def nd(html):
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
     return json.loads(m.group(1)) if m else None
@@ -38,6 +41,8 @@ class Puller:
         q = f"?start_date={s}&end_date={e}&size={SIZE}"
         if self.usage == "commercial":
             q += "&usage=commercial"
+        if BULK:  # bulk deals only (Property Finder leaves them out by default)
+            q += "&bulk_transaction=true"
         if page > 1:
             q += f"&page={page}"
         path = slug if slug == "dubai" else f"dubai/{slug}"  # community pages live under /dubai/
@@ -179,7 +184,7 @@ async def main():
     ap.add_argument("--redo-cap", action="store_true",
                     help="re-pull only windows an earlier run or repair left over the cap, into <stem>_cap")
     a = ap.parse_args()
-    out = pathlib.Path("data/pf") / a.cat; out.mkdir(parents=True, exist_ok=True)
+    out = pathlib.Path("data/pf") / (a.cat + ("_bulk" if BULK else "")); out.mkdir(parents=True, exist_ok=True)
     stem = f"{a.usage}_{a.start}_{a.end}"
     redo = []
     if a.redo:

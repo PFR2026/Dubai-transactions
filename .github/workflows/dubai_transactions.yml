@@ -76,9 +76,10 @@ jobs:
         if: ${{ inputs.stage == 'probe_bayut' }}
         run: python probe_bayut.py
       - name: Property Finder pull
-        if: ${{ inputs.stage == 'pf' || inputs.stage == 'pfredo' || inputs.stage == 'pfcap' }}
+        if: ${{ inputs.stage == 'pf' || inputs.stage == 'pfredo' || inputs.stage == 'pfcap' || inputs.stage == 'pfbulk' }}
         env:
           STAGE: ${{ inputs.stage }}
+          BULK: ${{ inputs.stage == 'pfbulk' && '1' || '0' }}
           CAT: ${{ inputs.cat }}
           USAGE: ${{ inputs.usage }}
           START: ${{ inputs.start }}
