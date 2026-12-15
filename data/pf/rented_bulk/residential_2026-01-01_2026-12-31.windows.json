@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2026-01-01",
 "end": "2026-12-31",
-"complete": false,
-"through": "2026-12-07",
-"rows": 41242,
-"requests": 1133,
-"seconds": 628,
+"complete": true,
+"through": "2026-12-31",
+"rows": 41994,
+"requests": 1153,
+"seconds": 636,
 "errors": [],
 "windows": [
 {
@@ -1221,6 +1221,26 @@
 "w": "dubai|2026-11-18|2026-11-18|&t=45",
 "total": 400,
 "pages": 8
+},
+{
+"w": "dubai|2026-12-20|2026-12-31|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-12-14|2026-12-19|",
+"total": 126,
+"pages": 3
+},
+{
+"w": "dubai|2026-12-11|2026-12-13|",
+"total": 328,
+"pages": 7
+},
+{
+"w": "dubai|2026-12-08|2026-12-10|",
+"total": 298,
+"pages": 6
 }
 ]
 }
