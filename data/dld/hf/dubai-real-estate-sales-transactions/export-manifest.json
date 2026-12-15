@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-07T12:07:59.231Z",
+  "source": "DuckDB warehouse fact_sales (legacy Pulse backfill + DLD gateway imports), trans_group = Sales, not is_stale",
+  "warehouse_generation": 15,
+  "warehouse_pulled_at": "2026-12-07T12:04:25.155Z",
+  "methodology_version": "2.4",
+  "row_count": 1394567,
+  "clean_row_count": 1365573,
+  "coverage": {
+    "from": "1975-01-01",
+    "to": "2026-12-07"
+  },
+  "outputs": {
+    "dld_sales_transactions.csv": {
+      "bytes": 242618978,
+      "sha256": "97587e9d8fc715d123f8cf0e24e86eb12854a5e071abd71bab883886c23813c7"
+    },
+    "dld_sales_transactions.parquet": {
+      "bytes": 22991355,
+      "sha256": "369fcac2ea1cca0fc9075a87eb116082718a6a8c4f7e6fc3800d7bf869810601"
+    }
+  }
+}

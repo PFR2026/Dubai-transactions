@@ -1,0 +1,118 @@
+{
+ "datasets": [
+  {
+   "id": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "card": {
+    "license": "cc-by-4.0",
+    "language": [
+     "en"
+    ],
+    "pretty_name": "Dubai Real Estate Sales Transactions 2004-2026",
+    "tags": [
+     "real-estate",
+     "dubai",
+     "united-arab-emirates",
+     "finance",
+     "tabular",
+     "economics"
+    ],
+    "size_categories": [
+     "1M<n<10M"
+    ]
+   },
+   "lastModified": "2026-12-07T12:08:50.000Z",
+   "tree": [
+    {
+     "path": ".gitattributes",
+     "size": 2567,
+     "type": "file"
+    },
+    {
+     "path": "CITATION.cff",
+     "size": 713,
+     "type": "file"
+    },
+    {
+     "path": "DATA_DICTIONARY.md",
+     "size": 6688,
+     "type": "file"
+    },
+    {
+     "path": "LICENSE.md",
+     "size": 1364,
+     "type": "file"
+    },
+    {
+     "path": "README.md",
+     "size": 5156,
+     "type": "file"
+    },
+    {
+     "path": "dld_sales_transactions.csv",
+     "size": 242618978,
+     "type": "file"
+    },
+    {
+     "path": "dld_sales_transactions.parquet",
+     "size": 22991355,
+     "type": "file"
+    },
+    {
+     "path": "export-manifest.json",
+     "size": 737,
+     "type": "file"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "dataset": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "path": ".gitattributes",
+   "size": 2567,
+   "saved": "data/dld/hf/dubai-real-estate-sales-transactions/.gitattributes"
+  },
+  {
+   "dataset": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "path": "CITATION.cff",
+   "size": 713,
+   "saved": "data/dld/hf/dubai-real-estate-sales-transactions/CITATION.cff"
+  },
+  {
+   "dataset": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "path": "DATA_DICTIONARY.md",
+   "size": 6688,
+   "saved": "data/dld/hf/dubai-real-estate-sales-transactions/DATA_DICTIONARY.md"
+  },
+  {
+   "dataset": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "path": "LICENSE.md",
+   "size": 1364,
+   "saved": "data/dld/hf/dubai-real-estate-sales-transactions/LICENSE.md"
+  },
+  {
+   "dataset": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "path": "README.md",
+   "size": 5156,
+   "saved": "data/dld/hf/dubai-real-estate-sales-transactions/README.md"
+  },
+  {
+   "dataset": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "path": "dld_sales_transactions.csv",
+   "size": 242618978,
+   "skipped": "too big for one git file or over budget"
+  },
+  {
+   "dataset": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "path": "dld_sales_transactions.parquet",
+   "size": 22991355,
+   "saved": "data/dld/hf/dubai-real-estate-sales-transactions/dld_sales_transactions.parquet"
+  },
+  {
+   "dataset": "dubairealestatedata/dubai-real-estate-sales-transactions",
+   "path": "export-manifest.json",
+   "size": 737,
+   "saved": "data/dld/hf/dubai-real-estate-sales-transactions/export-manifest.json"
+  }
+ ]
+}
