@@ -139,6 +139,34 @@ class Puller:
                              self.range_split(s, e, slug, extra, plo, phi, mid + 1, hi))
 
 
+def save(out, stem, a, P, complete, through=None):
+    tmp = out / f"{stem}.jsonl.gz.tmp"
+    with gzip.open(tmp, "wt", encoding="utf-8") as f:
+        for x in P.rows.values():
+            f.write(json.dumps(x, ensure_ascii=False) + "\n")
+    tmp.replace(out / f"{stem}.jsonl.gz")
+    (out / f"{stem}.windows.json").write_text(json.dumps(
+        {"cat": a.cat, "usage": a.usage, "start": a.start, "end": a.end, "complete": complete, "through": through or a.end,
+         "rows": len(P.rows), "requests": P.n_req,
+         "seconds": round(time.time() - P.t0), "errors": P.errors, "windows": P.windows}, indent=0))
+
+
+def push(msg):
+    import subprocess
+    sh = lambda *c: subprocess.run(list(c), capture_output=True, text=True)
+    sh("git", "config", "user.name", "dubai-transactions-bot")
+    sh("git", "config", "user.email", "actions@users.noreply.github.com")
+    sh("git", "add", "-A", "data")
+    if sh("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    sh("git", "commit", "-q", "-m", msg)
+    for i in range(1, 7):
+        if sh("git", "pull", "--rebase", "--autostash", "-q").returncode == 0 and sh("git", "push", "-q").returncode == 0:
+            print("pushed:", msg, flush=True); return
+        time.sleep(i * 7)
+    print("push failed, will retry at next save:", msg, flush=True)
+
+
 async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cat", required=True, choices=["sold", "rented"])
@@ -182,13 +210,11 @@ async def main():
             print(f"{d}..{e} rows={len(P.rows)} requests={P.n_req} errors={len(P.errors)} "
                   f"elapsed={time.time() - P.t0:.0f}s", flush=True)
             d = e + timedelta(days=1)
+            if d <= end:  # save and push what we have after every month, so a crash loses at most one month
+                save(out, stem, a, P, complete=False, through=e.isoformat())
+                push(f"dubai-transactions: partial {a.cat} {a.usage} {a.start} through {e}")
         await br.close()
-    with gzip.open(out / f"{stem}.jsonl.gz", "wt", encoding="utf-8") as f:
-        for x in P.rows.values():
-            f.write(json.dumps(x, ensure_ascii=False) + "\n")
-    (out / f"{stem}.windows.json").write_text(json.dumps(
-        {"cat": a.cat, "usage": a.usage, "start": a.start, "end": a.end, "rows": len(P.rows), "requests": P.n_req,
-         "seconds": round(time.time() - P.t0), "errors": P.errors, "windows": P.windows}, indent=0))
+    save(out, stem, a, P, complete=True)
     print("done rows", len(P.rows), "requests", P.n_req, "errors", len(P.errors))
 
 
