@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2022-01-01",
 "end": "2022-12-31",
-"complete": false,
-"through": "2022-12-07",
-"rows": 24135,
-"requests": 624,
-"seconds": 495,
+"complete": true,
+"through": "2022-12-31",
+"rows": 25749,
+"requests": 664,
+"seconds": 528,
 "errors": [],
 "windows": [
 {
@@ -575,6 +575,36 @@
 "w": "dubai|2022-11-07|2022-11-08|",
 "total": 359,
 "pages": 8
+},
+{
+"w": "dubai|2022-12-08|2022-12-19|",
+"total": 494,
+"pages": 10
+},
+{
+"w": "dubai|2022-12-23|2022-12-25|",
+"total": 85,
+"pages": 2
+},
+{
+"w": "dubai|2022-12-26|2022-12-28|",
+"total": 277,
+"pages": 6
+},
+{
+"w": "dubai|2022-12-29|2022-12-31|",
+"total": 251,
+"pages": 6
+},
+{
+"w": "dubai|2022-12-22|2022-12-22|",
+"total": 91,
+"pages": 2
+},
+{
+"w": "dubai|2022-12-20|2022-12-21|",
+"total": 416,
+"pages": 9
 }
 ]
 }
