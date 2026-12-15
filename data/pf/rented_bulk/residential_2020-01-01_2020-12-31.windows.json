@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2020-01-01",
 "end": "2020-12-31",
-"complete": false,
-"through": "2020-12-06",
-"rows": 22610,
-"requests": 701,
-"seconds": 825,
+"complete": true,
+"through": "2020-12-31",
+"rows": 24122,
+"requests": 739,
+"seconds": 888,
 "errors": [],
 "windows": [
 {
@@ -841,6 +841,36 @@
 "w": "dubai|2020-11-25|2020-11-25|",
 "total": 273,
 "pages": 6
+},
+{
+"w": "dubai|2020-12-20|2020-12-31|",
+"total": 419,
+"pages": 9
+},
+{
+"w": "dubai|2020-12-11|2020-12-13|",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai|2020-12-17|2020-12-19|",
+"total": 21,
+"pages": 1
+},
+{
+"w": "dubai|2020-12-14|2020-12-16|",
+"total": 488,
+"pages": 10
+},
+{
+"w": "dubai|2020-12-07|2020-12-08|",
+"total": 88,
+"pages": 2
+},
+{
+"w": "dubai|2020-12-09|2020-12-10|",
+"total": 475,
+"pages": 10
 }
 ]
 }
