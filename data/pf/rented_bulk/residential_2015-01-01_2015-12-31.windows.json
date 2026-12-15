@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2015-01-01",
 "end": "2015-12-31",
-"complete": false,
-"through": "2015-12-07",
-"rows": 16794,
-"requests": 408,
-"seconds": 486,
+"complete": true,
+"through": "2015-12-31",
+"rows": 18295,
+"requests": 445,
+"seconds": 503,
 "errors": [],
 "windows": [
 {
@@ -284,6 +284,31 @@
 "w": "dubai|2015-11-25|2015-11-26|",
 "total": 402,
 "pages": 9
+},
+{
+"w": "dubai|2015-12-20|2015-12-25|",
+"total": 155,
+"pages": 4
+},
+{
+"w": "dubai|2015-12-14|2015-12-19|",
+"total": 479,
+"pages": 10
+},
+{
+"w": "dubai|2015-12-08|2015-12-13|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2015-12-26|2015-12-28|",
+"total": 328,
+"pages": 7
+},
+{
+"w": "dubai|2015-12-29|2015-12-31|",
+"total": 178,
+"pages": 4
 }
 ]
 }
