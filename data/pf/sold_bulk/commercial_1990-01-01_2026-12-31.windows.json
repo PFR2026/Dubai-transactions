@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2015-05-18",
-"rows": 2584,
-"requests": 360,
-"seconds": 1937,
+"through": "2015-06-18",
+"rows": 2661,
+"requests": 362,
+"seconds": 1941,
 "errors": [],
 "windows": [
 {
@@ -1504,6 +1504,11 @@
 "w": "dubai|2015-04-18|2015-05-18|",
 "total": 6,
 "pages": 1
+},
+{
+"w": "dubai|2015-05-19|2015-06-18|",
+"total": 77,
+"pages": 2
 }
 ]
 }
