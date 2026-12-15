@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2011-04-21",
-"rows": 1230,
-"requests": 304,
-"seconds": 1644,
+"through": "2011-05-22",
+"rows": 1240,
+"requests": 305,
+"seconds": 1647,
 "errors": [],
 "windows": [
 {
@@ -1263,6 +1263,11 @@
 {
 "w": "dubai|2011-03-22|2011-04-21|",
 "total": 32,
+"pages": 1
+},
+{
+"w": "dubai|2011-04-22|2011-05-22|",
+"total": 10,
 "pages": 1
 }
 ]
