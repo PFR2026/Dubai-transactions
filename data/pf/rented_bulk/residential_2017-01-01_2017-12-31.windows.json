@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2017-01-01",
 "end": "2017-12-31",
-"complete": false,
-"through": "2017-12-07",
-"rows": 21299,
-"requests": 615,
-"seconds": 708,
+"complete": true,
+"through": "2017-12-31",
+"rows": 23513,
+"requests": 671,
+"seconds": 720,
 "errors": [],
 "windows": [
 {
@@ -676,6 +676,46 @@
 "w": "al-quoz|2017-11-16|2017-11-16|&t=1&pf=56269&pt=57221",
 "total": 317,
 "pages": 7
+},
+{
+"w": "dubai|2017-12-08|2017-12-13|",
+"total": 366,
+"pages": 8
+},
+{
+"w": "dubai|2017-12-23|2017-12-25|",
+"total": 70,
+"pages": 2
+},
+{
+"w": "dubai|2017-12-26|2017-12-31|",
+"total": 481,
+"pages": 10
+},
+{
+"w": "dubai|2017-12-22|2017-12-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2017-12-14|2017-12-16|",
+"total": 186,
+"pages": 4
+},
+{
+"w": "dubai|2017-12-17|2017-12-19|",
+"total": 483,
+"pages": 10
+},
+{
+"w": "dubai|2017-12-21|2017-12-21|",
+"total": 460,
+"pages": 10
+},
+{
+"w": "dubai|2017-12-20|2017-12-20|",
+"total": 168,
+"pages": 4
 }
 ]
 }
