@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "1990-01-01",
 "end": "2026-12-31",
-"complete": false,
-"through": "2026-12-02",
-"rows": 20977,
-"requests": 777,
-"seconds": 2931,
+"complete": true,
+"through": "2026-12-31",
+"rows": 21023,
+"requests": 778,
+"seconds": 2934,
 "errors": [],
 "windows": [
 {
@@ -2194,6 +2194,11 @@
 "w": "dubai|2026-11-02|2026-12-02|",
 "total": 77,
 "pages": 2
+},
+{
+"w": "dubai|2026-12-03|2026-12-31|",
+"total": 46,
+"pages": 1
 }
 ]
 }
