@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2019-04-13",
-"rows": 4080,
-"requests": 422,
-"seconds": 2149,
+"through": "2019-05-14",
+"rows": 4088,
+"requests": 423,
+"seconds": 2152,
 "errors": [],
 "windows": [
 {
@@ -1733,6 +1733,11 @@
 {
 "w": "dubai|2019-03-14|2019-04-13|",
 "total": 11,
+"pages": 1
+},
+{
+"w": "dubai|2019-04-14|2019-05-14|",
+"total": 8,
 "pages": 1
 }
 ]
