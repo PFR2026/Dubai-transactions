@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "1996-01-10",
+"through": "1996-02-10",
 "rows": 0,
-"requests": 71,
-"seconds": 461,
+"requests": 72,
+"seconds": 463,
 "errors": [],
 "windows": [
 {
@@ -362,6 +362,11 @@
 },
 {
 "w": "dubai|1995-12-11|1996-01-10|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1996-01-11|1996-02-10|",
 "total": null,
 "note": "no page"
 }
