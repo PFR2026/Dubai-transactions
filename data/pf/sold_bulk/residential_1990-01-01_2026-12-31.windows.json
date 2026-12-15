@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2018-03-06",
-"rows": 12111,
-"requests": 544,
-"seconds": 2443,
+"through": "2018-04-06",
+"rows": 12171,
+"requests": 546,
+"seconds": 2446,
 "errors": [],
 "windows": [
 {
@@ -1678,6 +1678,11 @@
 {
 "w": "dubai|2018-02-04|2018-03-06|",
 "total": 65,
+"pages": 2
+},
+{
+"w": "dubai|2018-03-07|2018-04-06|",
+"total": 60,
 "pages": 2
 }
 ]
