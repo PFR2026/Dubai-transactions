@@ -4,10 +4,10 @@
 "start": "2018-01-01",
 "end": "2018-12-31",
 "complete": false,
-"through": "2018-03-03",
-"rows": 3748,
-"requests": 90,
-"seconds": 16,
+"through": "2018-04-03",
+"rows": 6792,
+"requests": 209,
+"seconds": 51,
 "errors": [],
 "windows": [
 {
@@ -68,6 +68,197 @@
 {
 "w": "dubai|2018-02-05|2018-02-08|",
 "total": 457,
+"pages": 10
+},
+{
+"w": "dubai|2018-03-24|2018-03-27|",
+"total": 209,
+"pages": 5
+},
+{
+"w": "dubai|2018-03-20|2018-03-21|",
+"total": 50,
+"pages": 1
+},
+{
+"w": "dubai|2018-03-28|2018-03-31|",
+"total": 214,
+"pages": 5
+},
+{
+"w": "dubai|2018-03-12|2018-03-15|",
+"total": 283,
+"pages": 6
+},
+{
+"w": "dubai|2018-04-01|2018-04-03|",
+"total": 321,
+"pages": 7
+},
+{
+"w": "dubai|2018-03-16|2018-03-19|",
+"total": 255,
+"pages": 6
+},
+{
+"w": "dubai|2018-03-08|2018-03-11|",
+"total": 319,
+"pages": 7
+},
+{
+"w": "dubai|2018-03-23|2018-03-23|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2018-03-22|2018-03-22|",
+"total": 754,
+"split": "type"
+},
+{
+"w": "dubai|2018-03-04|2018-03-05|",
+"total": 456,
+"pages": 10
+},
+{
+"w": "dubai|2018-03-06|2018-03-07|",
+"total": 183,
+"pages": 4
+},
+{
+"w": "dubai|2018-03-22|2018-03-22|&t=1",
+"total": 629,
+"split": "location",
+"children_sum": 629
+},
+{
+"w": "dubai|2018-03-22|2018-03-22|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2018-03-22|2018-03-22|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2018-03-22|2018-03-22|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2018-03-22|2018-03-22|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2018-03-22|2018-03-22|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1",
+"total": 588,
+"split": "price"
+},
+{
+"w": "dubai-investment-park-dip|2018-03-22|2018-03-22|&t=1",
+"total": 39,
+"pages": 1
+},
+{
+"w": "jebel-ali|2018-03-22|2018-03-22|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2018-03-22|2018-03-22|&t=45",
+"total": 125,
+"pages": 3
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=122071&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pf=61036&pt=122070",
+"total": 116,
+"pages": 3
+},
+{
+"w": "al-quoz|2018-03-22|2018-03-22|&t=1&pt=61035",
+"total": 472,
 "pages": 10
 }
 ]
