@@ -1,0 +1,67 @@
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2011-01-01",
+"end": "2015-12-31",
+"rows": 506,
+"requests": 29,
+"seconds": 21,
+"errors": [],
+"windows": [
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1",
+"total": 506,
+"split": "price"
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=15625001&pt=31250000",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pf=7812501&pt=15625000",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|&t=1&pt=7812500",
+"total": 498,
+"pages": 10
+}
+]
+}
