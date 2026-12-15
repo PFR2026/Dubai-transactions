@@ -4,10 +4,10 @@
 "start": "2016-01-01",
 "end": "2016-12-31",
 "complete": false,
-"through": "2016-11-05",
-"rows": 84904,
-"requests": 2988,
-"seconds": 676,
+"through": "2016-12-06",
+"rows": 92981,
+"requests": 3225,
+"seconds": 734,
 "errors": [],
 "windows": [
 {
@@ -5897,6 +5897,374 @@
 "w": "jebel-ali|2016-10-19|2016-10-19|&pf=15259&pt=22888",
 "total": 171,
 "pages": 4
+},
+{
+"w": "dubai|2016-11-18|2016-11-19|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai|2016-12-02|2016-12-03|",
+"total": 24,
+"pages": 1
+},
+{
+"w": "dubai|2016-12-06|2016-12-06|",
+"total": 513,
+"split": "location",
+"children_sum": 513
+},
+{
+"w": "dubai|2016-11-14|2016-11-14|",
+"total": 570,
+"split": "location",
+"children_sum": 570
+},
+{
+"w": "dubai|2016-11-06|2016-11-07|",
+"total": 442,
+"pages": 9
+},
+{
+"w": "dubai|2016-11-10|2016-11-11|",
+"total": 176,
+"pages": 4
+},
+{
+"w": "dubai|2016-11-12|2016-11-13|",
+"total": 456,
+"pages": 10
+},
+{
+"w": "dubai|2016-11-30|2016-11-30|",
+"total": 738,
+"split": "location",
+"children_sum": 738
+},
+{
+"w": "dubai|2016-12-01|2016-12-01|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "umm-al-sheif|2016-12-06|2016-12-06|",
+"total": 30,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2016-12-06|2016-12-06|",
+"total": 42,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2016-12-06|2016-12-06|",
+"total": 19,
+"pages": 1
+},
+{
+"w": "deira|2016-12-06|2016-12-06|",
+"total": 21,
+"pages": 1
+},
+{
+"w": "al-qusais|2016-12-06|2016-12-06|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jebel-ali|2016-12-06|2016-12-06|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2016-12-06|2016-12-06|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-badaa|2016-12-06|2016-12-06|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "bur-dubai|2016-12-06|2016-12-06|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2016-12-06|2016-12-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barsha|2016-12-06|2016-12-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-nahda|2016-12-06|2016-12-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2016-12-06|2016-12-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-design-district|2016-12-06|2016-12-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "international-city|2016-12-06|2016-12-06|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2016-11-24|2016-11-25|",
+"total": 435,
+"pages": 9
+},
+{
+"w": "dubai|2016-11-26|2016-11-27|",
+"total": 410,
+"pages": 9
+},
+{
+"w": "dubai|2016-11-20|2016-11-20|",
+"total": 377,
+"pages": 8
+},
+{
+"w": "international-city|2016-11-14|2016-11-14|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2016-11-14|2016-11-14|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "al-quoz|2016-11-14|2016-11-14|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "al-qusais|2016-11-14|2016-11-14|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2016-11-14|2016-11-14|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "bur-dubai|2016-11-14|2016-11-14|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "deira|2016-11-14|2016-11-14|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-badaa|2016-11-14|2016-11-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barsha|2016-11-14|2016-11-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2016-11-14|2016-11-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2016-11-14|2016-11-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2016-11-14|2016-11-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2016-11-14|2016-11-14|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2016-11-21|2016-11-21|",
+"total": 408,
+"pages": 9
+},
+{
+"w": "dubai|2016-11-15|2016-11-15|",
+"total": 478,
+"pages": 10
+},
+{
+"w": "dubai|2016-11-08|2016-11-08|",
+"total": 344,
+"pages": 7
+},
+{
+"w": "dubai|2016-11-09|2016-11-09|",
+"total": 182,
+"pages": 4
+},
+{
+"w": "dubai|2016-11-16|2016-11-16|",
+"total": 172,
+"pages": 4
+},
+{
+"w": "dubai|2016-11-17|2016-11-17|",
+"total": 383,
+"pages": 8
+},
+{
+"w": "bur-dubai|2016-11-30|2016-11-30|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "deira|2016-11-30|2016-11-30|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2016-11-30|2016-11-30|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-qusais|2016-11-30|2016-11-30|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2016-11-30|2016-11-30|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-garhoud|2016-11-30|2016-11-30|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "business-bay|2016-11-30|2016-11-30|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "international-city|2016-11-30|2016-11-30|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-badaa|2016-11-30|2016-11-30|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2016-11-30|2016-11-30|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2016-11-30|2016-11-30|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2016-11-30|2016-11-30|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2016-11-30|2016-11-30|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2016-12-04|2016-12-04|",
+"total": 387,
+"pages": 8
+},
+{
+"w": "dubai|2016-12-05|2016-12-05|",
+"total": 392,
+"pages": 8
+},
+{
+"w": "al-muhaisnah|2016-12-06|2016-12-06|",
+"total": 302,
+"pages": 7
+},
+{
+"w": "al-quoz|2016-12-06|2016-12-06|",
+"total": 57,
+"pages": 2
+},
+{
+"w": "dubai|2016-11-22|2016-11-22|",
+"total": 414,
+"pages": 9
+},
+{
+"w": "dubai|2016-11-23|2016-11-23|",
+"total": 222,
+"pages": 5
+},
+{
+"w": "dubai|2016-11-28|2016-11-28|",
+"total": 403,
+"pages": 9
+},
+{
+"w": "dubai|2016-11-29|2016-11-29|",
+"total": 114,
+"pages": 3
+},
+{
+"w": "al-khawaneej|2016-11-14|2016-11-14|",
+"total": 187,
+"pages": 4
+},
+{
+"w": "jebel-ali|2016-11-14|2016-11-14|",
+"total": 180,
+"pages": 4
+},
+{
+"w": "al-muhaisnah|2016-11-14|2016-11-14|",
+"total": 97,
+"pages": 2
+},
+{
+"w": "al-quoz|2016-11-30|2016-11-30|",
+"total": 245,
+"pages": 5
+},
+{
+"w": "al-muhaisnah|2016-11-30|2016-11-30|",
+"total": 216,
+"pages": 5
+},
+{
+"w": "jebel-ali|2016-11-30|2016-11-30|",
+"total": 206,
+"pages": 5
 }
 ]
 }
