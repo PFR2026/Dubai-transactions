@@ -1,0 +1,164 @@
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "1990-01-01",
+"end": "2026-12-31",
+"rows": 1177,
+"requests": 48,
+"seconds": 10,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2013-10-03|2013-10-03|",
+"total": 674,
+"split": "location",
+"children_sum": 674
+},
+{
+"w": "dubai|2009-05-31|2009-05-31|",
+"total": 503,
+"split": "location",
+"children_sum": 503
+},
+{
+"w": "jumeirah-village-circle|2013-10-03|2013-10-03|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2013-10-03|2013-10-03|",
+"total": 29,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2013-10-03|2013-10-03|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "palm-jumeirah|2013-10-03|2013-10-03|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "arjan|2013-10-03|2013-10-03|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "deira|2013-10-03|2013-10-03|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "dubai-marina|2013-10-03|2013-10-03|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "international-city|2013-10-03|2013-10-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai-production-city-impz|2013-10-03|2013-10-03|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2013-10-03|2013-10-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-dubai|2013-10-03|2013-10-03|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-jaddaf|2013-10-03|2013-10-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "bur-dubai|2013-10-03|2013-10-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jebel-ali|2013-10-03|2013-10-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "downtown-jebel-ali|2013-10-03|2013-10-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "nad-al-sheba|2013-10-03|2013-10-03|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-warqa-a|2013-10-03|2013-10-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "international-city-phase-2-al-warsan-4|2013-10-03|2013-10-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-sports-city|2013-10-03|2013-10-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2009-05-31|2009-05-31|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jumeirah-village-triangle|2013-10-03|2013-10-03|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2009-05-31|2009-05-31|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2009-05-31|2009-05-31|",
+"total": 1,
+"pages": 1
+},
+{
+"w": "business-bay|2013-10-03|2013-10-03|",
+"total": 94,
+"pages": 2
+},
+{
+"w": "jumeirah-lake-towers|2013-10-03|2013-10-03|",
+"total": 302,
+"pages": 7
+},
+{
+"w": "motor-city|2013-10-03|2013-10-03|",
+"total": 64,
+"pages": 2
+},
+{
+"w": "dubai-silicon-oasis|2013-10-03|2013-10-03|",
+"total": 83,
+"pages": 2
+},
+{
+"w": "business-bay|2009-05-31|2009-05-31|",
+"total": 490,
+"pages": 10
+}
+]
+}
