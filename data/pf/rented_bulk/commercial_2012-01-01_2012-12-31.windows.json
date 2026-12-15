@@ -4,10 +4,10 @@
 "start": "2012-01-01",
 "end": "2012-12-31",
 "complete": false,
-"through": "2012-04-02",
-"rows": 689,
-"requests": 15,
-"seconds": 332,
+"through": "2012-05-03",
+"rows": 937,
+"requests": 20,
+"seconds": 337,
 "errors": [],
 "windows": [
 {
@@ -23,6 +23,11 @@
 {
 "w": "dubai|2012-03-03|2012-04-02|",
 "total": 226,
+"pages": 5
+},
+{
+"w": "dubai|2012-04-03|2012-05-03|",
+"total": 248,
 "pages": 5
 }
 ]
