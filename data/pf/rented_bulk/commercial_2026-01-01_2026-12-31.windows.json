@@ -3,11 +3,11 @@
 "usage": "commercial",
 "start": "2026-01-01",
 "end": "2026-12-31",
-"complete": false,
-"through": "2026-12-07",
-"rows": 171567,
-"requests": 7712,
-"seconds": 1603,
+"complete": true,
+"through": "2026-12-31",
+"rows": 173438,
+"requests": 7760,
+"seconds": 1622,
 "errors": [],
 "windows": [
 {
@@ -22865,6 +22865,41 @@
 "w": "al-quoz|2026-11-12|2026-11-12|&pf=30518&pt=61035",
 "total": 282,
 "pages": 6
+},
+{
+"w": "dubai|2026-12-20|2026-12-31|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-12-14|2026-12-19|",
+"total": 465,
+"pages": 10
+},
+{
+"w": "dubai|2026-12-13|2026-12-13|",
+"total": 25,
+"pages": 1
+},
+{
+"w": "dubai|2026-12-10|2026-12-10|",
+"total": 402,
+"pages": 9
+},
+{
+"w": "dubai|2026-12-11|2026-12-12|",
+"total": 478,
+"pages": 10
+},
+{
+"w": "dubai|2026-12-08|2026-12-08|",
+"total": 251,
+"pages": 6
+},
+{
+"w": "dubai|2026-12-09|2026-12-09|",
+"total": 250,
+"pages": 5
 }
 ]
 }
