@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "1995-05-07",
+"through": "1995-06-07",
 "rows": 0,
-"requests": 63,
-"seconds": 440,
+"requests": 64,
+"seconds": 443,
 "errors": [],
 "windows": [
 {
@@ -322,6 +322,11 @@
 },
 {
 "w": "dubai|1995-04-07|1995-05-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1995-05-08|1995-06-07|",
 "total": null,
 "note": "no page"
 }
