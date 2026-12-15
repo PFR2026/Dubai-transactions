@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2008-07-02",
+"through": "2008-08-02",
 "rows": 99,
-"requests": 245,
-"seconds": 1318,
+"requests": 246,
+"seconds": 1321,
 "errors": [],
 "windows": [
 {
@@ -1099,6 +1099,11 @@
 "w": "dubai|2008-06-02|2008-07-02|",
 "total": 10,
 "pages": 1
+},
+{
+"w": "dubai|2008-07-03|2008-08-02|",
+"total": null,
+"note": "no page"
 }
 ]
 }
