@@ -4,10 +4,10 @@
 "start": "2021-01-01",
 "end": "2021-12-31",
 "complete": false,
-"through": "2021-01-31",
-"rows": 2218,
-"requests": 64,
-"seconds": 10,
+"through": "2021-03-03",
+"rows": 3667,
+"requests": 97,
+"seconds": 133,
 "errors": [],
 "windows": [
 {
@@ -110,6 +110,26 @@
 "w": "dubai-investment-park-dip|2021-01-07|2021-01-07|&t=1",
 "total": 150,
 "pages": 3
+},
+{
+"w": "dubai|2021-02-01|2021-02-08|",
+"total": 430,
+"pages": 9
+},
+{
+"w": "dubai|2021-02-25|2021-03-03|",
+"total": 443,
+"pages": 9
+},
+{
+"w": "dubai|2021-02-09|2021-02-16|",
+"total": 399,
+"pages": 8
+},
+{
+"w": "dubai|2021-02-17|2021-02-24|",
+"total": 177,
+"pages": 4
 }
 ]
 }
