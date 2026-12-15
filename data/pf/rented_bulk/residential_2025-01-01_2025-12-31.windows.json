@@ -4,10 +4,10 @@
 "start": "2025-01-01",
 "end": "2025-12-31",
 "complete": false,
-"through": "2025-07-05",
-"rows": 20690,
-"requests": 571,
-"seconds": 220,
+"through": "2025-08-05",
+"rows": 26673,
+"requests": 805,
+"seconds": 261,
 "errors": [],
 "windows": [
 {
@@ -611,6 +611,433 @@
 "w": "world-trade-center|2025-06-24|2025-06-24|&t=1",
 "total": 120,
 "pages": 3
+},
+{
+"w": "dubai|2025-08-03|2025-08-05|",
+"total": 422,
+"pages": 9
+},
+{
+"w": "dubai|2025-07-22|2025-07-25|",
+"total": 338,
+"pages": 7
+},
+{
+"w": "dubai|2025-07-30|2025-08-02|",
+"total": 434,
+"pages": 9
+},
+{
+"w": "dubai|2025-07-26|2025-07-29|",
+"total": 444,
+"pages": 9
+},
+{
+"w": "dubai|2025-07-10|2025-07-13|",
+"total": 415,
+"pages": 9
+},
+{
+"w": "dubai|2025-07-18|2025-07-21|",
+"total": 400,
+"pages": 8
+},
+{
+"w": "dubai|2025-07-08|2025-07-09|",
+"total": 460,
+"pages": 10
+},
+{
+"w": "dubai|2025-07-06|2025-07-07|",
+"total": 86,
+"pages": 2
+},
+{
+"w": "dubai|2025-07-14|2025-07-14|",
+"total": 974,
+"split": "type"
+},
+{
+"w": "dubai|2025-07-15|2025-07-15|",
+"total": 1296,
+"split": "type"
+},
+{
+"w": "dubai|2025-07-16|2025-07-16|",
+"total": 634,
+"split": "type"
+},
+{
+"w": "dubai|2025-07-14|2025-07-14|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-14|2025-07-14|&t=1",
+"total": 741,
+"split": "location",
+"children_sum": 741
+},
+{
+"w": "dubai|2025-07-14|2025-07-14|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-14|2025-07-14|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-14|2025-07-14|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-14|2025-07-14|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-15|2025-07-15|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-15|2025-07-15|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-15|2025-07-15|&t=1",
+"total": 1280,
+"split": "location",
+"children_sum": 1280
+},
+{
+"w": "dubai|2025-07-15|2025-07-15|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-15|2025-07-15|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-17|2025-07-17|",
+"total": 80,
+"pages": 2
+},
+{
+"w": "dubai|2025-07-15|2025-07-15|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-15|2025-07-15|&t=45",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai|2025-07-16|2025-07-16|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-16|2025-07-16|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-16|2025-07-16|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-16|2025-07-16|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-07-16|2025-07-16|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1",
+"total": 528,
+"split": "price"
+},
+{
+"w": "al-badaa|2025-07-14|2025-07-14|&t=1",
+"total": 22,
+"pages": 1
+},
+{
+"w": "al-quoz|2025-07-14|2025-07-14|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2025-07-14|2025-07-14|&t=1",
+"total": 19,
+"pages": 1
+},
+{
+"w": "deira|2025-07-14|2025-07-14|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2025-07-14|2025-07-14|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jebel-ali|2025-07-14|2025-07-14|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2025-07-14|2025-07-14|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "mirdif|2025-07-14|2025-07-14|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1",
+"total": 1248,
+"split": "price"
+},
+{
+"w": "dubai|2025-07-14|2025-07-14|&t=45",
+"total": 233,
+"pages": 5
+},
+{
+"w": "bur-dubai|2025-07-15|2025-07-15|&t=1",
+"total": 14,
+"pages": 1
+},
+{
+"w": "deira|2025-07-15|2025-07-15|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2025-07-15|2025-07-15|&t=1",
+"total": 6,
+"pages": 1
+},
+{
+"w": "business-bay|2025-07-15|2025-07-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2025-07-15|2025-07-15|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-quoz|2025-07-15|2025-07-15|&t=1",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2025-07-16|2025-07-16|&t=1",
+"total": 292,
+"pages": 6
+},
+{
+"w": "dubai|2025-07-16|2025-07-16|&t=45",
+"total": 342,
+"pages": 7
+},
+{
+"w": "remraam|2025-07-14|2025-07-14|&t=1",
+"total": 137,
+"pages": 3
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=244141&pt=488281",
+"total": 12,
+"pages": 1
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=122071&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pt=122070",
+"total": 48,
+"pages": 1
+},
+{
+"w": "al-qusais|2025-07-14|2025-07-14|&t=1&pf=122071&pt=244140",
+"total": 468,
+"pages": 10
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=61036&pt=122070",
+"total": 330,
+"pages": 7
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pt=30517",
+"total": null,
+"note": "no page"
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=30518&pt=45776",
+"total": 432,
+"pages": 9
+},
+{
+"w": "tijarah-town|2025-07-15|2025-07-15|&t=1&pf=45777&pt=61035",
+"total": 486,
+"pages": 10
 }
 ]
 }
