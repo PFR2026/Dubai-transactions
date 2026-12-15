@@ -4,10 +4,10 @@
 "start": "2021-01-01",
 "end": "2021-12-31",
 "complete": false,
-"through": "2021-08-05",
-"rows": 58395,
-"requests": 2068,
-"seconds": 551,
+"through": "2021-09-05",
+"rows": 66797,
+"requests": 2346,
+"seconds": 622,
 "errors": [],
 "windows": [
 {
@@ -4284,6 +4284,469 @@
 {
 "w": "jebel-ali|2021-07-14|2021-07-14|",
 "total": 308,
+"pages": 7
+},
+{
+"w": "dubai|2021-09-03|2021-09-05|",
+"total": 411,
+"pages": 9
+},
+{
+"w": "dubai|2021-08-20|2021-08-21|",
+"total": 47,
+"pages": 1
+},
+{
+"w": "dubai|2021-08-12|2021-08-13|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai|2021-08-06|2021-08-07|",
+"total": 37,
+"pages": 1
+},
+{
+"w": "dubai|2021-09-02|2021-09-02|",
+"total": 736,
+"split": "location",
+"children_sum": 736
+},
+{
+"w": "dubai|2021-08-14|2021-08-15|",
+"total": 426,
+"pages": 9
+},
+{
+"w": "dubai|2021-08-25|2021-08-25|",
+"total": 962,
+"split": "location",
+"children_sum": 962
+},
+{
+"w": "dubai|2021-08-26|2021-08-27|",
+"total": 404,
+"pages": 9
+},
+{
+"w": "dubai|2021-08-28|2021-08-29|",
+"total": 500,
+"pages": 10
+},
+{
+"w": "dubai|2021-08-08|2021-08-08|",
+"total": 698,
+"split": "location",
+"children_sum": 698
+},
+{
+"w": "dubai|2021-08-30|2021-08-30|",
+"total": 407,
+"pages": 9
+},
+{
+"w": "dubai|2021-08-31|2021-08-31|",
+"total": 192,
+"pages": 4
+},
+{
+"w": "deira|2021-09-02|2021-09-02|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2021-09-02|2021-09-02|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "al-barsha|2021-09-02|2021-09-02|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "international-city|2021-09-02|2021-09-02|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-qusais|2021-09-02|2021-09-02|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "bur-dubai|2021-09-02|2021-09-02|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-lisaili|2021-09-02|2021-09-02|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2021-09-02|2021-09-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2021-09-02|2021-09-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rowaiyah-3|2021-09-02|2021-09-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2021-09-02|2021-09-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2021-09-02|2021-09-02|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-golf-estates|2021-09-02|2021-09-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2021-09-02|2021-09-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2021-09-02|2021-09-02|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2021-09-01|2021-09-01|",
+"total": 460,
+"pages": 10
+},
+{
+"w": "dubai|2021-08-22|2021-08-22|",
+"total": 360,
+"pages": 8
+},
+{
+"w": "dubai|2021-08-16|2021-08-16|",
+"total": 287,
+"pages": 6
+},
+{
+"w": "dubai|2021-08-17|2021-08-17|",
+"total": 289,
+"pages": 6
+},
+{
+"w": "dubai|2021-08-23|2021-08-23|",
+"total": 470,
+"pages": 10
+},
+{
+"w": "dubai|2021-08-18|2021-08-18|",
+"total": 218,
+"pages": 5
+},
+{
+"w": "dubai|2021-08-19|2021-08-19|",
+"total": 364,
+"pages": 8
+},
+{
+"w": "dubai|2021-08-24|2021-08-24|",
+"total": 279,
+"pages": 6
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|",
+"total": 771,
+"split": "price"
+},
+{
+"w": "al-warsan-3|2021-08-25|2021-08-25|",
+"total": 30,
+"pages": 1
+},
+{
+"w": "bur-dubai|2021-08-25|2021-08-25|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "deira|2021-08-25|2021-08-25|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "al-qusais|2021-08-25|2021-08-25|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2021-08-25|2021-08-25|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2021-08-25|2021-08-25|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "world-trade-center|2021-08-25|2021-08-25|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "international-city|2021-08-25|2021-08-25|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-barsha|2021-08-25|2021-08-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2021-08-25|2021-08-25|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2021-08-25|2021-08-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2021-08-25|2021-08-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-silicon-oasis|2021-08-25|2021-08-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mudon|2021-08-25|2021-08-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2021-08-10|2021-08-10|",
+"total": 226,
+"pages": 5
+},
+{
+"w": "dubai|2021-08-09|2021-08-09|",
+"total": 189,
+"pages": 4
+},
+{
+"w": "dubai|2021-08-11|2021-08-11|",
+"total": 437,
+"pages": 9
+},
+{
+"w": "dubai-industrial-city|2021-08-08|2021-08-08|",
+"total": 23,
+"pages": 1
+},
+{
+"w": "deira|2021-08-08|2021-08-08|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "international-city|2021-08-08|2021-08-08|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jumeirah|2021-08-08|2021-08-08|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2021-08-08|2021-08-08|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "bur-dubai|2021-08-08|2021-08-08|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-garhoud|2021-08-08|2021-08-08|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-twar|2021-08-08|2021-08-08|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-barsha|2021-08-08|2021-08-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "world-trade-center|2021-08-08|2021-08-08|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "business-bay|2021-08-08|2021-08-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2021-08-08|2021-08-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2021-09-02|2021-09-02|",
+"total": 273,
+"pages": 6
+},
+{
+"w": "jebel-ali|2021-09-02|2021-09-02|",
+"total": 150,
+"pages": 3
+},
+{
+"w": "al-quoz|2021-09-02|2021-09-02|",
+"total": 126,
+"pages": 3
+},
+{
+"w": "dubai-investment-park-dip|2021-09-02|2021-09-02|",
+"total": 102,
+"pages": 3
+},
+{
+"w": "al-quoz|2021-08-25|2021-08-25|",
+"total": 75,
+"pages": 2
+},
+{
+"w": "jebel-ali|2021-08-08|2021-08-08|",
+"total": 325,
+"pages": 7
+},
+{
+"w": "al-muhaisnah|2021-08-08|2021-08-08|",
+"total": 207,
+"pages": 5
+},
+{
+"w": "al-quoz|2021-08-08|2021-08-08|",
+"total": 76,
+"pages": 2
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=244141&pt=488281",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=122071&pt=244140",
+"total": 1,
+"pages": 1
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=61036&pt=122070",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=30518&pt=61035",
+"total": 147,
+"pages": 3
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pf=15259&pt=30517",
+"total": 298,
+"pages": 6
+},
+{
+"w": "jebel-ali|2021-08-25|2021-08-25|&pt=15258",
+"total": 321,
 "pages": 7
 }
 ]
