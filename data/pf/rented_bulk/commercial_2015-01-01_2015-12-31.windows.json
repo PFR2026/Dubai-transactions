@@ -4,10 +4,10 @@
 "start": "2015-01-01",
 "end": "2015-12-31",
 "complete": false,
-"through": "2015-11-06",
-"rows": 68226,
-"requests": 2170,
-"seconds": 686,
+"through": "2015-12-07",
+"rows": 73944,
+"requests": 2336,
+"seconds": 736,
 "errors": [],
 "windows": [
 {
@@ -3318,6 +3318,269 @@
 "w": "jebel-ali|2015-10-25|2015-10-25|",
 "total": 109,
 "pages": 3
+},
+{
+"w": "dubai|2015-11-27|2015-11-30|",
+"total": 436,
+"pages": 9
+},
+{
+"w": "dubai|2015-12-01|2015-12-04|",
+"total": 256,
+"pages": 6
+},
+{
+"w": "dubai|2015-12-05|2015-12-07|",
+"total": 400,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-11|2015-11-14|",
+"total": 274,
+"pages": 6
+},
+{
+"w": "dubai|2015-11-18|2015-11-18|",
+"total": 506,
+"split": "location",
+"children_sum": 506
+},
+{
+"w": "dubai|2015-11-23|2015-11-23|",
+"total": 568,
+"split": "location",
+"children_sum": 568
+},
+{
+"w": "dubai|2015-11-25|2015-11-25|",
+"total": 501,
+"split": "location",
+"children_sum": 501
+},
+{
+"w": "dubai|2015-11-19|2015-11-20|",
+"total": 335,
+"pages": 7
+},
+{
+"w": "dubai|2015-11-21|2015-11-21|",
+"total": 33,
+"pages": 1
+},
+{
+"w": "dubai|2015-11-07|2015-11-08|",
+"total": 212,
+"pages": 5
+},
+{
+"w": "dubai|2015-11-15|2015-11-15|",
+"total": 367,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-16|2015-11-16|",
+"total": 142,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2015-11-18|2015-11-18|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "deira|2015-11-18|2015-11-18|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-11-18|2015-11-18|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-11-18|2015-11-18|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2015-11-18|2015-11-18|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "business-bay|2015-11-18|2015-11-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-11-18|2015-11-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-11-23|2015-11-23|",
+"total": 42,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-11-23|2015-11-23|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "international-city|2015-11-23|2015-11-23|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "deira|2015-11-23|2015-11-23|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-satwa|2015-11-23|2015-11-23|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-11-23|2015-11-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2015-11-23|2015-11-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-11-23|2015-11-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2015-11-17|2015-11-17|",
+"total": 212,
+"pages": 5
+},
+{
+"w": "dubai|2015-11-24|2015-11-24|",
+"total": 191,
+"pages": 4
+},
+{
+"w": "international-city|2015-11-25|2015-11-25|",
+"total": 31,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-11-25|2015-11-25|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-11-25|2015-11-25|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-11-25|2015-11-25|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-11-25|2015-11-25|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "deira|2015-11-25|2015-11-25|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-11-25|2015-11-25|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2015-11-25|2015-11-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-11-25|2015-11-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2015-11-25|2015-11-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2015-11-25|2015-11-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2015-11-25|2015-11-25|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2015-11-26|2015-11-26|",
+"total": 183,
+"pages": 4
+},
+{
+"w": "dubai|2015-11-22|2015-11-22|",
+"total": 471,
+"pages": 10
+},
+{
+"w": "dubai|2015-11-09|2015-11-09|",
+"total": 400,
+"pages": 8
+},
+{
+"w": "dubai|2015-11-10|2015-11-10|",
+"total": 231,
+"pages": 5
+},
+{
+"w": "dubai-investment-park-dip|2015-11-18|2015-11-18|",
+"total": 169,
+"pages": 4
+},
+{
+"w": "jebel-ali|2015-11-18|2015-11-18|",
+"total": 228,
+"pages": 5
+},
+{
+"w": "al-quoz|2015-11-18|2015-11-18|",
+"total": 54,
+"pages": 2
+},
+{
+"w": "al-quoz|2015-11-23|2015-11-23|",
+"total": 245,
+"pages": 5
+},
+{
+"w": "dubai-investment-park-dip|2015-11-23|2015-11-23|",
+"total": 222,
+"pages": 5
+},
+{
+"w": "al-muhaisnah|2015-11-25|2015-11-25|",
+"total": 323,
+"pages": 7
+},
+{
+"w": "al-quoz|2015-11-25|2015-11-25|",
+"total": 81,
+"pages": 2
 }
 ]
 }
