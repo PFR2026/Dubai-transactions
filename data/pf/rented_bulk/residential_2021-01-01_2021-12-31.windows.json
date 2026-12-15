@@ -4,10 +4,10 @@
 "start": "2021-01-01",
 "end": "2021-12-31",
 "complete": false,
-"through": "2021-08-05",
-"rows": 14015,
-"requests": 361,
-"seconds": 237,
+"through": "2021-09-05",
+"rows": 16983,
+"requests": 447,
+"seconds": 251,
 "errors": [],
 "windows": [
 {
@@ -350,6 +350,122 @@
 "w": "dubai|2021-07-15|2021-07-15|",
 "total": 431,
 "pages": 9
+},
+{
+"w": "dubai|2021-08-06|2021-08-13|",
+"total": 203,
+"pages": 5
+},
+{
+"w": "dubai|2021-08-14|2021-08-21|",
+"total": 344,
+"pages": 7
+},
+{
+"w": "dubai|2021-09-03|2021-09-05|",
+"total": 43,
+"pages": 1
+},
+{
+"w": "dubai|2021-08-28|2021-08-29|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "dubai|2021-08-30|2021-08-31|",
+"total": 294,
+"pages": 6
+},
+{
+"w": "dubai|2021-08-24|2021-08-25|",
+"total": 418,
+"pages": 9
+},
+{
+"w": "dubai|2021-08-26|2021-08-26|",
+"total": 680,
+"split": "type"
+},
+{
+"w": "dubai|2021-08-22|2021-08-23|",
+"total": 272,
+"pages": 6
+},
+{
+"w": "dubai|2021-08-27|2021-08-27|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2021-09-01|2021-09-01|",
+"total": 270,
+"pages": 6
+},
+{
+"w": "dubai|2021-09-02|2021-09-02|",
+"total": 427,
+"pages": 9
+},
+{
+"w": "dubai|2021-08-26|2021-08-26|&t=1",
+"total": 680,
+"split": "location",
+"children_sum": 680
+},
+{
+"w": "dubai|2021-08-26|2021-08-26|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2021-08-26|2021-08-26|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2021-08-26|2021-08-26|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2021-08-26|2021-08-26|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2021-08-26|2021-08-26|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2021-08-26|2021-08-26|&t=45",
+"total": null,
+"note": "no page"
+},
+{
+"w": "bur-dubai|2021-08-26|2021-08-26|&t=1",
+"total": 5,
+"pages": 1
+},
+{
+"w": "international-city|2021-08-26|2021-08-26|&t=1",
+"total": 23,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2021-08-26|2021-08-26|&t=1",
+"total": 163,
+"pages": 4
+},
+{
+"w": "tijarah-town|2021-08-26|2021-08-26|&t=1",
+"total": 416,
+"pages": 9
+},
+{
+"w": "dubai-south-dubai-world-central|2021-08-26|2021-08-26|&t=1",
+"total": 73,
+"pages": 2
 }
 ]
 }
