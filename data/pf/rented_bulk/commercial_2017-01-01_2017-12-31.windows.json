@@ -4,10 +4,10 @@
 "start": "2017-01-01",
 "end": "2017-12-31",
 "complete": false,
-"through": "2017-06-04",
-"rows": 46131,
-"requests": 1759,
-"seconds": 584,
+"through": "2017-07-05",
+"rows": 53787,
+"requests": 2006,
+"seconds": 747,
 "errors": [],
 "windows": [
 {
@@ -3582,6 +3582,378 @@
 "w": "jebel-ali|2017-05-22|2017-05-22|&pf=29821&pt=29822&af=153&at=172",
 "total": null,
 "note": "no page"
+},
+{
+"w": "dubai|2017-06-09|2017-06-10|",
+"total": 31,
+"pages": 1
+},
+{
+"w": "dubai|2017-06-23|2017-06-24|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai|2017-06-25|2017-06-28|",
+"total": 391,
+"pages": 8
+},
+{
+"w": "dubai|2017-06-13|2017-06-14|",
+"total": 261,
+"pages": 6
+},
+{
+"w": "dubai|2017-06-15|2017-06-16|",
+"total": 463,
+"pages": 10
+},
+{
+"w": "dubai|2017-06-08|2017-06-08|",
+"total": 540,
+"split": "location",
+"children_sum": 540
+},
+{
+"w": "dubai|2017-06-17|2017-06-18|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2017-06-29|2017-06-30|",
+"total": 245,
+"pages": 5
+},
+{
+"w": "dubai|2017-07-05|2017-07-05|",
+"total": 444,
+"pages": 9
+},
+{
+"w": "dubai|2017-07-04|2017-07-04|",
+"total": 1402,
+"split": "location",
+"children_sum": 1402
+},
+{
+"w": "dubai|2017-07-01|2017-07-02|",
+"total": 316,
+"pages": 7
+},
+{
+"w": "dubai|2017-06-07|2017-06-07|",
+"total": 424,
+"pages": 9
+},
+{
+"w": "deira|2017-06-08|2017-06-08|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2017-06-08|2017-06-08|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-barsha|2017-06-08|2017-06-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2017-06-08|2017-06-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-nahda|2017-06-08|2017-06-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bur-dubai|2017-06-08|2017-06-08|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2017-06-08|2017-06-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-satwa|2017-06-08|2017-06-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2017-06-08|2017-06-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "international-city|2017-06-08|2017-06-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2017-06-08|2017-06-08|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2017-06-05|2017-06-05|",
+"total": 490,
+"pages": 10
+},
+{
+"w": "dubai|2017-06-06|2017-06-06|",
+"total": 193,
+"pages": 4
+},
+{
+"w": "dubai|2017-06-19|2017-06-19|",
+"total": 205,
+"pages": 5
+},
+{
+"w": "dubai|2017-06-20|2017-06-20|",
+"total": 435,
+"pages": 9
+},
+{
+"w": "dubai|2017-06-11|2017-06-11|",
+"total": 468,
+"pages": 10
+},
+{
+"w": "dubai|2017-06-12|2017-06-12|",
+"total": 245,
+"pages": 5
+},
+{
+"w": "dubai|2017-07-03|2017-07-03|",
+"total": 110,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|",
+"total": 635,
+"split": "price"
+},
+{
+"w": "deira|2017-07-04|2017-07-04|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2017-07-04|2017-07-04|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2017-07-04|2017-07-04|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2017-07-04|2017-07-04|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "bur-dubai|2017-07-04|2017-07-04|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "business-bay|2017-07-04|2017-07-04|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-twar|2017-07-04|2017-07-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai-media-city|2017-07-04|2017-07-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-manara|2017-07-04|2017-07-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2017-07-04|2017-07-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "arjan|2017-07-04|2017-07-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2017-07-04|2017-07-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "umm-ramool|2017-07-04|2017-07-04|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-wasl|2017-07-04|2017-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah|2017-07-04|2017-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "the-views|2017-07-04|2017-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2017-06-22|2017-06-22|",
+"total": 475,
+"pages": 10
+},
+{
+"w": "dubai|2017-06-21|2017-06-21|",
+"total": 176,
+"pages": 4
+},
+{
+"w": "al-khawaneej|2017-06-08|2017-06-08|",
+"total": 229,
+"pages": 5
+},
+{
+"w": "al-quoz|2017-06-08|2017-06-08|",
+"total": 102,
+"pages": 3
+},
+{
+"w": "dubai-investment-park-dip|2017-06-08|2017-06-08|",
+"total": 100,
+"pages": 2
+},
+{
+"w": "jebel-ali|2017-06-08|2017-06-08|",
+"total": 72,
+"pages": 2
+},
+{
+"w": "jebel-ali|2017-07-04|2017-07-04|",
+"total": 480,
+"pages": 10
+},
+{
+"w": "al-quoz|2017-07-04|2017-07-04|",
+"total": 197,
+"pages": 4
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=122071&pt=244140",
+"total": 20,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=61036&pt=122070",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=30518&pt=61035",
+"total": 103,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pt=15258",
+"total": 136,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2017-07-04|2017-07-04|&pf=15259&pt=30517",
+"total": 376,
+"pages": 8
 }
 ]
 }
