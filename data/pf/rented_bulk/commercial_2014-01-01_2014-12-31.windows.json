@@ -3,11 +3,11 @@
 "usage": "commercial",
 "start": "2014-01-01",
 "end": "2014-12-31",
-"complete": false,
-"through": "2014-12-07",
-"rows": 27052,
-"requests": 654,
-"seconds": 443,
+"complete": true,
+"through": "2014-12-31",
+"rows": 31606,
+"requests": 799,
+"seconds": 482,
 "errors": [],
 "windows": [
 {
@@ -429,6 +429,284 @@
 "w": "dubai|2014-11-11|2014-11-14|",
 "total": 251,
 "pages": 6
+},
+{
+"w": "dubai|2014-12-31|2014-12-31|",
+"total": 568,
+"split": "location",
+"children_sum": 568
+},
+{
+"w": "dubai|2014-12-08|2014-12-10|",
+"total": 488,
+"pages": 10
+},
+{
+"w": "dubai|2014-12-22|2014-12-22|",
+"total": 519,
+"split": "location",
+"children_sum": 519
+},
+{
+"w": "dubai|2014-12-26|2014-12-28|",
+"total": 197,
+"pages": 4
+},
+{
+"w": "dubai|2014-12-17|2014-12-19|",
+"total": 239,
+"pages": 5
+},
+{
+"w": "dubai|2014-12-14|2014-12-16|",
+"total": 352,
+"pages": 8
+},
+{
+"w": "deira|2014-12-31|2014-12-31|",
+"total": 34,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2014-12-31|2014-12-31|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "bur-dubai|2014-12-31|2014-12-31|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "international-city|2014-12-31|2014-12-31|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-garhoud|2014-12-31|2014-12-31|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "jebel-ali|2014-12-31|2014-12-31|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2014-12-31|2014-12-31|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "al-badaa|2014-12-31|2014-12-31|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-aweer|2014-12-31|2014-12-31|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-qusais|2014-12-31|2014-12-31|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-festival-city|2014-12-31|2014-12-31|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "mirdif|2014-12-31|2014-12-31|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2014-12-11|2014-12-11|",
+"total": 503,
+"split": "location",
+"children_sum": 503
+},
+{
+"w": "dubai|2014-12-12|2014-12-12|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2014-12-13|2014-12-13|",
+"total": 63,
+"pages": 2
+},
+{
+"w": "dubai|2014-12-20|2014-12-21|",
+"total": 261,
+"pages": 6
+},
+{
+"w": "deira|2014-12-22|2014-12-22|",
+"total": 30,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2014-12-22|2014-12-22|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "bur-dubai|2014-12-22|2014-12-22|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2014-12-22|2014-12-22|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-badaa|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "business-bay|2014-12-22|2014-12-22|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-qusais|2014-12-22|2014-12-22|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-rashidiya|2014-12-22|2014-12-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-twar|2014-12-22|2014-12-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-marina|2014-12-22|2014-12-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2014-12-23|2014-12-24|",
+"total": 497,
+"pages": 10
+},
+{
+"w": "dubai|2014-12-25|2014-12-25|",
+"total": 121,
+"pages": 3
+},
+{
+"w": "dubai|2014-12-29|2014-12-29|",
+"total": 285,
+"pages": 6
+},
+{
+"w": "dubai|2014-12-30|2014-12-30|",
+"total": 461,
+"pages": 10
+},
+{
+"w": "al-muhaisnah|2014-12-31|2014-12-31|",
+"total": 263,
+"pages": 6
+},
+{
+"w": "al-quoz|2014-12-31|2014-12-31|",
+"total": 198,
+"pages": 4
+},
+{
+"w": "dubai-investment-park-dip|2014-12-11|2014-12-11|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "deira|2014-12-11|2014-12-11|",
+"total": 17,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2014-12-11|2014-12-11|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "bur-dubai|2014-12-11|2014-12-11|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-badaa|2014-12-11|2014-12-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-garhoud|2014-12-11|2014-12-11|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-qusais|2014-12-11|2014-12-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2014-12-11|2014-12-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "business-bay|2014-12-11|2014-12-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "international-city|2014-12-11|2014-12-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jebel-ali|2014-12-11|2014-12-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2014-12-11|2014-12-11|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-quoz|2014-12-22|2014-12-22|",
+"total": 100,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2014-12-22|2014-12-22|",
+"total": 271,
+"pages": 6
+},
+{
+"w": "jebel-ali|2014-12-22|2014-12-22|",
+"total": 63,
+"pages": 2
+},
+{
+"w": "al-muhaisnah|2014-12-11|2014-12-11|",
+"total": 364,
+"pages": 8
+},
+{
+"w": "al-quoz|2014-12-11|2014-12-11|",
+"total": 75,
+"pages": 2
 }
 ]
 }
