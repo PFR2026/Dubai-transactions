@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "1990-12-07",
+"through": "1991-01-07",
 "rows": 0,
-"requests": 11,
-"seconds": 302,
+"requests": 12,
+"seconds": 305,
 "errors": [],
 "windows": [
 {
@@ -62,6 +62,11 @@
 },
 {
 "w": "dubai|1990-11-07|1990-12-07|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1990-12-08|1991-01-07|",
 "total": null,
 "note": "no page"
 }
