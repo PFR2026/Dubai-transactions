@@ -1,0 +1,43 @@
+# Goes in the repo at .github/workflows/nightly_update.yml
+# Nightly update of Dubai transactions at 11 PM Dubai time (19:00 UTC).
+# Pulls the last 35 days (120 on Fridays) of sales and rentals from Property Finder,
+# then daily.py writes what is new or changed to data/daily/<date>/ with a summary.json.
+name: nightly-update
+on:
+  schedule:
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "all (pull then diff) or diff (diff only, no pull)"
+        required: false
+        default: all
+permissions:
+  contents: write
+concurrency:
+  group: nightly-update
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install playwright==1.47.0
+          python -m playwright install --with-deps chromium
+      - name: Pull new transactions and find what changed
+        run: python daily.py "${{ inputs.mode || 'all' }}"
+      - name: Save results to repo
+        if: always()
+        run: |
+          git config user.name "dubai-transactions-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -m "nightly-update: $(TZ=Asia/Dubai date +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*7)); done
