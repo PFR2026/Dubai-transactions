@@ -4,10 +4,10 @@
 "start": "2015-01-01",
 "end": "2015-12-31",
 "complete": false,
-"through": "2015-01-31",
-"rows": 5663,
-"requests": 153,
-"seconds": 31,
+"through": "2015-03-03",
+"rows": 14157,
+"requests": 429,
+"seconds": 155,
 "errors": [],
 "windows": [
 {
@@ -175,6 +175,398 @@
 "w": "international-city|2015-01-27|2015-01-27|",
 "total": 57,
 "pages": 2
+},
+{
+"w": "dubai|2015-02-13|2015-02-14|",
+"total": 42,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-17|2015-02-17|",
+"total": 639,
+"split": "location",
+"children_sum": 639
+},
+{
+"w": "dubai|2015-02-27|2015-02-28|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-19|2015-02-20|",
+"total": 137,
+"pages": 3
+},
+{
+"w": "dubai|2015-02-05|2015-02-06|",
+"total": 395,
+"pages": 8
+},
+{
+"w": "dubai|2015-02-07|2015-02-08|",
+"total": 293,
+"pages": 6
+},
+{
+"w": "dubai|2015-02-21|2015-02-22|",
+"total": 363,
+"pages": 8
+},
+{
+"w": "dubai|2015-02-23|2015-02-24|",
+"total": 439,
+"pages": 9
+},
+{
+"w": "dubai|2015-03-03|2015-03-03|",
+"total": 225,
+"pages": 5
+},
+{
+"w": "dubai|2015-02-26|2015-02-26|",
+"total": 1368,
+"split": "location",
+"children_sum": 1368
+},
+{
+"w": "deira|2015-02-17|2015-02-17|",
+"total": 29,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-02-17|2015-02-17|",
+"total": 7,
+"pages": 1
+},
+{
+"w": "al-garhoud|2015-02-17|2015-02-17|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-02-17|2015-02-17|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-17|2015-02-17|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-17|2015-02-17|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-17|2015-02-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jebel-ali|2015-02-17|2015-02-17|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-18|2015-02-18|",
+"total": 380,
+"pages": 8
+},
+{
+"w": "dubai|2015-02-01|2015-02-01|",
+"total": 353,
+"pages": 8
+},
+{
+"w": "dubai|2015-02-02|2015-02-02|",
+"total": 177,
+"pages": 4
+},
+{
+"w": "dubai|2015-02-03|2015-02-03|",
+"total": 284,
+"pages": 6
+},
+{
+"w": "dubai|2015-02-04|2015-02-04|",
+"total": 442,
+"pages": 9
+},
+{
+"w": "dubai|2015-02-10|2015-02-10|",
+"total": 340,
+"pages": 7
+},
+{
+"w": "dubai|2015-02-09|2015-02-09|",
+"total": 310,
+"pages": 7
+},
+{
+"w": "dubai|2015-02-11|2015-02-11|",
+"total": 366,
+"pages": 8
+},
+{
+"w": "dubai|2015-02-12|2015-02-12|",
+"total": 255,
+"pages": 6
+},
+{
+"w": "dubai|2015-03-01|2015-03-01|",
+"total": 339,
+"pages": 7
+},
+{
+"w": "dubai|2015-03-02|2015-03-02|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2015-02-25|2015-02-25|",
+"total": 186,
+"pages": 4
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|",
+"total": 663,
+"split": "price"
+},
+{
+"w": "al-muhaisnah|2015-02-26|2015-02-26|",
+"total": 44,
+"pages": 1
+},
+{
+"w": "al-warsan-3|2015-02-26|2015-02-26|",
+"total": 30,
+"pages": 1
+},
+{
+"w": "deira|2015-02-26|2015-02-26|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-02-26|2015-02-26|",
+"total": 14,
+"pages": 1
+},
+{
+"w": "international-city|2015-02-26|2015-02-26|",
+"total": 10,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-02-26|2015-02-26|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-02-26|2015-02-26|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-02-26|2015-02-26|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2015-02-26|2015-02-26|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "motor-city|2015-02-26|2015-02-26|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-02-26|2015-02-26|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "umm-ramool|2015-02-26|2015-02-26|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2015-02-15|2015-02-15|",
+"total": 427,
+"pages": 9
+},
+{
+"w": "dubai|2015-02-16|2015-02-16|",
+"total": 372,
+"pages": 8
+},
+{
+"w": "al-quoz|2015-02-17|2015-02-17|",
+"total": 224,
+"pages": 5
+},
+{
+"w": "al-muhaisnah|2015-02-17|2015-02-17|",
+"total": 265,
+"pages": 6
+},
+{
+"w": "dubai-investment-park-dip|2015-02-17|2015-02-17|",
+"total": 93,
+"pages": 2
+},
+{
+"w": "jebel-ali|2015-02-26|2015-02-26|",
+"total": 437,
+"pages": 9
+},
+{
+"w": "dubai-investment-park-dip|2015-02-26|2015-02-26|",
+"total": 127,
+"pages": 3
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=122071&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=61036&pt=122070",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=30518&pt=61035",
+"total": 13,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pt=7629",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=15259&pt=30517",
+"total": 86,
+"pages": 2
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=7630&pt=11444",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=11445&pt=13351",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=14306&pt=15258",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=13352&pt=13828",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=14068&pt=14305",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=13949&pt=14067",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=13889&pt=13948",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=13859&pt=13888",
+"total": 290,
+"pages": 6
+},
+{
+"w": "al-quoz|2015-02-26|2015-02-26|&pf=13829&pt=13858",
+"total": 274,
+"pages": 6
 }
 ]
 }
