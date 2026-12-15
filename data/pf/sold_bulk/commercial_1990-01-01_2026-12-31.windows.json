@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "1993-05-24",
+"through": "1993-06-24",
 "rows": 0,
-"requests": 40,
-"seconds": 379,
+"requests": 41,
+"seconds": 382,
 "errors": [],
 "windows": [
 {
@@ -207,6 +207,11 @@
 },
 {
 "w": "dubai|1993-04-24|1993-05-24|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1993-05-25|1993-06-24|",
 "total": null,
 "note": "no page"
 }
