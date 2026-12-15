@@ -1,0 +1,2518 @@
+[
+{
+"status": 200,
+"total": 149410,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 149410
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": ""
+},
+{
+"status": 200,
+"total": 919163,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 919163
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?period=10y"
+},
+{
+"status": 200,
+"total": 1278311,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1278311
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?start_date=1990-01-01&end_date=2026-12-31"
+},
+{
+"status": 200,
+"total": 106858,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 106858
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?start_date=1990-01-01&end_date=2026-12-31&usage=commercial"
+},
+{
+"status": 200,
+"total": 1278311,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1278311
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?start_date=1990-01-01&end_date=2026-12-31&usage=residential"
+},
+{
+"status": 200,
+"total": 1278311,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1278311
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?start_date=1990-01-01&end_date=2026-12-31&usage=all"
+},
+{
+"status": 200,
+"total": 1278311,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1278311
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?start_date=1990-01-01&end_date=2026-12-31&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 1278311,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1278311
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?start_date=1990-01-01&end_date=2026-12-31&bulk_transaction=include"
+},
+{
+"status": 200,
+"total": 21023,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 21023
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?start_date=1990-01-01&end_date=2026-12-31&bulk_transaction=true"
+},
+{
+"status": 200,
+"total": 1278311,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1278311
+},
+"pp_keys": [
+"_nextI18Next",
+"abTests",
+"adConfig",
+"appConfig",
+"blockSnowplowTracking",
+"category",
+"childLocations",
+"city",
+"cmsMeta",
+"countryConfigs",
+"devicePlatform",
+"env",
+"environment",
+"featureFlags",
+"featureToggles",
+"filters",
+"flagshipId",
+"fragmentsResponse",
+"hasAppBannerCookie",
+"insights",
+"list",
+"listingsUrl",
+"location",
+"locationBreadcrumbs",
+"market",
+"metaTemplate",
+"pageName",
+"pageType",
+"pageUrl",
+"properties",
+"referer",
+"remoteFlags",
+"search",
+"seoContent",
+"seoLinks",
+"serverTraceId",
+"summary"
+],
+"bulk_rows": 0,
+"query": "?start_date=1990-01-01&end_date=2026-12-31&is_bulk=1"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1990,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1990,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1991,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1991,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1992,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1992,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1993,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1993,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1994,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1994,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1995,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1995,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1996,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "residential",
+"year": 1996,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 20,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 2,
+"totalTransactionCount": 20
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 1997,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 20,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 2,
+"totalTransactionCount": 20
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 1997,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 635,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 635
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 1998,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 635,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 635
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 1998,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 526,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 526
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 1999,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 526,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 526
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 1999,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 571,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 571
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2000,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 571,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 571
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2000,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 935,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 935
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2001,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 935,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 935
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2001,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 1309,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1309
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2002,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 1309,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1309
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2002,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 1460,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1460
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2003,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 1460,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1460
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2003,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 1941,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1941
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2004,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 1941,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1941
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2004,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 1572,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1572
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2005,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 1572,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1572
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2005,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 1855,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1855
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2006,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 1855,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1855
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2006,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 7066,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 7066
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2007,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 7066,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 7066
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2007,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 17348,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 17348
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2008,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 17348,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 17348
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2008,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 65812,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 65812
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2009,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 65812,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 65812
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2009,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 37265,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 37265
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2010,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 37265,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 37265
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2010,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 23697,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 23697
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2011,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 23697,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 23697
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2011,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 29319,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 29319
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2012,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 29319,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 29319
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2012,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 51575,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 51575
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2013,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 51575,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 51575
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2013,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 45679,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 45679
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2014,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 45679,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 45679
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2014,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 38955,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 38955
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2015,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 38955,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 38955
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2015,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 33389,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 33389
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2016,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 33389,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 33389
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2016,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 40832,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 40832
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2017,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 40832,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 40832
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2017,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 28222,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 28222
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2018,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 28222,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 28222
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2018,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 34000,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 34000
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2019,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 34000,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 34000
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2019,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 30616,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 30616
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2020,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 30616,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 30616
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2020,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 54612,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 54612
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2021,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 54612,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 54612
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2021,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 90646,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 90646
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2022,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 90646,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 90646
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2022,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 124693,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 124693
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2023,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 124693,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 124693
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2023,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 171676,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 171676
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2024,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 171676,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 171676
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2024,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 203282,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 203282
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2025,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 203282,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 203282
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2025,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 138803,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 138803
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2026,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 138803,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 138803
+},
+"bulk_rows": 0,
+"usage": "residential",
+"year": 2026,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1990,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1990,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1991,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1991,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1992,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1992,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1993,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1993,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1994,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1994,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1995,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1995,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1996,
+"bulk": ""
+},
+{
+"status": 404,
+"total": 0,
+"usage": "commercial",
+"year": 1996,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 18,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 2,
+"totalTransactionCount": 18
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 1997,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 18,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 2,
+"totalTransactionCount": 18
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 1997,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 262,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 27,
+"totalTransactionCount": 262
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 1998,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 262,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 27,
+"totalTransactionCount": 262
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 1998,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 161,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 17,
+"totalTransactionCount": 161
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 1999,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 161,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 17,
+"totalTransactionCount": 161
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 1999,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 169,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 17,
+"totalTransactionCount": 169
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2000,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 169,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 17,
+"totalTransactionCount": 169
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2000,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 210,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 21,
+"totalTransactionCount": 210
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2001,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 210,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 21,
+"totalTransactionCount": 210
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2001,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 354,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 36,
+"totalTransactionCount": 354
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2002,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 354,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 36,
+"totalTransactionCount": 354
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2002,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 495,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 495
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2003,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 495,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 495
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2003,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 723,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 723
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2004,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 723,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 723
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2004,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 850,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 850
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2005,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 850,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 850
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2005,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 658,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 658
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2006,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 658,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 658
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2006,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 1313,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1313
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2007,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 1313,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 1313
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2007,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 2601,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 2601
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2008,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 2601,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 2601
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2008,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 12551,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 12551
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2009,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 12551,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 12551
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2009,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 4676,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4676
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2010,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 4676,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4676
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2010,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 4464,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4464
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2011,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 4464,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4464
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2011,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 6212,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 6212
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2012,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 6212,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 6212
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2012,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 8597,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 8597
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2013,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 8597,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 8597
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2013,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 6870,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 6870
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2014,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 6870,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 6870
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2014,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 4775,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4775
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2015,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 4775,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4775
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2015,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 4510,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4510
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2016,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 4510,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4510
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2016,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 3567,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 3567
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2017,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 3567,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 3567
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2017,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 2350,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 2350
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2018,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 2350,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 2350
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2018,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 2247,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 2247
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2019,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 2247,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 2247
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2019,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 2103,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 2103
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2020,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 2103,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 2103
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2020,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 3718,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 3718
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2021,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 3718,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 3718
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2021,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 4268,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4268
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2022,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 4268,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 4268
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2022,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 6104,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 6104
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2023,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 6104,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 6104
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2023,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 6034,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 6034
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2024,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 6034,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 6034
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2024,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 8128,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 8128
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2025,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 8128,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 8128
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2025,
+"bulk": "&bulk_transaction=only"
+},
+{
+"status": 200,
+"total": 7870,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 7870
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2026,
+"bulk": ""
+},
+{
+"status": 200,
+"total": 7870,
+"list_keys": {
+"category": "1",
+"pageSize": 10,
+"selectedPageNo": "1",
+"totalPageCount": 50,
+"totalTransactionCount": 7870
+},
+"bulk_rows": 0,
+"usage": "commercial",
+"year": 2026,
+"bulk": "&bulk_transaction=only"
+}
+]
