@@ -4,10 +4,10 @@
 "start": "2024-01-01",
 "end": "2024-12-31",
 "complete": false,
-"through": "2024-07-04",
-"rows": 16092,
-"requests": 395,
-"seconds": 87,
+"through": "2024-08-04",
+"rows": 19592,
+"requests": 526,
+"seconds": 128,
 "errors": [],
 "windows": [
 {
@@ -274,6 +274,212 @@
 "w": "dubai|2024-06-05|2024-06-05|",
 "total": 261,
 "pages": 6
+},
+{
+"w": "dubai|2024-07-21|2024-07-28|",
+"total": 389,
+"pages": 8
+},
+{
+"w": "dubai|2024-07-13|2024-07-16|",
+"total": 385,
+"pages": 8
+},
+{
+"w": "dubai|2024-08-02|2024-08-04|",
+"total": 124,
+"pages": 3
+},
+{
+"w": "dubai|2024-07-05|2024-07-08|",
+"total": 85,
+"pages": 2
+},
+{
+"w": "dubai|2024-07-29|2024-07-30|",
+"total": 422,
+"pages": 9
+},
+{
+"w": "dubai|2024-07-31|2024-08-01|",
+"total": 244,
+"pages": 5
+},
+{
+"w": "dubai|2024-07-17|2024-07-18|",
+"total": 435,
+"pages": 9
+},
+{
+"w": "dubai|2024-07-19|2024-07-20|",
+"total": 177,
+"pages": 4
+},
+{
+"w": "dubai|2024-07-09|2024-07-10|",
+"total": 333,
+"pages": 7
+},
+{
+"w": "dubai|2024-07-11|2024-07-11|",
+"total": 884,
+"split": "type"
+},
+{
+"w": "dubai|2024-07-12|2024-07-12|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai|2024-07-11|2024-07-11|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-07-11|2024-07-11|&t=1",
+"total": 832,
+"split": "location",
+"children_sum": 832
+},
+{
+"w": "dubai|2024-07-11|2024-07-11|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-07-11|2024-07-11|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-07-11|2024-07-11|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2024-07-11|2024-07-11|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1",
+"total": 814,
+"split": "price"
+},
+{
+"w": "deira|2024-07-11|2024-07-11|&t=1",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2024-07-11|2024-07-11|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "bur-dubai|2024-07-11|2024-07-11|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2024-07-11|2024-07-11|&t=45",
+"total": 52,
+"pages": 2
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=122071&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=91554&pt=122070",
+"total": null,
+"note": "no page"
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pt=61035",
+"total": 212,
+"pages": 5
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=61036&pt=76294",
+"total": 216,
+"pages": 5
+},
+{
+"w": "business-bay|2024-07-11|2024-07-11|&t=1&pf=76295&pt=91553",
+"total": 386,
+"pages": 8
 }
 ]
 }
