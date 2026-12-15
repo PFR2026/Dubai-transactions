@@ -4,10 +4,10 @@
 "start": "2022-01-01",
 "end": "2022-12-31",
 "complete": false,
-"through": "2022-10-06",
-"rows": 19343,
-"requests": 492,
-"seconds": 391,
+"through": "2022-11-06",
+"rows": 22062,
+"requests": 571,
+"seconds": 406,
 "errors": [],
 "windows": [
 {
@@ -414,6 +414,122 @@
 "w": "dubai|2022-09-21|2022-09-21|&t=45",
 "total": 490,
 "pages": 10
+},
+{
+"w": "dubai|2022-10-31|2022-11-06|",
+"total": 279,
+"pages": 6
+},
+{
+"w": "dubai|2022-10-23|2022-10-26|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2022-10-07|2022-10-10|",
+"total": 247,
+"pages": 5
+},
+{
+"w": "dubai|2022-10-19|2022-10-22|",
+"total": 194,
+"pages": 4
+},
+{
+"w": "dubai|2022-10-15|2022-10-18|",
+"total": 367,
+"pages": 8
+},
+{
+"w": "dubai|2022-10-27|2022-10-30|",
+"total": 203,
+"pages": 5
+},
+{
+"w": "dubai|2022-10-11|2022-10-12|",
+"total": 397,
+"pages": 8
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|",
+"total": 643,
+"split": "type"
+},
+{
+"w": "dubai|2022-10-14|2022-10-14|",
+"total": 28,
+"pages": 1
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|&t=35",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|&t=1",
+"total": 634,
+"split": "location",
+"children_sum": 634
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2022-10-13|2022-10-13|&t=45",
+"total": 6,
+"pages": 1
+},
+{
+"w": "arjan|2022-10-13|2022-10-13|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "al-nahda|2022-10-13|2022-10-13|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2022-10-13|2022-10-13|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "international-city|2022-10-13|2022-10-13|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2022-10-13|2022-10-13|&t=1",
+"total": 303,
+"pages": 7
+},
+{
+"w": "deira|2022-10-13|2022-10-13|&t=1",
+"total": 174,
+"pages": 4
+},
+{
+"w": "mirdif|2022-10-13|2022-10-13|&t=1",
+"total": 112,
+"pages": 3
 }
 ]
 }
