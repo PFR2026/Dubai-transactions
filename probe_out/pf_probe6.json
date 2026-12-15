@@ -1,0 +1,467 @@
+{
+ "base": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&pf=1000000": {
+  "status": 200,
+  "total": 595,
+  "first_ids": [
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1",
+   "02266703aa2f5853e185f7ac0de7d90f"
+  ],
+  "first_price": [
+   2880888,
+   2446888,
+   2194888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&pt=1000000": {
+  "status": 200,
+  "total": 265,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "01d5be44e3f7bc992b7aaf3bff276fed",
+   "0267d17ea16dc48958efca80f8bdbec0"
+  ],
+  "first_price": [
+   806888,
+   796888,
+   862888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&min_price=1000000": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&max_price=1000000": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&price_from=1000000": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&price_to=1000000": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&pmin=1000000": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&pmax=1000000": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&af=1000": {
+  "status": 200,
+  "total": 378,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "01d5be44e3f7bc992b7aaf3bff276fed",
+   "0237829e7eae2edc269e7237b21741c6"
+  ],
+  "first_price": [
+   806888,
+   796888,
+   1039888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&at=1000": {
+  "status": 200,
+  "total": 482,
+  "first_ids": [
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1",
+   "02266703aa2f5853e185f7ac0de7d90f"
+  ],
+  "first_price": [
+   2880888,
+   2446888,
+   2194888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&min_area=1000": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&max_area=1000": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&bdr[]=0": {
+  "status": 200,
+  "total": 73,
+  "first_ids": [
+   "02434e803bbcf59d7a68ba1d02aca0f4",
+   "032500f9058fb85e89b31913195ef750",
+   "0667112abd1816b1345de95c52ba6757"
+  ],
+  "first_price": [
+   1611888,
+   1688888,
+   1645888
+  ],
+  "first_beds": [
+   0,
+   0,
+   0
+  ]
+ },
+ "&bdr[]=1": {
+  "status": 200,
+  "total": 463,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&bdr[]=2": {
+  "status": 200,
+  "total": 286,
+  "first_ids": [
+   "029f1aa25e1a1717392d60a1b25df67b",
+   "038bf116895fb234bca140a039e6b33b",
+   "04090599efb949c3ce8fc1ad8e33f390"
+  ],
+  "first_price": [
+   1254888,
+   1322888,
+   1699888
+  ],
+  "first_beds": [
+   2,
+   2,
+   2
+  ]
+ },
+ "&bdr[]=3": {
+  "status": 200,
+  "total": 36,
+  "first_ids": [
+   "2ff42b8e5ccab0ddfbe72fd777719beb",
+   "317e8f02f1b704666d4438bd5e0473ba",
+   "4089203de6cbdb688da134b08795d868"
+  ],
+  "first_price": [
+   3789888,
+   5996888,
+   4214888
+  ],
+  "first_beds": [
+   3,
+   3,
+   3
+  ]
+ },
+ "&bdr[]=4": {
+  "status": 404,
+  "total": null,
+  "first_ids": [],
+  "first_price": [],
+  "first_beds": []
+ },
+ "&bdr[]=5": {
+  "status": 404,
+  "total": null,
+  "first_ids": [],
+  "first_price": [],
+  "first_beds": []
+ },
+ "&bdr[]=6": {
+  "status": 404,
+  "total": null,
+  "first_ids": [],
+  "first_price": [],
+  "first_beds": []
+ },
+ "&bdr[]=7": {
+  "status": 404,
+  "total": null,
+  "first_ids": [],
+  "first_price": [],
+  "first_beds": []
+ },
+ "&sort=pa": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "4cb7125ba0e386c34ec2771d921bfa47",
+   "78a7e409d2888436a01ef087d4e4fc88",
+   "9d780c40e13d4e4b5b508b409088670c"
+  ],
+  "first_price": [
+   439770,
+   584888,
+   588888
+  ],
+  "first_beds": [
+   0,
+   1,
+   1
+  ]
+ },
+ "&sort=pd": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "f7103316f12e8a97bf7f06bb7bd67128",
+   "3b6b8539b199324e50bb217eceb56199",
+   "317e8f02f1b704666d4438bd5e0473ba"
+  ],
+  "first_price": [
+   11840888,
+   9850888,
+   5996888
+  ],
+  "first_beds": [
+   null,
+   null,
+   3
+  ]
+ },
+ "&sort=sqa": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "ec03f320f5732d4ad1925c261c82b6e8",
+   "3bd8cddb0b5fbba7a35002595ca5e996",
+   "a9d948382897a3860901614902abcea0"
+  ],
+  "first_price": [
+   766888,
+   790888,
+   896888
+  ],
+  "first_beds": [
+   1,
+   1,
+   2
+  ]
+ },
+ "&sort=sqd": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "af4c82636d45a6639448bb21a6cec9df",
+   "82c671214baeac0687f1cbcaf2369380",
+   "19e4fafacd1bbe014659ca77ca759d12"
+  ],
+  "first_price": [
+   2398888,
+   2370888,
+   3641888
+  ],
+  "first_beds": [
+   0,
+   0,
+   1
+  ]
+ },
+ "&sort=ta": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ },
+ "&sort=td": {
+  "status": 200,
+  "total": 860,
+  "first_ids": [
+   "00e0e1a531225ec01fa3458caadf9e0d",
+   "013d16a16c1381d85a287c2e52d4cf63",
+   "0197665f8097707031f6b6b693565ac1"
+  ],
+  "first_price": [
+   806888,
+   2880888,
+   2446888
+  ],
+  "first_beds": [
+   1,
+   1,
+   1
+  ]
+ }
+}
