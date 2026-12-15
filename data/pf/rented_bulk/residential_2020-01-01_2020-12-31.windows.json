@@ -1,0 +1,455 @@
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2020-01-01",
+"end": "2020-12-31",
+"complete": false,
+"through": "2020-01-31",
+"rows": 4771,
+"requests": 247,
+"seconds": 89,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2020-01-01|2020-01-04|",
+"total": 309,
+"pages": 7
+},
+{
+"w": "dubai|2020-01-25|2020-01-28|",
+"total": 242,
+"pages": 5
+},
+{
+"w": "dubai|2020-01-09|2020-01-12|",
+"total": 175,
+"pages": 4
+},
+{
+"w": "dubai|2020-01-29|2020-01-31|",
+"total": 358,
+"pages": 8
+},
+{
+"w": "dubai|2020-01-17|2020-01-18|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "dubai|2020-01-07|2020-01-07|",
+"total": 1348,
+"split": "type"
+},
+{
+"w": "dubai|2020-01-08|2020-01-08|",
+"total": 25,
+"pages": 1
+},
+{
+"w": "dubai|2020-01-19|2020-01-20|",
+"total": 497,
+"pages": 10
+},
+{
+"w": "dubai|2020-01-13|2020-01-14|",
+"total": 126,
+"pages": 3
+},
+{
+"w": "dubai|2020-01-05|2020-01-05|",
+"total": 128,
+"pages": 3
+},
+{
+"w": "dubai|2020-01-23|2020-01-24|",
+"total": 64,
+"pages": 2
+},
+{
+"w": "dubai|2020-01-06|2020-01-06|",
+"total": 459,
+"pages": 10
+},
+{
+"w": "dubai|2020-01-07|2020-01-07|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2020-01-07|2020-01-07|&t=1",
+"total": 1348,
+"split": "location",
+"children_sum": 1348
+},
+{
+"w": "dubai|2020-01-07|2020-01-07|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2020-01-07|2020-01-07|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2020-01-07|2020-01-07|&t=45",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2020-01-07|2020-01-07|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2020-01-07|2020-01-07|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2020-01-16|2020-01-16|",
+"total": 342,
+"pages": 7
+},
+{
+"w": "dubai|2020-01-15|2020-01-15|",
+"total": 240,
+"pages": 5
+},
+{
+"w": "dubai|2020-01-21|2020-01-21|",
+"total": 394,
+"pages": 8
+},
+{
+"w": "dubai|2020-01-22|2020-01-22|",
+"total": 143,
+"pages": 3
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1",
+"total": 1122,
+"split": "price"
+},
+{
+"w": "jumeirah|2020-01-07|2020-01-07|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2020-01-07|2020-01-07|&t=1",
+"total": 36,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2020-01-07|2020-01-07|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "deira|2020-01-07|2020-01-07|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "international-city|2020-01-07|2020-01-07|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "bur-dubai|2020-01-07|2020-01-07|&t=1",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-quoz|2020-01-07|2020-01-07|&t=1",
+"total": 116,
+"pages": 3
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=488282&pt=976562",
+"total": 264,
+"pages": 6
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=244141&pt=366211",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=366212&pt=427246",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=427247&pt=442505",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=457765&pt=488281",
+"total": 264,
+"pages": 6
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=442506&pt=450135",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453951&pt=457764",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=450136&pt=452043",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=452044&pt=452997",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=452998&pt=453474",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453475&pt=453712",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453713&pt=453831",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453892&pt=453950",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453832&pt=453861",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453862&pt=453876",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453885&pt=453891",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453881&pt=453884",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880",
+"total": 594,
+"split": "area"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453877&pt=453878",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=2500001&at=5000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=1250001&at=2500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=625001&at=1250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=312501&at=625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=156251&at=312500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=78126&at=156250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=39063&at=78125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=19532&at=39062",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=9766&at=19531",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=4883&at=9765",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=2442&at=4882",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=1221&at=2441",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=611&at=1220",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&at=305",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=306&at=458",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=459&at=534",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=573&at=610",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=535&at=553",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=554&at=563",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=569&at=572",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=567&at=568",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=566&at=566",
+"total": null,
+"note": "no page"
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=564&at=565|td",
+"total": 594,
+"pages": 10
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=564&at=565|ta",
+"total": 594,
+"pages": 10
+},
+{
+"w": "town-square|2020-01-07|2020-01-07|&t=1&pf=453879&pt=453880&af=564&at=565",
+"total": 594,
+"note": "over cap, first and last 500 only"
+}
+]
+}
