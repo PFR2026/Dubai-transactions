@@ -4,16 +4,21 @@
 "start": "2012-01-01",
 "end": "2012-12-31",
 "complete": false,
-"through": "2012-01-31",
-"rows": 273,
-"requests": 6,
-"seconds": 2,
+"through": "2012-03-02",
+"rows": 463,
+"requests": 10,
+"seconds": 167,
 "errors": [],
 "windows": [
 {
 "w": "dubai|2012-01-01|2012-01-31|",
 "total": 273,
 "pages": 6
+},
+{
+"w": "dubai|2012-02-01|2012-03-02|",
+"total": 190,
+"pages": 4
 }
 ]
 }
