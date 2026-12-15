@@ -1,0 +1,1730 @@
+[
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2000-01-01",
+"end": "2000-06-30",
+"status": 200,
+"total": 315
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2000-07-01",
+"end": "2000-12-31",
+"status": 200,
+"total": 256
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2001-01-01",
+"end": "2001-06-30",
+"status": 200,
+"total": 488
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2001-07-01",
+"end": "2001-12-31",
+"status": 200,
+"total": 447
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2002-01-01",
+"end": "2002-06-30",
+"status": 200,
+"total": 831
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2002-07-01",
+"end": "2002-12-31",
+"status": 200,
+"total": 478
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2003-01-01",
+"end": "2003-06-30",
+"status": 200,
+"total": 699
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2003-07-01",
+"end": "2003-12-31",
+"status": 200,
+"total": 761
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2004-01-01",
+"end": "2004-06-30",
+"status": 200,
+"total": 1057
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2004-07-01",
+"end": "2004-12-31",
+"status": 200,
+"total": 884
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2005-01-01",
+"end": "2005-06-30",
+"status": 200,
+"total": 993
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2005-07-01",
+"end": "2005-12-31",
+"status": 200,
+"total": 579
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2006-01-01",
+"end": "2006-06-30",
+"status": 200,
+"total": 779
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2006-07-01",
+"end": "2006-12-31",
+"status": 200,
+"total": 1076
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2007-01-01",
+"end": "2007-06-30",
+"status": 200,
+"total": 2104
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2007-07-01",
+"end": "2007-12-31",
+"status": 200,
+"total": 4962
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2008-01-01",
+"end": "2008-06-30",
+"status": 200,
+"total": 6711
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2008-07-01",
+"end": "2008-12-31",
+"status": 200,
+"total": 10637
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2009-01-01",
+"end": "2009-06-30",
+"status": 200,
+"total": 36560
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2009-07-01",
+"end": "2009-12-31",
+"status": 200,
+"total": 29252
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2010-01-01",
+"end": "2010-06-30",
+"status": 200,
+"total": 25290
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2010-07-01",
+"end": "2010-12-31",
+"status": 200,
+"total": 11975
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2011-01-01",
+"end": "2011-06-30",
+"status": 200,
+"total": 13049
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2011-07-01",
+"end": "2011-12-31",
+"status": 200,
+"total": 10648
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2012-01-01",
+"end": "2012-06-30",
+"status": 200,
+"total": 12878
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2012-07-01",
+"end": "2012-12-31",
+"status": 200,
+"total": 16441
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2013-01-01",
+"end": "2013-06-30",
+"status": 200,
+"total": 21741
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2013-07-01",
+"end": "2013-12-31",
+"status": 200,
+"total": 29834
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2014-01-01",
+"end": "2014-06-30",
+"status": 200,
+"total": 23654
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2014-07-01",
+"end": "2014-12-31",
+"status": 200,
+"total": 22025
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2015-01-01",
+"end": "2015-06-30",
+"status": 200,
+"total": 20101
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2015-07-01",
+"end": "2015-12-31",
+"status": 200,
+"total": 18854
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2016-01-01",
+"end": "2016-06-30",
+"status": 200,
+"total": 16316
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2016-07-01",
+"end": "2016-12-31",
+"status": 200,
+"total": 17073
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2017-01-01",
+"end": "2017-06-30",
+"status": 200,
+"total": 21732
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2017-07-01",
+"end": "2017-12-31",
+"status": 200,
+"total": 19100
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2018-01-01",
+"end": "2018-06-30",
+"status": 200,
+"total": 15094
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2018-07-01",
+"end": "2018-12-31",
+"status": 200,
+"total": 13128
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2019-01-01",
+"end": "2019-06-30",
+"status": 200,
+"total": 14874
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2019-07-01",
+"end": "2019-12-31",
+"status": 200,
+"total": 19126
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2020-01-01",
+"end": "2020-06-30",
+"status": 200,
+"total": 13514
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2020-07-01",
+"end": "2020-12-31",
+"status": 200,
+"total": 17102
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2021-01-01",
+"end": "2021-06-30",
+"status": 200,
+"total": 23898
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2021-07-01",
+"end": "2021-12-31",
+"status": 200,
+"total": 30714
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2022-01-01",
+"end": "2022-06-30",
+"status": 200,
+"total": 39597
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2022-07-01",
+"end": "2022-12-31",
+"status": 200,
+"total": 51049
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2023-01-01",
+"end": "2023-06-30",
+"status": 200,
+"total": 57610
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2023-07-01",
+"end": "2023-12-31",
+"status": 200,
+"total": 67083
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2024-01-01",
+"end": "2024-06-30",
+"status": 200,
+"total": 76079
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2024-07-01",
+"end": "2024-12-31",
+"status": 200,
+"total": 95597
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2025-01-01",
+"end": "2025-06-30",
+"status": 200,
+"total": 93231
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2025-07-01",
+"end": "2025-12-31",
+"status": 200,
+"total": 110051
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2026-01-01",
+"end": "2026-06-30",
+"status": 200,
+"total": 79831
+},
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2026-07-01",
+"end": "2026-12-31",
+"status": 200,
+"total": 58972
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2000-01-01",
+"end": "2000-06-30",
+"status": 200,
+"total": 96
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2000-07-01",
+"end": "2000-12-31",
+"status": 200,
+"total": 73
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2001-01-01",
+"end": "2001-06-30",
+"status": 200,
+"total": 102
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2001-07-01",
+"end": "2001-12-31",
+"status": 200,
+"total": 108
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2002-01-01",
+"end": "2002-06-30",
+"status": 200,
+"total": 202
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2002-07-01",
+"end": "2002-12-31",
+"status": 200,
+"total": 152
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2003-01-01",
+"end": "2003-06-30",
+"status": 200,
+"total": 248
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2003-07-01",
+"end": "2003-12-31",
+"status": 200,
+"total": 247
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2004-01-01",
+"end": "2004-06-30",
+"status": 200,
+"total": 394
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2004-07-01",
+"end": "2004-12-31",
+"status": 200,
+"total": 329
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2005-01-01",
+"end": "2005-06-30",
+"status": 200,
+"total": 589
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2005-07-01",
+"end": "2005-12-31",
+"status": 200,
+"total": 261
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2006-01-01",
+"end": "2006-06-30",
+"status": 200,
+"total": 362
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2006-07-01",
+"end": "2006-12-31",
+"status": 200,
+"total": 296
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2007-01-01",
+"end": "2007-06-30",
+"status": 200,
+"total": 434
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2007-07-01",
+"end": "2007-12-31",
+"status": 200,
+"total": 879
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2008-01-01",
+"end": "2008-06-30",
+"status": 200,
+"total": 1063
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2008-07-01",
+"end": "2008-12-31",
+"status": 200,
+"total": 1538
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2009-01-01",
+"end": "2009-06-30",
+"status": 200,
+"total": 7400
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2009-07-01",
+"end": "2009-12-31",
+"status": 200,
+"total": 5151
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2010-01-01",
+"end": "2010-06-30",
+"status": 200,
+"total": 2918
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2010-07-01",
+"end": "2010-12-31",
+"status": 200,
+"total": 1758
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2011-01-01",
+"end": "2011-06-30",
+"status": 200,
+"total": 1829
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2011-07-01",
+"end": "2011-12-31",
+"status": 200,
+"total": 2635
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2012-01-01",
+"end": "2012-06-30",
+"status": 200,
+"total": 3255
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2012-07-01",
+"end": "2012-12-31",
+"status": 200,
+"total": 2957
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2013-01-01",
+"end": "2013-06-30",
+"status": 200,
+"total": 4205
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2013-07-01",
+"end": "2013-12-31",
+"status": 200,
+"total": 4392
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2014-01-01",
+"end": "2014-06-30",
+"status": 200,
+"total": 4094
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2014-07-01",
+"end": "2014-12-31",
+"status": 200,
+"total": 2776
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2015-01-01",
+"end": "2015-06-30",
+"status": 200,
+"total": 2335
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2015-07-01",
+"end": "2015-12-31",
+"status": 200,
+"total": 2440
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2016-01-01",
+"end": "2016-06-30",
+"status": 200,
+"total": 2506
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2016-07-01",
+"end": "2016-12-31",
+"status": 200,
+"total": 2004
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2017-01-01",
+"end": "2017-06-30",
+"status": 200,
+"total": 1885
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2017-07-01",
+"end": "2017-12-31",
+"status": 200,
+"total": 1682
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2018-01-01",
+"end": "2018-06-30",
+"status": 200,
+"total": 1303
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2018-07-01",
+"end": "2018-12-31",
+"status": 200,
+"total": 1047
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2019-01-01",
+"end": "2019-06-30",
+"status": 200,
+"total": 1289
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2019-07-01",
+"end": "2019-12-31",
+"status": 200,
+"total": 958
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2020-01-01",
+"end": "2020-06-30",
+"status": 200,
+"total": 764
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2020-07-01",
+"end": "2020-12-31",
+"status": 200,
+"total": 1339
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2021-01-01",
+"end": "2021-06-30",
+"status": 200,
+"total": 1773
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2021-07-01",
+"end": "2021-12-31",
+"status": 200,
+"total": 1945
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2022-01-01",
+"end": "2022-06-30",
+"status": 200,
+"total": 2006
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2022-07-01",
+"end": "2022-12-31",
+"status": 200,
+"total": 2262
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2023-01-01",
+"end": "2023-06-30",
+"status": 200,
+"total": 2772
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2023-07-01",
+"end": "2023-12-31",
+"status": 200,
+"total": 3332
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2024-01-01",
+"end": "2024-06-30",
+"status": 200,
+"total": 2890
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2024-07-01",
+"end": "2024-12-31",
+"status": 200,
+"total": 3144
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2025-01-01",
+"end": "2025-06-30",
+"status": 200,
+"total": 3471
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2025-07-01",
+"end": "2025-12-31",
+"status": 200,
+"total": 4657
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2026-01-01",
+"end": "2026-06-30",
+"status": 200,
+"total": 4229
+},
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "2026-07-01",
+"end": "2026-12-31",
+"status": 200,
+"total": 3641
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2000-01-01",
+"end": "2000-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2000-07-01",
+"end": "2000-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2001-01-01",
+"end": "2001-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2001-07-01",
+"end": "2001-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2002-01-01",
+"end": "2002-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2002-07-01",
+"end": "2002-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2003-01-01",
+"end": "2003-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2003-07-01",
+"end": "2003-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2004-01-01",
+"end": "2004-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2004-07-01",
+"end": "2004-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2005-01-01",
+"end": "2005-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2005-07-01",
+"end": "2005-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2006-01-01",
+"end": "2006-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2006-07-01",
+"end": "2006-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2007-01-01",
+"end": "2007-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2007-07-01",
+"end": "2007-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2008-01-01",
+"end": "2008-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2008-07-01",
+"end": "2008-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2009-01-01",
+"end": "2009-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2009-07-01",
+"end": "2009-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2010-01-01",
+"end": "2010-06-30",
+"status": 200,
+"total": 51
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2010-07-01",
+"end": "2010-12-31",
+"status": 200,
+"total": 2261
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2011-01-01",
+"end": "2011-06-30",
+"status": 200,
+"total": 6570
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2011-07-01",
+"end": "2011-12-31",
+"status": 200,
+"total": 10777
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2012-01-01",
+"end": "2012-06-30",
+"status": 200,
+"total": 20754
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2012-07-01",
+"end": "2012-12-31",
+"status": 200,
+"total": 71517
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2013-01-01",
+"end": "2013-06-30",
+"status": 200,
+"total": 92422
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2013-07-01",
+"end": "2013-12-31",
+"status": 200,
+"total": 105032
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2014-01-01",
+"end": "2014-06-30",
+"status": 200,
+"total": 110263
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2014-07-01",
+"end": "2014-12-31",
+"status": 200,
+"total": 111793
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2015-01-01",
+"end": "2015-06-30",
+"status": 200,
+"total": 136889
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2015-07-01",
+"end": "2015-12-31",
+"status": 200,
+"total": 127701
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2016-01-01",
+"end": "2016-06-30",
+"status": 200,
+"total": 142794
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2016-07-01",
+"end": "2016-12-31",
+"status": 200,
+"total": 134793
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2017-01-01",
+"end": "2017-06-30",
+"status": 200,
+"total": 153020
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2017-07-01",
+"end": "2017-12-31",
+"status": 200,
+"total": 164171
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2018-01-01",
+"end": "2018-06-30",
+"status": 200,
+"total": 168130
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2018-07-01",
+"end": "2018-12-31",
+"status": 200,
+"total": 171957
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2019-01-01",
+"end": "2019-06-30",
+"status": 200,
+"total": 179947
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2019-07-01",
+"end": "2019-12-31",
+"status": 200,
+"total": 184419
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2020-01-01",
+"end": "2020-06-30",
+"status": 200,
+"total": 160066
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2020-07-01",
+"end": "2020-12-31",
+"status": 200,
+"total": 218339
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2021-01-01",
+"end": "2021-06-30",
+"status": 200,
+"total": 209529
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2021-07-01",
+"end": "2021-12-31",
+"status": 200,
+"total": 236266
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2022-01-01",
+"end": "2022-06-30",
+"status": 200,
+"total": 237851
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2022-07-01",
+"end": "2022-12-31",
+"status": 200,
+"total": 259760
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2023-01-01",
+"end": "2023-06-30",
+"status": 200,
+"total": 261176
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2023-07-01",
+"end": "2023-12-31",
+"status": 200,
+"total": 291162
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2024-01-01",
+"end": "2024-06-30",
+"status": 200,
+"total": 285073
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2024-07-01",
+"end": "2024-12-31",
+"status": 200,
+"total": 311799
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2025-01-01",
+"end": "2025-06-30",
+"status": 200,
+"total": 295076
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2025-07-01",
+"end": "2025-12-31",
+"status": 200,
+"total": 327574
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2026-01-01",
+"end": "2026-06-30",
+"status": 200,
+"total": 296643
+},
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2026-07-01",
+"end": "2026-12-31",
+"status": 200,
+"total": 319091
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2000-01-01",
+"end": "2000-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2000-07-01",
+"end": "2000-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2001-01-01",
+"end": "2001-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2001-07-01",
+"end": "2001-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2002-01-01",
+"end": "2002-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2002-07-01",
+"end": "2002-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2003-01-01",
+"end": "2003-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2003-07-01",
+"end": "2003-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2004-01-01",
+"end": "2004-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2004-07-01",
+"end": "2004-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2005-01-01",
+"end": "2005-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2005-07-01",
+"end": "2005-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2006-01-01",
+"end": "2006-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2006-07-01",
+"end": "2006-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2007-01-01",
+"end": "2007-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2007-07-01",
+"end": "2007-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2008-01-01",
+"end": "2008-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2008-07-01",
+"end": "2008-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2009-01-01",
+"end": "2009-06-30",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2009-07-01",
+"end": "2009-12-31",
+"status": 404,
+"total": 0
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2010-01-01",
+"end": "2010-06-30",
+"status": 200,
+"total": 14
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2010-07-01",
+"end": "2010-12-31",
+"status": 200,
+"total": 924
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2011-01-01",
+"end": "2011-06-30",
+"status": 200,
+"total": 4128
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2011-07-01",
+"end": "2011-12-31",
+"status": 200,
+"total": 5341
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2012-01-01",
+"end": "2012-06-30",
+"status": 200,
+"total": 9564
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2012-07-01",
+"end": "2012-12-31",
+"status": 200,
+"total": 35370
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2013-01-01",
+"end": "2013-06-30",
+"status": 200,
+"total": 42270
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2013-07-01",
+"end": "2013-12-31",
+"status": 200,
+"total": 35666
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2014-01-01",
+"end": "2014-06-30",
+"status": 200,
+"total": 50237
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2014-07-01",
+"end": "2014-12-31",
+"status": 200,
+"total": 47667
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2015-01-01",
+"end": "2015-06-30",
+"status": 200,
+"total": 58862
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2015-07-01",
+"end": "2015-12-31",
+"status": 200,
+"total": 47683
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2016-01-01",
+"end": "2016-06-30",
+"status": 200,
+"total": 64152
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2016-07-01",
+"end": "2016-12-31",
+"status": 200,
+"total": 49717
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2017-01-01",
+"end": "2017-06-30",
+"status": 200,
+"total": 59185
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2017-07-01",
+"end": "2017-12-31",
+"status": 200,
+"total": 51412
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2018-01-01",
+"end": "2018-06-30",
+"status": 200,
+"total": 60620
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2018-07-01",
+"end": "2018-12-31",
+"status": 200,
+"total": 49097
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2019-01-01",
+"end": "2019-06-30",
+"status": 200,
+"total": 59106
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2019-07-01",
+"end": "2019-12-31",
+"status": 200,
+"total": 50622
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2020-01-01",
+"end": "2020-06-30",
+"status": 200,
+"total": 45298
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2020-07-01",
+"end": "2020-12-31",
+"status": 200,
+"total": 53517
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2021-01-01",
+"end": "2021-06-30",
+"status": 200,
+"total": 65767
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2021-07-01",
+"end": "2021-12-31",
+"status": 200,
+"total": 71304
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2022-01-01",
+"end": "2022-06-30",
+"status": 200,
+"total": 84537
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2022-07-01",
+"end": "2022-12-31",
+"status": 200,
+"total": 95427
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2023-01-01",
+"end": "2023-06-30",
+"status": 200,
+"total": 103167
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2023-07-01",
+"end": "2023-12-31",
+"status": 200,
+"total": 121814
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2024-01-01",
+"end": "2024-06-30",
+"status": 200,
+"total": 140954
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2024-07-01",
+"end": "2024-12-31",
+"status": 200,
+"total": 150488
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2025-01-01",
+"end": "2025-06-30",
+"status": 200,
+"total": 155221
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2025-07-01",
+"end": "2025-12-31",
+"status": 200,
+"total": 151507
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2026-01-01",
+"end": "2026-06-30",
+"status": 200,
+"total": 155064
+},
+{
+"cat": "rented",
+"usage": "commercial",
+"start": "2026-07-01",
+"end": "2026-12-31",
+"status": 200,
+"total": 140575
+}
+]
