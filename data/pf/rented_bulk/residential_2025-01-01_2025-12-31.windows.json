@@ -1,0 +1,285 @@
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2025-01-01",
+"end": "2025-12-31",
+"complete": false,
+"through": "2025-01-31",
+"rows": 6101,
+"requests": 195,
+"seconds": 40,
+"errors": [],
+"windows": [
+{
+"w": "dubai|2025-01-25|2025-01-26|",
+"total": 22,
+"pages": 1
+},
+{
+"w": "dubai|2025-01-29|2025-01-31|",
+"total": 103,
+"pages": 3
+},
+{
+"w": "dubai|2025-01-17|2025-01-20|",
+"total": 93,
+"pages": 2
+},
+{
+"w": "dubai|2025-01-01|2025-01-04|",
+"total": 134,
+"pages": 3
+},
+{
+"w": "dubai|2025-01-23|2025-01-24|",
+"total": 264,
+"pages": 6
+},
+{
+"w": "dubai|2025-01-09|2025-01-10|",
+"total": 424,
+"pages": 9
+},
+{
+"w": "dubai|2025-01-11|2025-01-12|",
+"total": 135,
+"pages": 3
+},
+{
+"w": "dubai|2025-01-27|2025-01-27|",
+"total": 361,
+"pages": 8
+},
+{
+"w": "dubai|2025-01-28|2025-01-28|",
+"total": 417,
+"pages": 9
+},
+{
+"w": "dubai|2025-01-14|2025-01-14|",
+"total": 2223,
+"split": "type"
+},
+{
+"w": "dubai|2025-01-15|2025-01-16|",
+"total": 338,
+"pages": 7
+},
+{
+"w": "dubai|2025-01-07|2025-01-08|",
+"total": 347,
+"pages": 7
+},
+{
+"w": "dubai|2025-01-05|2025-01-06|",
+"total": 280,
+"pages": 6
+},
+{
+"w": "dubai|2025-01-21|2025-01-21|",
+"total": 394,
+"pages": 8
+},
+{
+"w": "dubai|2025-01-22|2025-01-22|",
+"total": 331,
+"pages": 7
+},
+{
+"w": "dubai|2025-01-13|2025-01-13|",
+"total": 235,
+"pages": 5
+},
+{
+"w": "dubai|2025-01-14|2025-01-14|&t=1",
+"total": 2069,
+"split": "location",
+"children_sum": 2069
+},
+{
+"w": "dubai|2025-01-14|2025-01-14|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-01-14|2025-01-14|&t=35",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai|2025-01-14|2025-01-14|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-01-14|2025-01-14|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-01-14|2025-01-14|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1",
+"total": 1758,
+"split": "price"
+},
+{
+"w": "al-garhoud|2025-01-14|2025-01-14|&t=1",
+"total": 18,
+"pages": 1
+},
+{
+"w": "al-quoz|2025-01-14|2025-01-14|&t=1",
+"total": 27,
+"pages": 1
+},
+{
+"w": "discovery-gardens|2025-01-14|2025-01-14|&t=1",
+"total": 16,
+"pages": 1
+},
+{
+"w": "international-city|2025-01-14|2025-01-14|&t=1",
+"total": 12,
+"pages": 1
+},
+{
+"w": "deira|2025-01-14|2025-01-14|&t=1",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-twar|2025-01-14|2025-01-14|&t=1",
+"total": 10,
+"pages": 1
+},
+{
+"w": "jebel-ali|2025-01-14|2025-01-14|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai|2025-01-14|2025-01-14|&t=45",
+"total": 134,
+"pages": 3
+},
+{
+"w": "dubai-investment-park-dip|2025-01-14|2025-01-14|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "bur-dubai|2025-01-14|2025-01-14|&t=1",
+"total": 159,
+"pages": 4
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=976563&pt=1953125",
+"total": 28,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=488282&pt=976562",
+"total": 181,
+"pages": 4
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=244141&pt=366211",
+"total": 16,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=457765&pt=488281",
+"total": 31,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=396730&pt=427246",
+"total": 14,
+"pages": 1
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=427247&pt=442505",
+"total": 182,
+"pages": 4
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=366212&pt=381470",
+"total": 472,
+"pages": 10
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=381471&pt=396729",
+"total": 466,
+"pages": 10
+},
+{
+"w": "jumeirah-village-circle|2025-01-14|2025-01-14|&t=1&pf=442506&pt=457764",
+"total": 368,
+"pages": 8
+}
+]
+}
