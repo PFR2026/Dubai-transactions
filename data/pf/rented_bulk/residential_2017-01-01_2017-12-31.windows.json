@@ -4,10 +4,10 @@
 "start": "2017-01-01",
 "end": "2017-12-31",
 "complete": false,
-"through": "2017-10-06",
-"rows": 16314,
-"requests": 396,
-"seconds": 621,
+"through": "2017-11-06",
+"rows": 18975,
+"requests": 501,
+"seconds": 661,
 "errors": [],
 "windows": [
 {
@@ -279,6 +279,182 @@
 "w": "dubai|2017-09-30|2017-10-03|",
 "total": 475,
 "pages": 10
+},
+{
+"w": "dubai|2017-10-15|2017-10-22|",
+"total": 297,
+"pages": 6
+},
+{
+"w": "dubai|2017-11-04|2017-11-06|",
+"total": 131,
+"pages": 3
+},
+{
+"w": "dubai|2017-10-27|2017-10-30|",
+"total": 395,
+"pages": 8
+},
+{
+"w": "dubai|2017-10-07|2017-10-10|",
+"total": 379,
+"pages": 8
+},
+{
+"w": "dubai|2017-10-23|2017-10-26|",
+"total": 491,
+"pages": 10
+},
+{
+"w": "dubai|2017-10-11|2017-10-14|",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai|2017-11-03|2017-11-03|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2017-11-02|2017-11-02|",
+"total": 531,
+"split": "type"
+},
+{
+"w": "dubai|2017-10-31|2017-11-01|",
+"total": 87,
+"pages": 2
+},
+{
+"w": "dubai|2017-11-02|2017-11-02|&t=1",
+"total": 531,
+"split": "location",
+"children_sum": 531
+},
+{
+"w": "dubai|2017-11-02|2017-11-02|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2017-11-02|2017-11-02|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2017-11-02|2017-11-02|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2017-11-02|2017-11-02|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2017-11-02|2017-11-02|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1",
+"total": 528,
+"split": "price"
+},
+{
+"w": "dubai|2017-11-02|2017-11-02|&t=45",
+"total": null,
+"note": "no page"
+},
+{
+"w": "bur-dubai|2017-11-02|2017-11-02|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=3906251&pt=7812500",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=1953126&pt=3906250",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=976563&pt=1953125",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=488282&pt=976562",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=244141&pt=488281",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=122071&pt=244140",
+"total": null,
+"note": "no page"
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pt=61035",
+"total": 336,
+"pages": 7
+},
+{
+"w": "al-qusais|2017-11-02|2017-11-02|&t=1&pf=61036&pt=122070",
+"total": 192,
+"pages": 4
 }
 ]
 }
