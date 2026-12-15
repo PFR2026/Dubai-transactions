@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2024-06-16",
-"rows": 17536,
-"requests": 692,
-"seconds": 2808,
+"through": "2024-07-17",
+"rows": 17692,
+"requests": 696,
+"seconds": 2816,
 "errors": [],
 "windows": [
 {
@@ -2049,6 +2049,11 @@
 "w": "dubai|2024-05-17|2024-06-16|",
 "total": 105,
 "pages": 3
+},
+{
+"w": "dubai|2024-06-17|2024-07-17|",
+"total": 156,
+"pages": 4
 }
 ]
 }
