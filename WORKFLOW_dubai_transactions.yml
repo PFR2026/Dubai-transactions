@@ -69,6 +69,9 @@ jobs:
       - name: Property Finder sale totals now, with and without bulk deals
         if: ${{ inputs.stage == 'pftotals2' }}
         run: python pf_totals2.py
+      - name: Public DLD datasets on Hugging Face
+        if: ${{ inputs.stage == 'hfdld' }}
+        run: python hf_dld.py
       - name: Probe Bayut
         if: ${{ inputs.stage == 'probe_bayut' }}
         run: python probe_bayut.py
