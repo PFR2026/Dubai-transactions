@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "1997-10-22",
+"through": "1997-11-22",
 "rows": 0,
-"requests": 92,
-"seconds": 210,
+"requests": 93,
+"seconds": 213,
 "errors": [],
 "windows": [
 {
@@ -467,6 +467,11 @@
 },
 {
 "w": "dubai|1997-09-22|1997-10-22|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|1997-10-23|1997-11-22|",
 "total": null,
 "note": "no page"
 }
