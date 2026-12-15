@@ -1,0 +1,77 @@
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2024-01-01",
+"end": "2024-12-31",
+"rows": 590,
+"requests": 34,
+"seconds": 16,
+"errors": [],
+"windows": [
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1",
+"total": 590,
+"split": "price"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=2000000001&pt=4000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=1000000001&pt=2000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=500000001&pt=1000000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=250000001&pt=500000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=125000001&pt=250000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=62500001&pt=125000000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=31250001&pt=62500000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=15625001&pt=31250000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=7812501&pt=15625000",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=3906251&pt=7812500",
+"total": 44,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pt=1953125",
+"total": 243,
+"pages": 5
+},
+{
+"w": "dubai-hills-estate|2024-07-15|2024-07-15|&t=1&pf=1953126&pt=3906250",
+"total": 303,
+"pages": 7
+}
+]
+}
