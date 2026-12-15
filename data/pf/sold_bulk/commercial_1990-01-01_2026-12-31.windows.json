@@ -1,0 +1,19 @@
+{
+"cat": "sold",
+"usage": "commercial",
+"start": "1990-01-01",
+"end": "2026-12-31",
+"complete": false,
+"through": "1990-01-31",
+"rows": 0,
+"requests": 1,
+"seconds": 1,
+"errors": [],
+"windows": [
+{
+"w": "dubai|1990-01-01|1990-01-31|",
+"total": null,
+"note": "no page"
+}
+]
+}
