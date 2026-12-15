@@ -4,10 +4,10 @@
 "start": "2025-01-01",
 "end": "2025-12-31",
 "complete": false,
-"through": "2025-06-04",
-"rows": 17307,
-"requests": 471,
-"seconds": 194,
+"through": "2025-07-05",
+"rows": 20690,
+"requests": 571,
+"seconds": 220,
 "errors": [],
 "windows": [
 {
@@ -475,6 +475,142 @@
 "w": "dubai|2025-05-21|2025-05-22|",
 "total": 209,
 "pages": 5
+},
+{
+"w": "dubai|2025-06-05|2025-06-12|",
+"total": 334,
+"pages": 7
+},
+{
+"w": "dubai|2025-06-21|2025-06-22|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2025-06-27|2025-06-28|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "dubai|2025-06-29|2025-06-30|",
+"total": 27,
+"pages": 1
+},
+{
+"w": "dubai|2025-07-03|2025-07-05|",
+"total": 236,
+"pages": 5
+},
+{
+"w": "dubai|2025-06-13|2025-06-16|",
+"total": 307,
+"pages": 7
+},
+{
+"w": "dubai|2025-06-24|2025-06-24|",
+"total": 791,
+"split": "type"
+},
+{
+"w": "dubai|2025-06-17|2025-06-20|",
+"total": 409,
+"pages": 9
+},
+{
+"w": "dubai|2025-06-24|2025-06-24|&t=1",
+"total": 687,
+"split": "location",
+"children_sum": 687
+},
+{
+"w": "dubai|2025-06-24|2025-06-24|&t=35",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-06-24|2025-06-24|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-06-24|2025-06-24|&t=22",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-06-24|2025-06-24|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-06-24|2025-06-24|&t=5",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2025-06-23|2025-06-23|",
+"total": 135,
+"pages": 3
+},
+{
+"w": "dubai|2025-06-25|2025-06-25|",
+"total": 405,
+"pages": 9
+},
+{
+"w": "dubai|2025-07-01|2025-07-01|",
+"total": 376,
+"pages": 8
+},
+{
+"w": "dubai|2025-06-26|2025-06-26|",
+"total": 119,
+"pages": 3
+},
+{
+"w": "dubai|2025-07-02|2025-07-02|",
+"total": 222,
+"pages": 5
+},
+{
+"w": "dubai-silicon-oasis|2025-06-24|2025-06-24|&t=1",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-khawaneej|2025-06-24|2025-06-24|&t=1",
+"total": 7,
+"pages": 1
+},
+{
+"w": "dubai|2025-06-24|2025-06-24|&t=45",
+"total": 104,
+"pages": 3
+},
+{
+"w": "dubai-industrial-city|2025-06-24|2025-06-24|&t=1",
+"total": 3,
+"pages": 1
+},
+{
+"w": "jebel-ali|2025-06-24|2025-06-24|&t=1",
+"total": 263,
+"pages": 6
+},
+{
+"w": "al-barsha|2025-06-24|2025-06-24|&t=1",
+"total": 60,
+"pages": 2
+},
+{
+"w": "dubai-investment-park-dip|2025-06-24|2025-06-24|&t=1",
+"total": 226,
+"pages": 5
+},
+{
+"w": "world-trade-center|2025-06-24|2025-06-24|&t=1",
+"total": 120,
+"pages": 3
 }
 ]
 }
