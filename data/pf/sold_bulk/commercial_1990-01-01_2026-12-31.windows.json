@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2025-07-24",
-"rows": 5486,
-"requests": 498,
-"seconds": 2545,
+"through": "2025-08-24",
+"rows": 5522,
+"requests": 499,
+"seconds": 2548,
 "errors": [],
 "windows": [
 {
@@ -2103,6 +2103,11 @@
 {
 "w": "dubai|2025-06-24|2025-07-24|",
 "total": 43,
+"pages": 1
+},
+{
+"w": "dubai|2025-07-25|2025-08-24|",
+"total": 36,
 "pages": 1
 }
 ]
