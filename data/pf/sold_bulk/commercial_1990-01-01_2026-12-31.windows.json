@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2010-01-11",
-"rows": 977,
-"requests": 282,
-"seconds": 1474,
+"through": "2010-02-11",
+"rows": 1007,
+"requests": 283,
+"seconds": 1477,
 "errors": [],
 "windows": [
 {
@@ -1188,6 +1188,11 @@
 {
 "w": "dubai|2009-12-12|2010-01-11|",
 "total": 23,
+"pages": 1
+},
+{
+"w": "dubai|2010-01-12|2010-02-11|",
+"total": 30,
 "pages": 1
 }
 ]
