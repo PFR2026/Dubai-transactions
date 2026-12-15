@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2000-06-09",
+"through": "2000-07-10",
 "rows": 3,
-"requests": 138,
-"seconds": 841,
+"requests": 139,
+"seconds": 844,
 "errors": [],
 "windows": [
 {
@@ -622,6 +622,11 @@
 },
 {
 "w": "dubai|2000-05-10|2000-06-09|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2000-06-10|2000-07-10|",
 "total": null,
 "note": "no page"
 }
