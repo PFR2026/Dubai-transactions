@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2023-07-11",
-"rows": 4868,
-"requests": 474,
-"seconds": 2311,
+"through": "2023-08-11",
+"rows": 4875,
+"requests": 475,
+"seconds": 2314,
 "errors": [],
 "windows": [
 {
@@ -1984,6 +1984,11 @@
 "w": "dubai|2023-06-11|2023-07-11|",
 "total": null,
 "note": "no page"
+},
+{
+"w": "dubai|2023-07-12|2023-08-11|",
+"total": 7,
+"pages": 1
 }
 ]
 }
