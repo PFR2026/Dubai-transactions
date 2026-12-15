@@ -4,10 +4,10 @@
 "start": "2014-01-01",
 "end": "2014-12-31",
 "complete": false,
-"through": "2014-03-03",
-"rows": 2130,
-"requests": 50,
-"seconds": 167,
+"through": "2014-04-03",
+"rows": 2899,
+"requests": 69,
+"seconds": 181,
 "errors": [],
 "windows": [
 {
@@ -39,6 +39,21 @@
 "w": "dubai|2014-02-25|2014-03-03|",
 "total": 202,
 "pages": 5
+},
+{
+"w": "dubai|2014-03-20|2014-04-03|",
+"total": 236,
+"pages": 5
+},
+{
+"w": "dubai|2014-03-04|2014-03-11|",
+"total": 205,
+"pages": 5
+},
+{
+"w": "dubai|2014-03-12|2014-03-19|",
+"total": 328,
+"pages": 7
 }
 ]
 }
