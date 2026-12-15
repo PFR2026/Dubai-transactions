@@ -3,11 +3,11 @@
 "usage": "commercial",
 "start": "2015-01-01",
 "end": "2015-12-31",
-"complete": false,
-"through": "2015-12-07",
-"rows": 73944,
-"requests": 2336,
-"seconds": 736,
+"complete": true,
+"through": "2015-12-31",
+"rows": 79868,
+"requests": 2504,
+"seconds": 776,
 "errors": [],
 "windows": [
 {
@@ -3580,6 +3580,243 @@
 {
 "w": "al-quoz|2015-11-25|2015-11-25|",
 "total": 81,
+"pages": 2
+},
+{
+"w": "dubai|2015-12-25|2015-12-25|",
+"total": 3,
+"pages": 1
+},
+{
+"w": "dubai|2015-12-28|2015-12-28|",
+"total": 350,
+"pages": 7
+},
+{
+"w": "dubai|2015-12-11|2015-12-13|",
+"total": 166,
+"pages": 4
+},
+{
+"w": "dubai|2015-12-26|2015-12-27|",
+"total": 241,
+"pages": 5
+},
+{
+"w": "dubai|2015-12-24|2015-12-24|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2015-12-23|2015-12-23|",
+"total": 675,
+"split": "location",
+"children_sum": 675
+},
+{
+"w": "dubai|2015-12-31|2015-12-31|",
+"total": 320,
+"pages": 7
+},
+{
+"w": "dubai|2015-12-22|2015-12-22|",
+"total": 335,
+"pages": 7
+},
+{
+"w": "dubai|2015-12-16|2015-12-16|",
+"total": 188,
+"pages": 4
+},
+{
+"w": "dubai|2015-12-08|2015-12-09|",
+"total": 498,
+"pages": 10
+},
+{
+"w": "dubai|2015-12-10|2015-12-10|",
+"total": 183,
+"pages": 4
+},
+{
+"w": "dubai|2015-12-18|2015-12-18|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2015-12-17|2015-12-17|",
+"total": 548,
+"split": "location",
+"children_sum": 548
+},
+{
+"w": "dubai|2015-12-19|2015-12-19|",
+"total": 85,
+"pages": 2
+},
+{
+"w": "international-city|2015-12-23|2015-12-23|",
+"total": 40,
+"pages": 1
+},
+{
+"w": "al-quoz|2015-12-23|2015-12-23|",
+"total": 36,
+"pages": 1
+},
+{
+"w": "deira|2015-12-23|2015-12-23|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-12-23|2015-12-23|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2015-12-23|2015-12-23|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-badaa|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-qusais|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "barsha-heights-tecom|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-safa|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai-industrial-city|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-12-23|2015-12-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2015-12-29|2015-12-29|",
+"total": 440,
+"pages": 9
+},
+{
+"w": "dubai|2015-12-30|2015-12-30|",
+"total": 422,
+"pages": 9
+},
+{
+"w": "dubai|2015-12-20|2015-12-20|",
+"total": 460,
+"pages": 10
+},
+{
+"w": "dubai|2015-12-21|2015-12-21|",
+"total": 279,
+"pages": 6
+},
+{
+"w": "dubai|2015-12-14|2015-12-14|",
+"total": 412,
+"pages": 9
+},
+{
+"w": "dubai|2015-12-15|2015-12-15|",
+"total": 315,
+"pages": 7
+},
+{
+"w": "al-muhaisnah|2015-12-17|2015-12-17|",
+"total": 31,
+"pages": 1
+},
+{
+"w": "al-wasl|2015-12-17|2015-12-17|",
+"total": 30,
+"pages": 1
+},
+{
+"w": "international-city|2015-12-17|2015-12-17|",
+"total": 48,
+"pages": 1
+},
+{
+"w": "deira|2015-12-17|2015-12-17|",
+"total": 26,
+"pages": 1
+},
+{
+"w": "business-bay|2015-12-17|2015-12-17|",
+"total": 11,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2015-12-17|2015-12-17|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "dubai-design-district|2015-12-17|2015-12-17|",
+"total": 6,
+"pages": 1
+},
+{
+"w": "al-twar|2015-12-17|2015-12-17|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-safa|2015-12-17|2015-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "bur-dubai|2015-12-17|2015-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "world-trade-center|2015-12-17|2015-12-17|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-muhaisnah|2015-12-23|2015-12-23|",
+"total": 290,
+"pages": 6
+},
+{
+"w": "jebel-ali|2015-12-23|2015-12-23|",
+"total": 206,
+"pages": 5
+},
+{
+"w": "dubai-investment-park-dip|2015-12-23|2015-12-23|",
+"total": 62,
+"pages": 2
+},
+{
+"w": "jebel-ali|2015-12-17|2015-12-17|",
+"total": 323,
+"pages": 7
+},
+{
+"w": "al-quoz|2015-12-17|2015-12-17|",
+"total": 54,
 "pages": 2
 }
 ]
