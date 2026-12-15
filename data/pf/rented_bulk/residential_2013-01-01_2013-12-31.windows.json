@@ -4,10 +4,10 @@
 "start": "2013-01-01",
 "end": "2013-12-31",
 "complete": false,
-"through": "2013-05-04",
-"rows": 3542,
-"requests": 80,
-"seconds": 182,
+"through": "2013-06-04",
+"rows": 4101,
+"requests": 93,
+"seconds": 212,
 "errors": [],
 "windows": [
 {
@@ -54,6 +54,16 @@
 "w": "dubai|2013-04-04|2013-05-04|",
 "total": 413,
 "pages": 9
+},
+{
+"w": "dubai|2013-05-21|2013-06-04|",
+"total": 259,
+"pages": 6
+},
+{
+"w": "dubai|2013-05-05|2013-05-20|",
+"total": 300,
+"pages": 6
 }
 ]
 }
