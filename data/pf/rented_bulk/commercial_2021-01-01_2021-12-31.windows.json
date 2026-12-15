@@ -4,10 +4,10 @@
 "start": "2021-01-01",
 "end": "2021-12-31",
 "complete": false,
-"through": "2021-06-04",
-"rows": 43406,
-"requests": 1625,
-"seconds": 442,
+"through": "2021-07-05",
+"rows": 51075,
+"requests": 1840,
+"seconds": 491,
 "errors": [],
 "windows": [
 {
@@ -3595,6 +3595,293 @@
 "w": "dubai-investment-park-dip|2021-05-17|2021-05-17|",
 "total": 212,
 "pages": 5
+},
+{
+"w": "dubai|2021-06-17|2021-06-20|",
+"total": 439,
+"pages": 9
+},
+{
+"w": "dubai|2021-06-25|2021-06-26|",
+"total": 35,
+"pages": 1
+},
+{
+"w": "dubai|2021-06-11|2021-06-12|",
+"total": 54,
+"pages": 2
+},
+{
+"w": "dubai|2021-07-01|2021-07-02|",
+"total": 171,
+"pages": 4
+},
+{
+"w": "dubai|2021-06-21|2021-06-22|",
+"total": 446,
+"pages": 9
+},
+{
+"w": "dubai|2021-06-23|2021-06-23|",
+"total": 587,
+"split": "location",
+"children_sum": 587
+},
+{
+"w": "dubai|2021-07-03|2021-07-03|",
+"total": 47,
+"pages": 1
+},
+{
+"w": "dubai|2021-07-04|2021-07-04|",
+"total": 542,
+"split": "location",
+"children_sum": 542
+},
+{
+"w": "dubai|2021-07-05|2021-07-05|",
+"total": 286,
+"pages": 6
+},
+{
+"w": "dubai|2021-06-15|2021-06-15|",
+"total": 279,
+"pages": 6
+},
+{
+"w": "dubai|2021-06-13|2021-06-13|",
+"total": 479,
+"pages": 10
+},
+{
+"w": "dubai|2021-06-16|2021-06-16|",
+"total": 389,
+"pages": 8
+},
+{
+"w": "dubai|2021-06-14|2021-06-14|",
+"total": 178,
+"pages": 4
+},
+{
+"w": "dubai|2021-06-09|2021-06-09|",
+"total": 372,
+"pages": 8
+},
+{
+"w": "dubai|2021-06-10|2021-06-10|",
+"total": 245,
+"pages": 5
+},
+{
+"w": "dubai|2021-06-05|2021-06-05|",
+"total": 304,
+"pages": 7
+},
+{
+"w": "dubai|2021-06-07|2021-06-07|",
+"total": 362,
+"pages": 8
+},
+{
+"w": "dubai|2021-06-06|2021-06-06|",
+"total": 274,
+"pages": 6
+},
+{
+"w": "dubai|2021-06-30|2021-06-30|",
+"total": 257,
+"pages": 6
+},
+{
+"w": "dubai|2021-06-29|2021-06-29|",
+"total": 454,
+"pages": 10
+},
+{
+"w": "dubai|2021-06-08|2021-06-08|",
+"total": 457,
+"pages": 10
+},
+{
+"w": "bur-dubai|2021-06-23|2021-06-23|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2021-06-23|2021-06-23|",
+"total": 18,
+"pages": 1
+},
+{
+"w": "deira|2021-06-23|2021-06-23|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "dubai-internet-city|2021-06-23|2021-06-23|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "umm-suqeim|2021-06-23|2021-06-23|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "international-city|2021-06-23|2021-06-23|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "dubai-hills-estate|2021-06-23|2021-06-23|",
+"total": 12,
+"pages": 1
+},
+{
+"w": "business-bay|2021-06-23|2021-06-23|",
+"total": 8,
+"pages": 1
+},
+{
+"w": "al-qusais|2021-06-23|2021-06-23|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "world-trade-center|2021-06-23|2021-06-23|",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai-investment-park-dip|2021-06-23|2021-06-23|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-lisaili|2021-06-23|2021-06-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "al-barsha|2021-06-23|2021-06-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "ras-al-khor|2021-06-23|2021-06-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "oud-al-muteena|2021-06-23|2021-06-23|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2021-06-24|2021-06-24|",
+"total": 374,
+"pages": 8
+},
+{
+"w": "deira|2021-07-04|2021-07-04|",
+"total": 37,
+"pages": 1
+},
+{
+"w": "dubai-south-dubai-world-central|2021-07-04|2021-07-04|",
+"total": 16,
+"pages": 1
+},
+{
+"w": "international-city|2021-07-04|2021-07-04|",
+"total": 15,
+"pages": 1
+},
+{
+"w": "umm-ramool|2021-07-04|2021-07-04|",
+"total": 20,
+"pages": 1
+},
+{
+"w": "business-bay|2021-07-04|2021-07-04|",
+"total": 13,
+"pages": 1
+},
+{
+"w": "bur-dubai|2021-07-04|2021-07-04|",
+"total": 9,
+"pages": 1
+},
+{
+"w": "al-qusais|2021-07-04|2021-07-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah-beach-residence|2021-07-04|2021-07-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "al-nahda|2021-07-04|2021-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "jumeirah-lake-towers|2021-07-04|2021-07-04|",
+"total": 4,
+"pages": 1
+},
+{
+"w": "jumeirah|2021-07-04|2021-07-04|",
+"total": 2,
+"pages": 1
+},
+{
+"w": "dubai|2021-06-27|2021-06-27|",
+"total": 323,
+"pages": 7
+},
+{
+"w": "dubai|2021-06-28|2021-06-28|",
+"total": 315,
+"pages": 7
+},
+{
+"w": "jebel-ali|2021-06-23|2021-06-23|",
+"total": 233,
+"pages": 5
+},
+{
+"w": "al-quoz|2021-06-23|2021-06-23|",
+"total": 107,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2021-06-23|2021-06-23|",
+"total": 125,
+"pages": 3
+},
+{
+"w": "dubai-investment-park-dip|2021-07-04|2021-07-04|",
+"total": 153,
+"pages": 4
+},
+{
+"w": "al-quoz|2021-07-04|2021-07-04|",
+"total": 127,
+"pages": 3
+},
+{
+"w": "al-muhaisnah|2021-07-04|2021-07-04|",
+"total": 71,
+"pages": 2
+},
+{
+"w": "jebel-ali|2021-07-04|2021-07-04|",
+"total": 65,
+"pages": 2
 }
 ]
 }
