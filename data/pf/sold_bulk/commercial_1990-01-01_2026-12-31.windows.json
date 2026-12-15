@@ -4,10 +4,10 @@
 "start": "1990-01-01",
 "end": "2026-12-31",
 "complete": false,
-"through": "2021-02-23",
-"rows": 4290,
-"requests": 444,
-"seconds": 2211,
+"through": "2021-03-26",
+"rows": 4302,
+"requests": 445,
+"seconds": 2214,
 "errors": [],
 "windows": [
 {
@@ -1843,6 +1843,11 @@
 {
 "w": "dubai|2021-01-24|2021-02-23|",
 "total": 35,
+"pages": 1
+},
+{
+"w": "dubai|2021-02-24|2021-03-26|",
+"total": 12,
 "pages": 1
 }
 ]
