@@ -7,38 +7,46 @@
  "pull_failures": [],
  "results": {
   "sold_residential": {
-   "rows_pulled": 9759,
-   "new": 0,
-   "changed": 0,
-   "unchanged": 9759,
-   "years_touched": {},
+   "rows_pulled": 10062,
+   "new": 294,
+   "changed": 17,
+   "unchanged": 9751,
+   "years_touched": {
+    "2026": 311
+   },
    "pull_complete": true,
    "pull_errors": 0
   },
   "sold_commercial": {
-   "rows_pulled": 698,
-   "new": 0,
-   "changed": 0,
-   "unchanged": 698,
-   "years_touched": {},
+   "rows_pulled": 715,
+   "new": 18,
+   "changed": 18,
+   "unchanged": 679,
+   "years_touched": {
+    "2026": 36
+   },
    "pull_complete": true,
    "pull_errors": 0
   },
   "rented_residential": {
-   "rows_pulled": 57427,
-   "new": 0,
-   "changed": 0,
-   "unchanged": 57427,
-   "years_touched": {},
+   "rows_pulled": 60004,
+   "new": 2784,
+   "changed": 140,
+   "unchanged": 57080,
+   "years_touched": {
+    "2026": 2924
+   },
    "pull_complete": true,
    "pull_errors": 0
   },
   "rented_commercial": {
-   "rows_pulled": 29404,
-   "new": 0,
-   "changed": 0,
-   "unchanged": 29404,
-   "years_touched": {},
+   "rows_pulled": 31005,
+   "new": 1640,
+   "changed": 344,
+   "unchanged": 29021,
+   "years_touched": {
+    "2026": 1984
+   },
    "pull_complete": true,
    "pull_errors": 0
   }
