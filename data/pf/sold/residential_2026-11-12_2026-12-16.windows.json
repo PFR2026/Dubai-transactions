@@ -3,11 +3,11 @@
 "usage": "residential",
 "start": "2026-11-12",
 "end": "2026-12-16",
-"complete": false,
-"through": "2026-12-12",
-"rows": 9170,
-"requests": 279,
-"seconds": 46,
+"complete": true,
+"through": "2026-12-16",
+"rows": 10062,
+"requests": 306,
+"seconds": 57,
 "errors": [],
 "windows": [
 {
@@ -490,6 +490,56 @@
 "w": "al-jaddaf|2026-12-07|2026-12-07|&t=1",
 "total": 207,
 "pages": 5
+},
+{
+"w": "dubai|2026-12-15|2026-12-16|",
+"total": 247,
+"pages": 5
+},
+{
+"w": "dubai|2026-12-14|2026-12-14|",
+"total": 516,
+"split": "type"
+},
+{
+"w": "dubai|2026-12-13|2026-12-13|",
+"total": 129,
+"pages": 3
+},
+{
+"w": "dubai|2026-12-14|2026-12-14|&t=22",
+"total": 1,
+"pages": 1
+},
+{
+"w": "dubai|2026-12-14|2026-12-14|&t=20",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-12-14|2026-12-14|&t=10",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-12-14|2026-12-14|&t=45",
+"total": 4,
+"pages": 1
+},
+{
+"w": "dubai|2026-12-14|2026-12-14|&t=5",
+"total": 5,
+"pages": 1
+},
+{
+"w": "dubai|2026-12-14|2026-12-14|&t=35",
+"total": 69,
+"pages": 2
+},
+{
+"w": "dubai|2026-12-14|2026-12-14|&t=1",
+"total": 437,
+"pages": 9
 }
 ]
 }
