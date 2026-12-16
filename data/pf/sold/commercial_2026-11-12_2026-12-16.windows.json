@@ -3,11 +3,11 @@
 "usage": "commercial",
 "start": "2026-11-12",
 "end": "2026-12-16",
-"complete": false,
-"through": "2026-12-12",
-"rows": 674,
-"requests": 16,
-"seconds": 5,
+"complete": true,
+"through": "2026-12-16",
+"rows": 715,
+"requests": 17,
+"seconds": 9,
 "errors": [],
 "windows": [
 {
@@ -19,6 +19,11 @@
 "w": "dubai|2026-11-12|2026-11-27|",
 "total": 404,
 "pages": 9
+},
+{
+"w": "dubai|2026-12-13|2026-12-16|",
+"total": 41,
+"pages": 1
 }
 ]
 }
