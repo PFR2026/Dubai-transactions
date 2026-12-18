@@ -4,13 +4,14 @@
 "start": "2026-08-21",
 "end": "2026-12-18",
 "complete": false,
-"through": "2026-10-21",
+"through": "2026-11-21",
 "rows": 0,
-"requests": 14,
-"seconds": 635,
+"requests": 21,
+"seconds": 953,
 "errors": [
 "https://www.propertyfinder.ae/en/transactions/rented/dubai?start_date=2026-08-21&end_date=2026-09-20&size=50&usage=commercial",
-"https://www.propertyfinder.ae/en/transactions/rented/dubai?start_date=2026-09-21&end_date=2026-10-21&size=50&usage=commercial"
+"https://www.propertyfinder.ae/en/transactions/rented/dubai?start_date=2026-09-21&end_date=2026-10-21&size=50&usage=commercial",
+"https://www.propertyfinder.ae/en/transactions/rented/dubai?start_date=2026-10-22&end_date=2026-11-21&size=50&usage=commercial"
 ],
 "windows": [
 {
@@ -20,6 +21,11 @@
 },
 {
 "w": "dubai|2026-09-21|2026-10-21|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-10-22|2026-11-21|",
 "total": null,
 "note": "no page"
 }
