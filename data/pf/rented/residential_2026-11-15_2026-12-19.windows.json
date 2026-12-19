@@ -1,0 +1,21 @@
+{
+"cat": "rented",
+"usage": "residential",
+"start": "2026-11-15",
+"end": "2026-12-19",
+"complete": false,
+"through": "2026-12-15",
+"rows": 0,
+"requests": 7,
+"seconds": 315,
+"errors": [
+"https://www.propertyfinder.ae/en/transactions/rented/dubai?start_date=2026-11-15&end_date=2026-12-15&size=50"
+],
+"windows": [
+{
+"w": "dubai|2026-11-15|2026-12-15|",
+"total": null,
+"note": "no page"
+}
+]
+}
