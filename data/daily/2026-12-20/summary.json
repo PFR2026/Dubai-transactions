@@ -1,0 +1,46 @@
+{
+ "run_date": "2026-12-20",
+ "window": [
+  "2026-11-16",
+  "2026-12-20"
+ ],
+ "pull_failures": [],
+ "results": {
+  "sold_residential": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "pull_complete": true,
+   "pull_errors": 2
+  },
+  "sold_commercial": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "pull_complete": true,
+   "pull_errors": 2
+  },
+  "rented_residential": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "pull_complete": true,
+   "pull_errors": 2
+  },
+  "rented_commercial": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "pull_complete": true,
+   "pull_errors": 2
+  }
+ }
+}
