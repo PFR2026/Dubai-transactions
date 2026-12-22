@@ -63,6 +63,9 @@ jobs:
       - name: Probe 6
         if: ${{ inputs.stage == 'probe6' }}
         run: python probe6.py
+      - name: Probe 7
+        if: ${{ inputs.stage == 'probe7' }}
+        run: python probe7.py
       - name: Property Finder totals per year
         if: ${{ inputs.stage == 'pftotals' }}
         run: python pf_totals.py
