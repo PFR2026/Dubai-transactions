@@ -35,7 +35,7 @@ jobs:
       - name: Put tonight's rows into the year files (year-files branch, read by the Google script)
         if: always()
         run: |
-          git fetch -q origin year-files
+          git fetch -q --depth 1 origin +refs/heads/year-files:refs/remotes/origin/year-files
           git worktree add -q yf origin/year-files
           python year_files.py yf
           cd yf
