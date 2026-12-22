@@ -28,10 +28,24 @@ jobs:
           python-version: "3.12"
       - name: Install
         run: |
-          pip install playwright==1.47.0
+          pip install playwright==1.47.0 pandas pyarrow
           python -m playwright install --with-deps chromium
       - name: Pull new transactions and find what changed
         run: python daily.py "${{ inputs.mode || 'all' }}"
+      - name: Put tonight's rows into the year files (year-files branch, read by the Google script)
+        if: always()
+        run: |
+          git fetch -q origin year-files
+          git worktree add -q yf origin/year-files
+          python year_files.py yf
+          cd yf
+          git add -A
+          if git diff --cached --quiet; then echo "year files: nothing new"; exit 0; fi
+          # one commit only, so the branch never piles up old copies of the big files
+          git checkout -q --orphan fresh
+          git add -A
+          git -c user.name="dubai-transactions-bot" -c user.email="actions@users.noreply.github.com" commit -qm "year files $(TZ=Asia/Dubai date +%F)"
+          git push -q -f origin fresh:year-files
       - name: Save results to repo
         if: always()
         run: |
