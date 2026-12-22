@@ -25,7 +25,9 @@ from zoneinfo import ZoneInfo
 LOOKBACK_DAYS = 35          # nightly window: today and the 34 days before
 WEEKLY_LOOKBACK_DAYS = 120  # once a week, look further back for late registrations
 WEEKLY_DAY = 4              # Friday (Monday = 0)
-COMBOS = [("sold", "residential"), ("sold", "commercial"), ("rented", "residential"), ("rented", "commercial")]
+COMBOS = [("sold", "residential"), ("sold", "commercial"), ("rented", "residential"), ("rented", "commercial"),
+          # 22 Dec: bulk deals too (Property Finder leaves them out unless asked); raw files go to data/pf/<cat>_bulk
+          ("sold_bulk", "residential"), ("sold_bulk", "commercial"), ("rented_bulk", "residential"), ("rented_bulk", "commercial")]
 CONC = "5"                  # pages fetched at once
 VOLATILE = {"_window", "timesTraded"}  # fields that move without the deal changing (timesTraded counts later resales)
 DATA = pathlib.Path("data/pf")
@@ -47,8 +49,9 @@ def pull(run_day):
     failed = []
     for cat, usage in COMBOS:
         print(f"== pull {cat} {usage} {s}..{e}", flush=True)
-        r = subprocess.run([sys.executable, "pf_pull.py", "--cat", cat, "--usage", usage,
-                            "--start", s.isoformat(), "--end", e.isoformat(), "--conc", CONC])
+        env = dict(os.environ, BULK="1" if cat.endswith("_bulk") else "0")
+        r = subprocess.run([sys.executable, "pf_pull.py", "--cat", cat.replace("_bulk", ""), "--usage", usage,
+                            "--start", s.isoformat(), "--end", e.isoformat(), "--conc", CONC], env=env)
         if r.returncode != 0:
             failed.append(f"{cat} {usage} (exit {r.returncode})")  # keep going with the others
     return failed

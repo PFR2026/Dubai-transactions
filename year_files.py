@@ -14,7 +14,10 @@ import datetime as dt, gzip, hashlib, json, os, pathlib, sys
 from zoneinfo import ZoneInfo
 import pandas as pd, pyarrow as pa, pyarrow.parquet as pq
 
-COMBOS = [("sold", "residential"), ("sold", "commercial"), ("rented", "residential"), ("rented", "commercial")]
+COMBOS = [("sold", "residential"), ("sold", "commercial"), ("rented", "residential"), ("rented", "commercial"),
+          ("sold_bulk", "residential"), ("sold_bulk", "commercial"), ("rented_bulk", "residential"), ("rented_bulk", "commercial")]
+BULK_FILE = {"sold_bulk": "Bulk deals/Bulk deals Sales.parquet", "rented_bulk": "Bulk deals/Bulk deals Rentals.parquet"}
+CHUNK = 16 * 1024 * 1024    # the Google script moves big files in pieces this size (a multiple of 256 KB)
 DATES = ["transactionDate", "previousTransactionDate", "contractStartDate", "contractEndDate"]
 FLOATS = ["price", "pricePerSqft", "plotArea", "builtupArea", "previousPrice", "priceChangePercent", "rentalYieldPercent"]
 INTS = ["bedrooms", "completionYear", "parkingCount", "timesTraded", "bulkDealSize"]
@@ -28,17 +31,19 @@ def rel_path(cat, usage, year):
 
 
 def typed(rows, cols, cat, usage):
+    bulk = cat.endswith("_bulk")
     df = pd.DataFrame(rows)
-    df["category"] = "sale" if cat == "sold" else "rental"; df["usage"] = usage
+    # same values as the delivered files: year files say sale / rental, the bulk deals files say sold / rented
+    df["category"] = cat.replace("_bulk", "") if bulk else ("sale" if cat == "sold" else "rental"); df["usage"] = usage
     for c in cols:
         if c not in df: df[c] = None
     df = df[cols]
     for c in DATES:
-        if c in df: df[c] = pd.to_datetime(df[c], errors="coerce").dt.date
+        if c in df: df[c] = pd.to_datetime(df[c].str[:10] if bulk else df[c], errors="coerce").dt.date
     for c in FLOATS:
         if c in df: df[c] = pd.to_numeric(df[c], errors="coerce").astype("float64")
     for c in INTS:
-        if c in df: df[c] = pd.to_numeric(df[c], errors="coerce").astype("Int64")
+        if c in df: df[c] = (pd.to_numeric(df[c], errors="coerce").round() if bulk else pd.to_numeric(df[c], errors="coerce")).astype("Int64")
     for c in BOOLS:
         if c in df: df[c] = df[c].astype("boolean")
     for c in df.columns:
@@ -47,6 +52,16 @@ def typed(rows, cols, cat, usage):
                               (v if isinstance(v, str) else json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else str(v)))
     df["id"] = df["id"].astype(str)
     return df
+
+
+def order(df, cat):
+    by = ["transactionDate", "bulkDealId", "propertyNumber"] if cat.endswith("_bulk") else ["locationId", "propertyNumber", "transactionDate"]
+    return df.sort_values(by, na_position="last").reset_index(drop=True)
+
+
+def chunks(b):
+    return [{"start": i, "len": len(b[i:i + CHUNK]), "sha256": hashlib.sha256(b[i:i + CHUNK]).hexdigest()}
+            for i in range(0, len(b), CHUNK)]
 
 
 def write(df, schema, path, meta):
@@ -76,7 +91,7 @@ def merge(path, rows, cat, usage, year):
         k = [c for c in SALE_KEY if c in merged]
         d = merged.astype({c: str for c in k})[k].duplicated(keep="first")
         dups = int(d.sum()); merged = merged[~d.values]
-    merged = merged.sort_values(["locationId", "propertyNumber", "transactionDate"], na_position="last").reset_index(drop=True)
+    merged = order(merged, cat)
     assert merged["id"].is_unique
     lost = set(old["id"]) - set(merged["id"])
     assert not lost, f"{len(lost)} old rows would be lost"
@@ -99,7 +114,7 @@ def create(path, rows, cat, usage, year, schema_from):
     if cat == "sold":
         k = [c for c in SALE_KEY if c in df]
         df = df[~df.astype({c: str for c in k})[k].duplicated(keep="first").values]
-    df = df.sort_values(["locationId", "propertyNumber", "transactionDate"], na_position="last").reset_index(drop=True)
+    df = order(df, cat)
     path.parent.mkdir(parents=True, exist_ok=True)
     write(df, ref.schema, path, {"source": "Property Finder transactions pages (DLD registered transactions)",
                                  "rows": str(len(df)), "year": str(year), "dedup": "by Property Finder id",
@@ -121,9 +136,11 @@ def main(yf, run_day):
         by_year = {}
         for line in gzip.open(raw, "rt", encoding="utf-8"):
             x = json.loads(line); x.pop("_window", None)
-            by_year.setdefault((x.get("transactionDate") or "unknown")[:4], []).append(x)
+            by_year.setdefault("all" if cat in BULK_FILE else (x.get("transactionDate") or "unknown")[:4], []).append(x)
         for year, rows in sorted(by_year.items()):
-            rp = rel_path(cat, usage, year); p = yf / rp
+            rp = BULK_FILE[cat] if cat in BULK_FILE else rel_path(cat, usage, year); p = yf / rp
+            if cat in BULK_FILE and not p.exists():
+                report["not_placed"][rp] = len(rows); continue
             if p.exists():
                 r = merge(p, rows, cat, usage, year)
             elif year == str(dt.datetime.now(ZoneInfo("Asia/Dubai")).year) and year.isdigit():
@@ -138,7 +155,8 @@ def main(yf, run_day):
                 old = man["files"].get(rp, {})
                 newest = str(pq.read_table(p, columns=["transactionDate"]).column("transactionDate").to_pandas().max())
                 man["files"][rp] = {"sha256": hashlib.sha256(b).hexdigest(), "size": len(b), "rows": r["rows"],
-                                    "newest": newest, "version": int(old.get("version", 0)) + 1, "updated": run_day}
+                                    "newest": newest, "version": int(old.get("version", 0)) + 1, "updated": run_day,
+                                    "chunks": chunks(b)}
             report["files"][rp] = r
     man_p.write_text(json.dumps(man, indent=1))
     out = pathlib.Path(f"data/daily/{run_day}/year_files.json"); out.write_text(json.dumps(report, indent=1))

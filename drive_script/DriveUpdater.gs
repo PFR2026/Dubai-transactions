@@ -19,6 +19,7 @@ var ROOTS = {
   'Master backup': '1b8eyF87VQkBuTWIt33BvcYkhuBT2wE07'
 };
 var LOG_ROOT = '1FpX-KDYpk6keazk6-Cmx9jgh83gW4bTP';
+var BIG = 30 * 1024 * 1024;   // bigger files are moved in pieces
 // 22 Dec 2026 only: put back the original 2026 sales files (moved to the trash by mistake) and remove the copies
 // that replaced them, so the original files are the ones that get updated.
 var FIX_22DEC = {
@@ -55,39 +56,70 @@ function runUpdate() {
       var info = files[path];
       var key = 'v:' + path;
       if (!(info.version > 0) || String(info.version) === props.getProperty(key)) return;
-      var r = UrlFetchApp.fetch(RAW + path.split('/').map(encodeURIComponent).join('/'), {muteHttpExceptions: true});
-      if (r.getResponseCode() !== 200) { lines.push('SKIPPED ' + path + ': download HTTP ' + r.getResponseCode()); return; }
-      var bytes = r.getContent();
-      if (bytes.length !== info.size || sha256(bytes) !== info.sha256) {
-        lines.push('SKIPPED ' + path + ': download does not match the manifest yet (tried again next hour)'); return;
-      }
+      var url = RAW + path.split('/').map(encodeURIComponent).join('/');
       var parts = path.split('/'), name = parts.pop(), ok = true;
+      var targets = [];
       Object.keys(ROOTS).forEach(function (label) {
-        try {
-          var folder = DriveApp.getFolderById(ROOTS[label]);
-          for (var i = 0; i < parts.length; i++) {
-            var it = folder.getFoldersByName(parts[i]);
-            if (!it.hasNext()) throw new Error('no folder ' + parts.slice(0, i + 1).join(' > '));
-            folder = it.next();
-          }
-          var found = [], fi = folder.getFilesByName(name);
-          while (fi.hasNext()) { var f = fi.next(); if (!f.isTrashed()) found.push(f); }
-          if (found.length > 1) throw new Error(found.length + ' files named ' + name + ' - left both as they are');
-          if (found.length === 0) {
-            folder.createFile(Utilities.newBlob(bytes, 'application/vnd.apache.parquet', name));
-            lines.push(label + ': made the new file ' + path);
-            return;
-          }
-          var up = UrlFetchApp.fetch('https://www.googleapis.com/upload/drive/v3/files/' + found[0].getId() +
-                                     '?uploadType=media&supportsAllDrives=true', {
-            method: 'patch', contentType: 'application/vnd.apache.parquet', payload: bytes,
-            headers: {Authorization: 'Bearer ' + ScriptApp.getOAuthToken()}, muteHttpExceptions: true});
-          if (up.getResponseCode() !== 200) throw new Error('Drive HTTP ' + up.getResponseCode() + ' ' + up.getContentText().slice(0, 200));
-          lines.push(label + ': updated ' + path + ' in place (' + info.rows + ' rows, newest ' + info.newest + ')');
-        } catch (e) {
-          ok = false; lines.push('FAILED ' + label + ' ' + path + ': ' + e.message);
-        }
+        try { targets.push({label: label, folder: folderAt(ROOTS[label], parts), file: oneFile(folderAt(ROOTS[label], parts), name)}); }
+        catch (e) { ok = false; lines.push('FAILED ' + label + ' ' + path + ': ' + e.message); }
       });
+      if (info.size <= BIG) {
+        var r = UrlFetchApp.fetch(url, {muteHttpExceptions: true});
+        if (r.getResponseCode() !== 200) { lines.push('SKIPPED ' + path + ': download HTTP ' + r.getResponseCode()); return; }
+        var bytes = r.getContent();
+        if (bytes.length !== info.size || sha256(bytes) !== info.sha256) {
+          lines.push('SKIPPED ' + path + ': download does not match the manifest yet (tried again next hour)'); return;
+        }
+        targets.forEach(function (t) {
+          try {
+            if (!t.file) {
+              t.folder.createFile(Utilities.newBlob(bytes, 'application/vnd.apache.parquet', name));
+              lines.push(t.label + ': made the new file ' + path); return;
+            }
+            var up = UrlFetchApp.fetch('https://www.googleapis.com/upload/drive/v3/files/' + t.file.getId() +
+                                       '?uploadType=media&supportsAllDrives=true', {
+              method: 'patch', contentType: 'application/vnd.apache.parquet', payload: bytes,
+              headers: {Authorization: 'Bearer ' + ScriptApp.getOAuthToken()}, muteHttpExceptions: true});
+            if (up.getResponseCode() !== 200) throw new Error('Drive HTTP ' + up.getResponseCode() + ' ' + up.getContentText().slice(0, 200));
+            lines.push(t.label + ': updated ' + path + ' in place (' + info.rows + ' rows, newest ' + info.newest + ')');
+          } catch (e) { ok = false; lines.push('FAILED ' + t.label + ' ' + path + ': ' + e.message); }
+        });
+      } else {
+        // A big file (Bulk deals Rentals is about 50 MB, over one fetch): moved in pieces, each piece checked
+        // against the manifest, into each existing file through one resumable upload per folder.
+        if (!info.chunks) { lines.push('SKIPPED ' + path + ': no pieces listed'); return; }
+        var live = [];
+        targets.forEach(function (t) {
+          if (!t.file) { ok = false; lines.push('FAILED ' + t.label + ' ' + path + ': no existing file (a big new file is not made)'); return; }
+          var s = UrlFetchApp.fetch('https://www.googleapis.com/upload/drive/v3/files/' + t.file.getId() +
+                                    '?uploadType=resumable&supportsAllDrives=true', {
+            method: 'patch', contentType: 'application/json; charset=UTF-8', payload: '{}', muteHttpExceptions: true,
+            headers: {Authorization: 'Bearer ' + ScriptApp.getOAuthToken(), 'X-Upload-Content-Type': 'application/vnd.apache.parquet',
+                      'X-Upload-Content-Length': String(info.size)}});
+          var loc = s.getHeaders()['Location'] || s.getHeaders()['location'];
+          if (s.getResponseCode() !== 200 || !loc) { ok = false; lines.push('FAILED ' + t.label + ' ' + path + ': upload start HTTP ' + s.getResponseCode()); return; }
+          live.push({t: t, loc: loc});
+        });
+        for (var c = 0; c < info.chunks.length && live.length; c++) {
+          var ch = info.chunks[c], end = ch.start + ch.len - 1;
+          var g = UrlFetchApp.fetch(url, {headers: {Range: 'bytes=' + ch.start + '-' + end}, muteHttpExceptions: true});
+          var piece = g.getContent();
+          if ((g.getResponseCode() !== 206 && g.getResponseCode() !== 200) || piece.length !== ch.len || sha256(piece) !== ch.sha256) {
+            ok = false; lines.push('SKIPPED ' + path + ': piece ' + (c + 1) + ' does not match the manifest yet (the Drive files keep their old content; tried again next hour)');
+            live = []; break;       // an unfinished resumable upload changes nothing in Drive
+          }
+          live = live.filter(function (u) {
+            var p = UrlFetchApp.fetch(u.loc, {method: 'put', payload: piece, contentType: 'application/vnd.apache.parquet',
+              headers: {'Content-Range': 'bytes ' + ch.start + '-' + end + '/' + info.size}, muteHttpExceptions: true, followRedirects: false});
+            var code = p.getResponseCode(), last = c === info.chunks.length - 1;
+            if ((last && (code === 200 || code === 201)) || (!last && code === 308)) {
+              if (last) lines.push(u.t.label + ': updated ' + path + ' in place (' + info.rows + ' rows, newest ' + info.newest + ')');
+              return true;
+            }
+            ok = false; lines.push('FAILED ' + u.t.label + ' ' + path + ': piece ' + (c + 1) + ' HTTP ' + code); return false;
+          });
+        }
+      }
       if (ok) props.setProperty(key, String(info.version));   // a failed folder is tried again next hour
     });
   } catch (e) {
@@ -96,6 +128,23 @@ function runUpdate() {
     if (lines.length) writeLog(lines);
     lock.releaseLock();
   }
+}
+
+function folderAt(rootId, parts) {
+  var folder = DriveApp.getFolderById(rootId);
+  for (var i = 0; i < parts.length; i++) {
+    var it = folder.getFoldersByName(parts[i]);
+    if (!it.hasNext()) throw new Error('no folder ' + parts.slice(0, i + 1).join(' > '));
+    folder = it.next();
+  }
+  return folder;
+}
+
+function oneFile(folder, name) {
+  var found = [], fi = folder.getFilesByName(name);
+  while (fi.hasNext()) { var f = fi.next(); if (!f.isTrashed()) found.push(f); }
+  if (found.length > 1) throw new Error(found.length + ' files named ' + name + ' - left both as they are');
+  return found[0] || null;
 }
 
 function sha256(bytes) {
