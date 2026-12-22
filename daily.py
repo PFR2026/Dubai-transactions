@@ -106,4 +106,12 @@ if __name__ == "__main__":
     day = date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 else today_dubai()
     failed = pull(day) if mode in ("pull", "all") else []
     if mode in ("diff", "all"):
-        diff(day, failed)
+        summary = diff(day, failed)
+        # 22 Dec: from 18 Dec Property Finder answered every page with a "confirm you are human" check, the pull
+        # saved 0 rows and the run still showed green. Now any page the pull could not get makes the run FAIL
+        # (summary.json and the raw files are still saved by the workflow's always() step).
+        bad = list(failed) + [f"{k}: {r.get('pull_errors')} pages not fetched, {r['rows_pulled']} rows"
+                              for k, r in summary["results"].items() if r.get("pull_errors") or "note" in r]
+        if bad:
+            print("PULL INCOMPLETE - " + "; ".join(bad), flush=True)
+            sys.exit(1)
