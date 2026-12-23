@@ -44,10 +44,28 @@ def window(run_day):
     return run_day - timedelta(days=back - 1), run_day
 
 
+def blocked(cat, usage, s, e):
+    """True when the pull got no page at all (every window 'no page', 0 rows): Property Finder held it at its
+    'confirm you are human' check. The other combos would only wait ~10 minutes each for the same answer."""
+    f = DATA / cat / f"{usage}_{s.isoformat()}_{e.isoformat()}.windows.json"
+    try:
+        m = json.loads(f.read_text())
+    except (OSError, ValueError):
+        return False
+    w = m.get("windows") or []
+    return m.get("rows") == 0 and bool(m.get("errors")) and bool(w) and all(x.get("note") == "no page" for x in w)
+
+
 def pull(run_day):
     s, e = window(run_day)
     failed = []
-    for cat, usage in COMBOS:
+    for i, (cat, usage) in enumerate(COMBOS):
+        # 23 Dec: two blocked combos in a row = Property Finder is holding this run at its human check; stop there
+        # (8 blocked combos took 85 minutes of runner time a night). The 35-day window fetches the missed days later.
+        if i >= 2 and all(blocked(c, u, s, e) for c, u in COMBOS[i - 2:i]):
+            failed += [f"{c} {u} (skipped: Property Finder's human check)" for c, u in COMBOS[i:]]
+            print("== Property Finder is answering every page with its human check; stopping the pull", flush=True)
+            break
         print(f"== pull {cat} {usage} {s}..{e}", flush=True)
         env = dict(os.environ, BULK="1" if cat.endswith("_bulk") else "0")
         r = subprocess.run([sys.executable, "pf_pull.py", "--cat", cat.replace("_bulk", ""), "--usage", usage,

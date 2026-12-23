@@ -23,6 +23,15 @@ FLOATS = ["price", "pricePerSqft", "plotArea", "builtupArea", "previousPrice", "
 INTS = ["bedrooms", "completionYear", "parkingCount", "timesTraded", "bulkDealSize"]
 BOOLS = ["isBulkTransaction", "showLink"]
 SALE_KEY = ["transactionDate", "locationId", "propertyNumber", "price", "propertyType", "plotArea", "builtupArea", "propertyId"]
+# 23 Dec: TEMPORARY rows. While the nightly pull was held at Property Finder's human check (from 18 Dec), the days it
+# missed were read from Property Finder's public pages (temp_rows.py) and put in the year files with ids starting
+# "tmp-". Those pages have no unit, plot or Property Finder id, so the nightly drops a day's tmp rows as soon as the
+# real rows for that day arrive: each tmp row that matches a real row (same day, place name, price and size to the
+# square foot, the figures the page shows) goes at once, so a part-finished pull never counts a sale twice; and all
+# of a day's tmp rows go when tonight's pull for that file was complete and covers the day, or when the file already
+# holds at least as many real rows for the day as tmp rows. Two tmp rows can be two genuine identical sales, so tmp
+# rows are never removed as duplicates.
+TMP = "tmp-"
 
 
 def rel_path(cat, usage, year):
@@ -76,8 +85,34 @@ def write(df, schema, path, meta):
     os.replace(tmp, path)
 
 
-def merge(path, rows, cat, usage, year):
-    """rows: tonight's rows for this year, in pull order (later wins). Returns a report; rewrites path only on a real change."""
+def drop_covered_tmp(df, covered=None):
+    """Remove tmp rows for every day whose real rows have arrived (see TMP). covered: (start, end) ISO dates of a
+    complete pull, or None. Returns (df without those rows, set of removed ids)."""
+    tmp = df["id"].astype(str).str.startswith(TMP)
+    if not tmp.any():
+        return df, set()
+    day = df["transactionDate"].astype(str).str[:10]
+    real_n = day[~tmp].value_counts(); tmp_n = day[tmp].value_counts()
+    gone = [d for d, n in tmp_n.items()
+            if (covered and covered[0] <= d <= covered[1]) or int(real_n.get(d, 0)) >= int(n)]
+    drop = tmp & day.isin(gone)
+    # the rest: drop each tmp row that a real row of the same day matches (one real row answers one tmp row)
+    def key(d):
+        return (day[d.index] + "|" + d["locationName"].astype(str) + "|" + d["price"].round(0).astype(str) + "|"
+                + d["plotArea"].round(0).astype(str))
+    left = tmp & ~drop
+    if left.any():
+        days = set(day[left])
+        real_keys = key(df[(~tmp & day.isin(days)).values]).value_counts().to_dict()
+        for i, k in key(df[left.values]).items():
+            if real_keys.get(k, 0) > 0:
+                real_keys[k] -= 1; drop[i] = True
+    return df[~drop.values], set(df.loc[drop.values, "id"].astype(str))
+
+
+def merge(path, rows, cat, usage, year, covered=None):
+    """rows: tonight's rows for this year, in pull order (later wins). covered: (start, end) of tonight's pull when it
+    was complete for this file. Returns a report; rewrites path only on a real change."""
     old_t = pq.read_table(path); old = old_t.to_pandas(); cols = list(old.columns)
     latest = {}
     for x in rows:
@@ -86,22 +121,25 @@ def merge(path, rows, cat, usage, year):
     old["id"] = old["id"].astype(str)
     keep = old[~old["id"].isin(set(new["id"]))]
     merged = pd.concat([keep, new], ignore_index=True)
+    merged, tmp_gone = drop_covered_tmp(merged, covered)
     dups = 0
-    if cat == "sold":   # one row per identical sale, as in the delivered files (the older row stays)
+    if cat == "sold":   # one row per identical sale, as in the delivered files (the older row stays); tmp rows exempt
         k = [c for c in SALE_KEY if c in merged]
-        d = merged.astype({c: str for c in k})[k].duplicated(keep="first")
-        dups = int(d.sum()); merged = merged[~d.values]
+        real = ~merged["id"].astype(str).str.startswith(TMP)
+        d = merged[real.values].astype({c: str for c in k})[k].duplicated(keep="first")
+        drop = pd.Series(False, index=merged.index); drop[d[d].index] = True
+        dups = int(drop.sum()); merged = merged[~drop.values]
     merged = order(merged, cat)
     assert merged["id"].is_unique
-    lost = set(old["id"]) - set(merged["id"])
+    lost = set(old["id"]) - set(merged["id"]) - tmp_gone
     assert not lost, f"{len(lost)} old rows would be lost"
     a = old.sort_values("id").reset_index(drop=True); b = merged.sort_values("id").reset_index(drop=True)
     if len(a) == len(b) and a.astype(str).equals(b.astype(str)):
-        return {"rows": len(old), "added": 0, "changed": False}
+        return {"rows": len(old), "added": 0, "changed": False, "tmp_removed": 0}
     meta = {k.decode(): v.decode() for k, v in (old_t.schema.metadata or {}).items() if k != b"pandas"}
     meta.update(rows=str(len(merged)), updated=dt.date.today().isoformat())
     write(merged, old_t.schema, path, meta)
-    return {"rows": len(merged), "added": len(merged) - len(old), "changed": True}
+    return {"rows": len(merged), "added": len(merged) - len(old), "changed": True, "tmp_removed": len(tmp_gone)}
 
 
 def create(path, rows, cat, usage, year, schema_from):
@@ -141,8 +179,10 @@ def main(yf, run_day):
             rp = BULK_FILE[cat] if cat in BULK_FILE else rel_path(cat, usage, year); p = yf / rp
             if cat in BULK_FILE and not p.exists():
                 report["not_placed"][rp] = len(rows); continue
+            res = summary.get("results", {}).get(f"{cat}_{usage}", {})
+            done = res.get("pull_complete") is True and not res.get("pull_errors") and "note" not in res
             if p.exists():
-                r = merge(p, rows, cat, usage, year)
+                r = merge(p, rows, cat, usage, year, (s, e) if done else None)
             elif year == str(dt.datetime.now(ZoneInfo("Asia/Dubai")).year) and year.isdigit():
                 ref = sorted((yf / os.path.dirname(rp)).glob("*.parquet"))
                 if not ref:
