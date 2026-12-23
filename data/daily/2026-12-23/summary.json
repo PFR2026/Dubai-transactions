@@ -4,7 +4,14 @@
   "2026-11-19",
   "2026-12-23"
  ],
- "pull_failures": [],
+ "pull_failures": [
+  "rented residential (skipped: Property Finder's human check)",
+  "rented commercial (skipped: Property Finder's human check)",
+  "sold_bulk residential (skipped: Property Finder's human check)",
+  "sold_bulk commercial (skipped: Property Finder's human check)",
+  "rented_bulk residential (skipped: Property Finder's human check)",
+  "rented_bulk commercial (skipped: Property Finder's human check)"
+ ],
  "results": {
   "sold_residential": {
    "rows_pulled": 0,
