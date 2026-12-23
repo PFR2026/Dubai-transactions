@@ -1,0 +1,112 @@
+{
+ "note": "Current files for the Drive. version goes up by 1 each time a file's rows change; the Google script copies a file into the existing Drive file when its version is newer than the one it last copied.",
+ "files": {
+  "Sales/Residential/Sales Residential 2026.parquet": {
+   "sha256": "b00c8af12ab8eb83454c950915bad6c7e6fbe87fe3c62b33e2bce3942675fd6e",
+   "size": 5599074,
+   "rows": 141610,
+   "newest": "2026-12-22",
+   "version": 2,
+   "updated": "2026-12-23",
+   "chunks": [
+    {
+     "start": 0,
+     "len": 5599074,
+     "sha256": "b00c8af12ab8eb83454c950915bad6c7e6fbe87fe3c62b33e2bce3942675fd6e"
+    }
+   ]
+  },
+  "Sales/Commercial/Sales Commercial 2026.parquet": {
+   "sha256": "4e0bbb593a13bd9527fb3de5f85435acb52a6247e653eeb5ddf2a84d6aca6798",
+   "size": 424794,
+   "rows": 8111,
+   "newest": "2026-12-22",
+   "version": 2,
+   "updated": "2026-12-23",
+   "chunks": [
+    {
+     "start": 0,
+     "len": 424794,
+     "sha256": "4e0bbb593a13bd9527fb3de5f85435acb52a6247e653eeb5ddf2a84d6aca6798"
+    }
+   ]
+  },
+  "Rentals/Residential/Rentals Residential 2026.parquet": {
+   "sha256": "2b34027990d535f8a7f581837c66a7aed05067322937a735477d2c9b0b86b8c3",
+   "size": 22444928,
+   "rows": 621275,
+   "newest": "2026-12-16",
+   "version": 1,
+   "updated": "2026-12-22",
+   "chunks": [
+    {
+     "start": 0,
+     "len": 16777216,
+     "sha256": "ab547a7b77a70ddf0593332ade0aac76cd9607cd4056071ef9d8d04705a83147"
+    },
+    {
+     "start": 16777216,
+     "len": 5667712,
+     "sha256": "b1b439e249acb9dbde2661def0e37d9d7e86ae841f2c9cde76de9237ccf8670d"
+    }
+   ]
+  },
+  "Rentals/Commercial/Rentals Commercial 2026.parquet": {
+   "sha256": "81acf60003b43f9bea99d49ce079478cde9e84cb03e201185cdbbde5635e727b",
+   "size": 9396437,
+   "rows": 298940,
+   "newest": "2026-12-17",
+   "version": 1,
+   "updated": "2026-12-22",
+   "chunks": [
+    {
+     "start": 0,
+     "len": 9396437,
+     "sha256": "81acf60003b43f9bea99d49ce079478cde9e84cb03e201185cdbbde5635e727b"
+    }
+   ]
+  },
+  "Bulk deals/Bulk deals Sales.parquet": {
+   "sha256": "a56a621bfbf98a20c11dad7e8197c283c48123ca3058800ca9234e394597321e",
+   "size": 1129220,
+   "rows": 27033,
+   "newest": "2026-12-13",
+   "version": 0,
+   "updated": "2026-12-15",
+   "note": "same as the Drive file; version 0 = nothing to copy",
+   "chunks": [
+    {
+     "start": 0,
+     "len": 1129220,
+     "sha256": "a56a621bfbf98a20c11dad7e8197c283c48123ca3058800ca9234e394597321e"
+    }
+   ]
+  },
+  "Bulk deals/Bulk deals Rentals.parquet": {
+   "sha256": "fa5dbac4368a6f8862f7dfc6ac8a8aab5365c7ab8f1a17ec1f52e984df090b82",
+   "size": 50011381,
+   "rows": 1885903,
+   "newest": "2026-12-14",
+   "version": 0,
+   "updated": "2026-12-15",
+   "note": "same as the Drive file; version 0 = nothing to copy",
+   "chunks": [
+    {
+     "start": 0,
+     "len": 16777216,
+     "sha256": "bfbe1ea8cf127895e3bb68bbc85fcf9049e05d6a3914154a6c20c195f1143865"
+    },
+    {
+     "start": 16777216,
+     "len": 16777216,
+     "sha256": "c82236a77ef47a23dbb1b5d87d779f06b9386288a64fd0203a0253cdfb46c4af"
+    },
+    {
+     "start": 33554432,
+     "len": 16456949,
+     "sha256": "bafe0a00ee90497e2445354547f1c2b217fd81afc252ce2e5faf5876524e0a91"
+    }
+   ]
+  }
+ }
+}
