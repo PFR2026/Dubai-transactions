@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "all (pull then diff) or diff (diff only, no pull)"
+        description: "all (pull then diff), api (RapidAPI sales only, then diff) or diff (diff only, no pull)"
         required: false
         default: all
 permissions:

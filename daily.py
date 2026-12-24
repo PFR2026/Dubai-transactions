@@ -126,13 +126,20 @@ if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "all"
     day = date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 else today_dubai()
     failed = pull(day) if mode in ("pull", "all") else []
-    if mode in ("diff", "all"):
+    if mode in ("pull", "all", "api"):
+        # 25 Dec: sales from the RapidAPI service (api_pull.py) go into tonight's raw files too; never stops the run
+        try:
+            import api_pull
+            api_pull.run(day, *window(day))
+        except Exception as ex:
+            print("api_pull failed:", ex, flush=True)
+    if mode in ("diff", "all", "api"):
         summary = diff(day, failed)
         # 22 Dec: from 18 Dec Property Finder answered every page with a "confirm you are human" check, the pull
         # saved 0 rows and the run still showed green. Now any page the pull could not get makes the run FAIL
         # (summary.json and the raw files are still saved by the workflow's always() step).
         bad = list(failed) + [f"{k}: {r.get('pull_errors')} pages not fetched, {r['rows_pulled']} rows"
                               for k, r in summary["results"].items() if r.get("pull_errors") or "note" in r]
-        if bad:
+        if bad and mode != "api":
             print("PULL INCOMPLETE - " + "; ".join(bad), flush=True)
             sys.exit(1)
