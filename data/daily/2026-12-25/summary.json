@@ -1,0 +1,83 @@
+{
+ "run_date": "2026-12-25",
+ "window": [
+  "2026-08-28",
+  "2026-12-25"
+ ],
+ "pull_failures": [
+  "rented residential (skipped: Property Finder's human check)",
+  "rented commercial (skipped: Property Finder's human check)",
+  "sold_bulk residential (skipped: Property Finder's human check)",
+  "sold_bulk commercial (skipped: Property Finder's human check)",
+  "rented_bulk residential (skipped: Property Finder's human check)",
+  "rented_bulk commercial (skipped: Property Finder's human check)"
+ ],
+ "results": {
+  "sold_residential": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "pull_complete": true,
+   "pull_errors": 4
+  },
+  "sold_commercial": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "pull_complete": true,
+   "pull_errors": 4
+  },
+  "rented_residential": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "note": "no file from tonight's pull"
+  },
+  "rented_commercial": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "note": "no file from tonight's pull"
+  },
+  "sold_bulk_residential": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "note": "no file from tonight's pull"
+  },
+  "sold_bulk_commercial": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "note": "no file from tonight's pull"
+  },
+  "rented_bulk_residential": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "note": "no file from tonight's pull"
+  },
+  "rented_bulk_commercial": {
+   "rows_pulled": 0,
+   "new": 0,
+   "changed": 0,
+   "unchanged": 0,
+   "years_touched": {},
+   "note": "no file from tonight's pull"
+  }
+ }
+}

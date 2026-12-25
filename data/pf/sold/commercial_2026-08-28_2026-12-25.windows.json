@@ -3,15 +3,16 @@
 "usage": "commercial",
 "start": "2026-08-28",
 "end": "2026-12-25",
-"complete": false,
-"through": "2026-11-28",
+"complete": true,
+"through": "2026-12-25",
 "rows": 0,
-"requests": 21,
-"seconds": 955,
+"requests": 28,
+"seconds": 1272,
 "errors": [
 "https://www.propertyfinder.ae/en/transactions/sold/dubai?start_date=2026-08-28&end_date=2026-09-27&size=50&usage=commercial",
 "https://www.propertyfinder.ae/en/transactions/sold/dubai?start_date=2026-09-28&end_date=2026-10-28&size=50&usage=commercial",
-"https://www.propertyfinder.ae/en/transactions/sold/dubai?start_date=2026-10-29&end_date=2026-11-28&size=50&usage=commercial"
+"https://www.propertyfinder.ae/en/transactions/sold/dubai?start_date=2026-10-29&end_date=2026-11-28&size=50&usage=commercial",
+"https://www.propertyfinder.ae/en/transactions/sold/dubai?start_date=2026-11-29&end_date=2026-12-25&size=50&usage=commercial"
 ],
 "windows": [
 {
@@ -26,6 +27,11 @@
 },
 {
 "w": "dubai|2026-10-29|2026-11-28|",
+"total": null,
+"note": "no page"
+},
+{
+"w": "dubai|2026-11-29|2026-12-25|",
 "total": null,
 "note": "no page"
 }
