@@ -28,6 +28,10 @@ PAGE_SIZE = 10             # rows per page (the API's own size)
 MAX_PAGE = 50              # pages per query (50 x 10 = the 500 cap)
 PAUSE = 0.4                # seconds between calls
 PERIODS = [(7, "1w"), (30, "1m"), (90, "3m"), (180, "6m"), (365, "1y")]
+# second source, 25 Dec: BayutAPI (uae-real-estate3), same RapidAPI key. Its sales have no unit number and other ids,
+# so they are kept apart in data/bayut/ (a daily check), never mixed into the year files (that would count sales twice).
+BAYUT_HOST = "uae-real-estate3.p.rapidapi.com"
+BAYUT_MAX_CALLS = 28       # per run: 28 x 31 nights stays under its free plan's 900 calls a month
 DATA = pathlib.Path("data/pf"); DAILY = pathlib.Path("data/daily"); STATE = pathlib.Path("data/api_state.json")
 
 
@@ -36,18 +40,18 @@ class Stop(Exception):
 
 
 class Api:
-    def __init__(self, key, budget):
-        self.key, self.budget, self.calls, self.errors = key, budget, 0, []
+    def __init__(self, key, budget, host=HOST, path="/get-transactions-v2"):
+        self.key, self.budget, self.calls, self.errors, self.host, self.path = key, budget, 0, [], host, path
 
     def get(self, params):
         """One call. Returns the 'data' object, or None for a page past the end (404)."""
-        url = f"https://{HOST}/get-transactions-v2?" + urllib.parse.urlencode(params)
+        url = f"https://{self.host}{self.path}?" + urllib.parse.urlencode(params)
         for attempt in range(5):
             if self.calls >= self.budget:
                 raise Stop(f"call budget of {self.budget} reached")
             self.calls += 1
             time.sleep(PAUSE)
-            req = urllib.request.Request(url, headers={"x-rapidapi-key": self.key, "x-rapidapi-host": HOST})
+            req = urllib.request.Request(url, headers={"x-rapidapi-key": self.key, "x-rapidapi-host": self.host})
             try:
                 with urllib.request.urlopen(req, timeout=60) as r:
                     body = json.loads(r.read().decode("utf-8"))
@@ -168,6 +172,38 @@ def add_to_raw(cat, usage, s, e, rows):
     return added
 
 
+def bayut(key, run_day, cutoff, report):
+    """BayutAPI sales dated cutoff or later, newest first, saved to data/bayut/for-sale_<run_day>.jsonl.gz."""
+    r = report["bayut"] = {"from": cutoff}
+    try:
+        api = Api(key, BAYUT_MAX_CALLS, BAYUT_HOST, "/transactions")
+        need = (run_day - dt.date.fromisoformat(cutoff)).days + 1
+        period = next((p for n, p in [(30, "1m"), (90, "3m"), (180, "6m")] if need < n), "12m")
+        rows, page = {}, 1
+        while True:
+            d = api.get({"purpose": "for-sale", "time_period": period, "sort_by": "date_desc", "page": page})
+            hits = (d or {}).get("hits") or []
+            dates = [str(x.get("date") or "")[:10] for x in hits]
+            if hits and not all(len(t) == 10 and t[4] == "-" for t in dates):
+                raise Stop(f"dates not in YYYY-MM-DD form: {dates[:3]}")
+            for x, t in zip(hits, dates):
+                if t >= cutoff:
+                    rows[str(x.get("transactionId") or json.dumps(x, sort_keys=True))] = x
+            if not hits or dates[-1] < cutoff or page >= int((d or {}).get("nbPages") or 0):
+                r["complete"] = True; break
+            page += 1
+        r["total_in_period"] = (d or {}).get("nbHits")
+    except Stop as ex:
+        r["complete"] = False; r["stopped"] = str(ex); rows = locals().get("rows", {})
+    out = pathlib.Path("data/bayut"); out.mkdir(parents=True, exist_ok=True)
+    with gzip.open(out / f"for-sale_{run_day.isoformat()}.jsonl.gz", "wt", encoding="utf-8") as f:
+        for x in rows.values():
+            f.write(json.dumps(x, ensure_ascii=False) + "\n")
+    days = [str(x.get("date") or "")[:10] for x in rows.values()]
+    r.update(rows=len(rows), by_day=dict(sorted((t, days.count(t)) for t in set(days))),
+             calls=locals().get("api").calls if locals().get("api") else 0)
+
+
 def run(run_day, s, e, key=None):
     """run_day: date; s, e: tonight's raw-file window (dates). Never raises."""
     key = key if key is not None else (RAPIDAPI_KEY.strip() or os.environ.get("RAPIDAPI_KEY", "").strip())
@@ -177,6 +213,13 @@ def run(run_day, s, e, key=None):
         if not key:
             raise Stop("no RapidAPI key in api_pull.py yet")
         state = json.loads(STATE.read_text()) if STATE.exists() else {}
+        try:   # second source first: its own budget, and a stop in the main source never skips it
+            bayut(key, run_day, max(FIRST_DAY, (run_day - dt.timedelta(days=1)).isoformat())
+                  if state.get("bayut") else FIRST_DAY, report)   # after the first night: yesterday and today
+            state["bayut"] = run_day.isoformat()
+        except Exception as ex:
+            report["bayut"] = {"error": f"{type(ex).__name__}: {ex}"}
+        STATE.parent.mkdir(parents=True, exist_ok=True); STATE.write_text(json.dumps(state, indent=1))
         api = Api(key, MAX_CALLS)
         id_check(api, report)
         for cat, usage in COMBOS:
