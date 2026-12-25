@@ -183,7 +183,7 @@ def main(yf, run_day):
             done = res.get("pull_complete") is True and not res.get("pull_errors") and "note" not in res
             if p.exists():
                 r = merge(p, rows, cat, usage, year, (s, e) if done else None)
-            elif year == str(dt.datetime.now(ZoneInfo("Asia/Dubai")).year) and year.isdigit():
+            elif year == run_day[:4] and year.isdigit():   # the run's own year (a run can end after midnight)
                 ref = sorted((yf / os.path.dirname(rp)).glob("*.parquet"))
                 if not ref:
                     report["not_placed"][rp] = len(rows); continue
@@ -204,5 +204,7 @@ def main(yf, run_day):
 
 
 if __name__ == "__main__":
-    day = sys.argv[2] if len(sys.argv) > 2 else dt.datetime.now(ZoneInfo("Asia/Dubai")).date().isoformat()
+    last = pathlib.Path("data/daily/latest_run.txt")   # written by daily.py diff (see there, 26 Dec)
+    day = (sys.argv[2] if len(sys.argv) > 2 else last.read_text().strip() if last.exists()
+           else dt.datetime.now(ZoneInfo("Asia/Dubai")).date().isoformat())
     main(sys.argv[1], day)

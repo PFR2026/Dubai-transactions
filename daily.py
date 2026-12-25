@@ -119,6 +119,9 @@ def diff(run_day, failed=()):
         summary["results"][f"{cat}_{usage}"] = res
         print(cat, usage, json.dumps(res), flush=True)
     (out / "summary.json").write_text(json.dumps(summary, indent=1))
+    # 26 Dec: year_files.py reads the run day from here. A blocked pull takes ~45 minutes, so the next step can
+    # start after midnight in Dubai, and "today" there was already the next day (25 Dec run: summary not found).
+    (DAILY / "latest_run.txt").write_text(run_day.isoformat() + "\n")
     return summary
 
 
