@@ -1,0 +1,21 @@
+{
+"cat": "sold",
+"usage": "residential",
+"start": "2026-11-24",
+"end": "2026-12-28",
+"complete": false,
+"through": "2026-12-24",
+"rows": 0,
+"requests": 7,
+"seconds": 319,
+"errors": [
+"https://www.propertyfinder.ae/en/transactions/sold/dubai?start_date=2026-11-24&end_date=2026-12-24&size=50"
+],
+"windows": [
+{
+"w": "dubai|2026-11-24|2026-12-24|",
+"total": null,
+"note": "no page"
+}
+]
+}
